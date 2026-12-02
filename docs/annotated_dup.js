@@ -948,10 +948,15 @@ var annotated_dup =
         [ "tuple_element&lt; N, detray::dtuple&lt; value_types... &gt; &gt;", "structdetray_1_1detail_1_1tuple__element_3_01_n_00_01detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__element_3_01_n_00_01detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4" ],
         [ "tuple_size", "structdetray_1_1detail_1_1tuple__size.html", null ],
         [ "tuple_size&lt;::detray::dtuple&lt; value_types... &gt; &gt;", "structdetray_1_1detail_1_1tuple__size_3_1_1detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__size_3_1_1detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4" ],
+        [ "tuple_to_type_list", "structdetray_1_1detail_1_1tuple__to__type__list.html", null ],
+        [ "tuple_to_type_list&lt; tuple_t&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1tuple__to__type__list_3_01tuple__t_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__to__type__list_3_01tuple__t_3_01_args_8_8_8_01_4_01_4" ],
+        [ "type_list_to_tuple", "structdetray_1_1detail_1_1type__list__to__tuple.html", null ],
+        [ "type_list_to_tuple&lt; tuple_t, detray::types::list&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1type__list__to__tuple_3_01tuple__t_00_01detray_1_1types_1_1list_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1type__list__to__tuple_3_01tuple__t_00_01detray_1_1types_1_1list_3_01_args_8_8_8_01_4_01_4" ],
+        [ "unique_type", "structdetray_1_1detail_1_1unique__type.html", null ],
+        [ "unique_type&lt; tuple_t&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1unique__type_3_01tuple__t_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1unique__type_3_01tuple__t_3_01_args_8_8_8_01_4_01_4" ],
         [ "unique_types", "structdetray_1_1detail_1_1unique__types.html", null ],
-        [ "unique_types&lt; 0u, detray::dtuple&lt; Arg1, Args... &gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_010u_00_01detray_1_1dtuple_3_01_arg1_00_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1unique__types_3_010u_00_01detray_1_1dtuple_3_01_arg1_00_01_args_8_8_8_01_4_01_4" ],
-        [ "unique_types&lt; I, detray::dtuple&lt; Arg1, Args... &gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01_i_00_01detray_1_1dtuple_3_01_arg1_00_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1unique__types_3_01_i_00_01detray_1_1dtuple_3_01_arg1_00_01_args_8_8_8_01_4_01_4" ],
-        [ "unique_types&lt; I, detray::dtuple&lt;&gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01_i_00_01detray_1_1dtuple_3_4_01_4.html", "structdetray_1_1detail_1_1unique__types_3_01_i_00_01detray_1_1dtuple_3_4_01_4" ],
+        [ "unique_types&lt; result_list_t, detray::types::list&lt; arg_t, input_args... &gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_01argee38e3ab3c65db364468a3d734c9d18d.html", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_01argee38e3ab3c65db364468a3d734c9d18d" ],
+        [ "unique_types&lt; result_list_t, detray::types::list&lt;&gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4.html", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4" ],
         [ "unwrap_refwrapper", "structdetray_1_1detail_1_1unwrap__refwrapper.html", "structdetray_1_1detail_1_1unwrap__refwrapper" ]
       ] ],
       [ "geometry", null, [

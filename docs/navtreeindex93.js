@@ -1,5 +1,12 @@
 var NAVTREEINDEX93 =
 {
+"structdetray_1_1io_1_1axis__payload.html#a9efacc8188a87cf9f2cdedd6392c7d55":[6,0,4,3,0,0],
+"structdetray_1_1io_1_1axis__payload.html#a9efacc8188a87cf9f2cdedd6392c7d55":[8,0,3,7,2,0],
+"structdetray_1_1io_1_1common__header__payload.html":[6,0,4,3,1],
+"structdetray_1_1io_1_1common__header__payload.html":[8,0,3,7,3],
+"structdetray_1_1io_1_1common__header__payload.html#a1ae7e89370d2ec2d95275ae090f67478":[6,0,4,3,1,2],
+"structdetray_1_1io_1_1common__header__payload.html#a1ae7e89370d2ec2d95275ae090f67478":[8,0,3,7,3,2],
+"structdetray_1_1io_1_1common__header__payload.html#a1ef7d2d3f7642f6ea35182446821c9dc":[6,0,4,3,1,4],
 "structdetray_1_1io_1_1common__header__payload.html#a1ef7d2d3f7642f6ea35182446821c9dc":[8,0,3,7,3,4],
 "structdetray_1_1io_1_1common__header__payload.html#a3a8c00b3f632b0c638fcd9131795ecfb":[6,0,4,3,1,3],
 "structdetray_1_1io_1_1common__header__payload.html#a3a8c00b3f632b0c638fcd9131795ecfb":[8,0,3,7,3,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX93 =
 "structdetray_1_1io_1_1mask__payload.html#ab941739f3e83fcdcdf951754a6e6e596":[6,0,4,3,23,1],
 "structdetray_1_1io_1_1mask__payload.html#ab941739f3e83fcdcdf951754a6e6e596":[8,0,3,7,25,1],
 "structdetray_1_1io_1_1mask__payload.html#ad34c29ef1ba7ef1d9484b12ed0eb285a":[6,0,4,3,23,2],
-"structdetray_1_1io_1_1mask__payload.html#ad34c29ef1ba7ef1d9484b12ed0eb285a":[8,0,3,7,25,2],
-"structdetray_1_1io_1_1mask__payload.html#adcbde5443cabaacdbd8a353cf9abc742":[6,0,4,3,23,0],
-"structdetray_1_1io_1_1mask__payload.html#adcbde5443cabaacdbd8a353cf9abc742":[8,0,3,7,25,0],
-"structdetray_1_1io_1_1material__param__payload.html":[6,0,4,3,26],
-"structdetray_1_1io_1_1material__param__payload.html":[8,0,3,7,28],
-"structdetray_1_1io_1_1material__param__payload.html#a3f10538a122f23ad3ff63dbefd801274":[6,0,4,3,26,0],
-"structdetray_1_1io_1_1material__param__payload.html#a3f10538a122f23ad3ff63dbefd801274":[8,0,3,7,28,0],
-"structdetray_1_1io_1_1material__volume__payload.html":[6,0,4,3,27]
+"structdetray_1_1io_1_1mask__payload.html#ad34c29ef1ba7ef1d9484b12ed0eb285a":[8,0,3,7,25,2]
 };

@@ -30,11 +30,12 @@ var searchData=
   ['link_5fstart_5fgetter_27',['link_start_getter',['../structdetray_1_1svgtools_1_1utils_1_1link__start__getter.html',1,'detray::svgtools::utils']]],
   ['link_5fstyle_28',['link_style',['../structdetray_1_1svgtools_1_1styling_1_1link__style.html',1,'detray::svgtools::styling']]],
   ['list_29',['list',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['list_3c_20n_2c_20ts_2e_2e_2e_20_3e_30',['list&lt; N, Ts... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['list_3c_20registered_5ftypes_2e_2e_2e_20_3e_31',['list&lt; registered_types... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['list_3c_20ts_2e_2e_2e_2c_20n_20_3e_32',['list&lt; Ts..., N &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['list_3c_20typename_20axis_5fts_3a_3abinning_5ftype_2e_2e_2e_20_3e_33',['list&lt; typename axis_ts::binning_type... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['list_3c_20typename_20axis_5fts_3a_3abounds_5ftype_2e_2e_2e_20_3e_34',['list&lt; typename axis_ts::bounds_type... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
-  ['logger_35',['Logger',['../class_acts_1_1_logger.html',1,'Acts']]],
-  ['lud_36',['lud',['../structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html',1,'detray::algebra::generic::matrix::decomposition::partial_pivot_lud']]]
+  ['list_3c_20args_2e_2e_2e_20_3e_30',['list&lt; Args... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['list_3c_20n_2c_20ts_2e_2e_2e_20_3e_31',['list&lt; N, Ts... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['list_3c_20registered_5ftypes_2e_2e_2e_20_3e_32',['list&lt; registered_types... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['list_3c_20ts_2e_2e_2e_2c_20n_20_3e_33',['list&lt; Ts..., N &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['list_3c_20typename_20axis_5fts_3a_3abinning_5ftype_2e_2e_2e_20_3e_34',['list&lt; typename axis_ts::binning_type... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['list_3c_20typename_20axis_5fts_3a_3abounds_5ftype_2e_2e_2e_20_3e_35',['list&lt; typename axis_ts::bounds_type... &gt;',['../structdetray_1_1types_1_1list.html',1,'detray::types']]],
+  ['logger_36',['Logger',['../class_acts_1_1_logger.html',1,'Acts']]],
+  ['lud_37',['lud',['../structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html',1,'detray::algebra::generic::matrix::decomposition::partial_pivot_lud']]]
 ];
