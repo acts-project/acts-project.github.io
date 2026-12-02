@@ -136,6 +136,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:af62958b7e74dc933fe74d4397a922bf0" id="r_af62958b7e74dc933fe74d4397a922bf0"><td class="memItemLeft" align="right" valign="top"><a id="af62958b7e74dc933fe74d4397a922bf0" name="af62958b7e74dc933fe74d4397a922bf0"></a>
 <a class="el" href="namespace_acts_1_1_experimental.html#a3cf30a79d2cc7b16985ee9e4c7475644">GbtsExperimentLayerId</a>&#160;</td><td class="memItemRight" valign="bottom"><b>dst</b> {}</td></tr>
 <tr class="memdesc:af62958b7e74dc933fe74d4397a922bf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inner layer id. <br /></td></tr>
+<tr class="memitem:aa8c1252e7716490d172d656da062764c" id="r_aa8c1252e7716490d172d656da062764c"><td class="memItemLeft" align="right" valign="top"><a id="aa8c1252e7716490d172d656da062764c" name="aa8c1252e7716490d172d656da062764c"></a>
+std::uint8_t&#160;</td><td class="memItemRight" valign="bottom"><b>minSeedLevel</b> = 3</td></tr>
+<tr class="memdesc:aa8c1252e7716490d172d656da062764c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Chain length, in edges, a seed candidate whose innermost edge joins this pair must reach: a triplet plus one confirmation by default. <br /></td></tr>
 <tr class="memitem:a4ae667a946a92428286d3435f79609c4" id="r_a4ae667a946a92428286d3435f79609c4"><td class="memItemLeft" align="right" valign="top"><a id="a4ae667a946a92428286d3435f79609c4" name="a4ae667a946a92428286d3435f79609c4"></a>
 <a class="el" href="namespace_acts_1_1_experimental.html#a3cf30a79d2cc7b16985ee9e4c7475644">GbtsExperimentLayerId</a>&#160;</td><td class="memItemRight" valign="bottom"><b>src</b> {}</td></tr>
 <tr class="memdesc:a4ae667a946a92428286d3435f79609c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outer layer id. <br /></td></tr>
@@ -145,6 +148,12 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>tauRatioCutInner</b>
 <tr class="memitem:af627c4b5e224b94367b9e2fd3f74422a" id="r_af627c4b5e224b94367b9e2fd3f74422a"><td class="memItemLeft" align="right" valign="top"><a id="af627c4b5e224b94367b9e2fd3f74422a" name="af627c4b5e224b94367b9e2fd3f74422a"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>tauRatioCutOuter</b> = 0.007f</td></tr>
 <tr class="memdesc:af627c4b5e224b94367b9e2fd3f74422a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest |tau ratio| if this is the outer pair of a triplet. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:aae35e7b4dc4d3d7722e6da8d230535d5" id="r_aae35e7b4dc4d3d7722e6da8d230535d5"><td class="memItemLeft" align="right" valign="top"><a id="aae35e7b4dc4d3d7722e6da8d230535d5" name="aae35e7b4dc4d3d7722e6da8d230535d5"></a>
+static constexpr std::uint8_t&#160;</td><td class="memItemRight" valign="bottom"><b>kSmallestMinSeedLevel</b> = 2</td></tr>
+<tr class="memdesc:aae35e7b4dc4d3d7722e6da8d230535d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Smallest <span class="tt">minSeedLevel</span>: a seed has at least three space points. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A pair of layers the seeder may build a graph edge between. </p>
