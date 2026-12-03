@@ -329,7 +329,7 @@ var searchData=
   ['printpolicy_326',['printPolicy',['../class_acts_1_1_logger.html#a0e56e91bfaad6a15f21e9f2982bbedac',1,'Acts::Logger']]],
   ['private_20api_327',['Private API',['../versioning.html#autotoc_md181',1,'']]],
   ['problem_328',['The problem',['../codegen_sympy_jac.html#autotoc_md82',1,'']]],
-  ['probthreshold_329',['probThreshold',['../struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_config.html#a2cb11e0c5d6b6e2fb9562e6e101dbe1d',1,'Acts::Experimental::GbtsLayerConnectionTool::Config']]],
+  ['probthreshold_329',['probThreshold',['../struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_config.html#ae7790a04b0758366906284d8da1c5a23',1,'Acts::Experimental::GbtsBinConnectionTool::Config']]],
   ['process_330',['process',['../class_acts_fatras_1_1_particle.html#a939dd25faabe633a836b1913799aafdb',1,'ActsFatras::Particle']]],
   ['process_5fevent_331',['process_event',['../class_acts_1_1_finite_state_machine.html#a8496eeab3751aa091f45523b9a87c8e6',1,'Acts::FiniteStateMachine']]],
   ['processapproaches_332',['processApproaches',['../class_acts_1_1_material_map_json_converter_1_1_config.html#a7294eeee0018b8ec1bf5da1786dfc256',1,'Acts::MaterialMapJsonConverter::Config']]],

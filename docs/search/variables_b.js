@@ -28,7 +28,7 @@ var searchData=
   ['kqop_25',['kQoP',['../struct_acts_1_1_eigen_stepper_1_1_state.html#ab08602006454104ade32d45b60cf34a9',1,'Acts::EigenStepper::State']]],
   ['krawbits_26',['kRawBits',['../class_acts_1_1_track_state_type_base.html#abae7361af4b21541a67c48e8b4c5fcb5',1,'Acts::TrackStateTypeBase']]],
   ['kseedindexinvalid_27',['kSeedIndexInvalid',['../namespace_acts.html#afe0b053883dabadbe9a40234eea6a7c2',1,'Acts']]],
-  ['ksmallestminseedlevel_28',['kSmallestMinSeedLevel',['../struct_acts_1_1_experimental_1_1_gbts_layer_connection.html#aae35e7b4dc4d3d7722e6da8d230535d5',1,'Acts::Experimental::GbtsLayerConnection']]],
+  ['ksmallestminseedlevel_28',['kSmallestMinSeedLevel',['../struct_acts_1_1_experimental_1_1_gbts_bin_connection.html#ab122d84a1fc6a22c3d63324052b035b6',1,'Acts::Experimental::GbtsBinConnection']]],
   ['kspacepointindexinvalid_29',['kSpacePointIndexInvalid',['../namespace_acts.html#a4e0fcfc9b5225bb75c32f47d65e687df',1,'Acts']]],
   ['ksubspacesize_30',['kSubspaceSize',['../class_acts_1_1_fixed_subspace_helper.html#afbe57313f6ccfb0557e00dddba5b94a9',1,'Acts::FixedSubspaceHelper']]],
   ['ksurfacelookupcontext_31',['kSurfaceLookupContext',['../class_acts_1_1_tracking_geometry_json_converter.html#a9286bb299eec5ac8d5b87ce885f6c8f8',1,'Acts::TrackingGeometryJsonConverter']]],

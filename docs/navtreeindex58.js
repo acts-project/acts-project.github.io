@@ -1,9 +1,5 @@
 var NAVTREEINDEX58 =
 {
-"concept_acts_1_1_actor_has_abort_with_state.html":[7,0,6],
-"concept_acts_1_1_actor_has_abort_without_state.html":[6,0,0,464],
-"concept_acts_1_1_actor_has_abort_without_state.html":[7,0,5],
-"concept_acts_1_1_actor_has_act.html":[6,0,0,466],
 "concept_acts_1_1_actor_has_act.html":[7,0,7],
 "concept_acts_1_1_actor_has_act_with_state.html":[6,0,0,468],
 "concept_acts_1_1_actor_has_act_with_state.html":[7,0,9],
@@ -50,15 +46,15 @@ var NAVTREEINDEX58 =
 "concept_acts_1_1_const_track_proxy_concept.html":[7,0,18],
 "concept_acts_1_1_const_track_state_proxy_concept.html":[6,0,0,478],
 "concept_acts_1_1_const_track_state_proxy_concept.html":[7,0,19],
-"concept_acts_1_1_experimental_1_1_composite_space_point.html":[6,0,0,1,62],
+"concept_acts_1_1_experimental_1_1_composite_space_point.html":[6,0,0,1,65],
 "concept_acts_1_1_experimental_1_1_composite_space_point.html":[7,0,2,0],
-"concept_acts_1_1_experimental_1_1_composite_space_point_calibrator.html":[6,0,0,1,63],
+"concept_acts_1_1_experimental_1_1_composite_space_point_calibrator.html":[6,0,0,1,66],
 "concept_acts_1_1_experimental_1_1_composite_space_point_calibrator.html":[7,0,2,1],
-"concept_acts_1_1_experimental_1_1_composite_space_point_container.html":[6,0,0,1,64],
+"concept_acts_1_1_experimental_1_1_composite_space_point_container.html":[6,0,0,1,67],
 "concept_acts_1_1_experimental_1_1_composite_space_point_container.html":[7,0,2,2],
-"concept_acts_1_1_experimental_1_1_composite_space_point_fast_calibrator.html":[6,0,0,1,65],
+"concept_acts_1_1_experimental_1_1_composite_space_point_fast_calibrator.html":[6,0,0,1,68],
 "concept_acts_1_1_experimental_1_1_composite_space_point_fast_calibrator.html":[7,0,2,3],
-"concept_acts_1_1_experimental_1_1_composite_space_point_ptr.html":[6,0,0,1,66],
+"concept_acts_1_1_experimental_1_1_composite_space_point_ptr.html":[6,0,0,1,69],
 "concept_acts_1_1_experimental_1_1_composite_space_point_ptr.html":[7,0,2,4],
 "concept_acts_1_1_free_track_parameters_concept.html":[6,0,0,479],
 "concept_acts_1_1_free_track_parameters_concept.html":[7,0,20],
@@ -249,5 +245,9 @@ var NAVTREEINDEX58 =
 "conceptdetray_1_1concepts_1_1same__as__cvref.html":[6,0,4,1,71],
 "conceptdetray_1_1concepts_1_1same__as__cvref.html":[7,1,0,71],
 "conceptdetray_1_1concepts_1_1same__as__no__const.html":[6,0,4,1,72],
-"conceptdetray_1_1concepts_1_1same__as__no__const.html":[7,1,0,72]
+"conceptdetray_1_1concepts_1_1same__as__no__const.html":[7,1,0,72],
+"conceptdetray_1_1concepts_1_1scalar.html":[6,0,4,1,73],
+"conceptdetray_1_1concepts_1_1scalar.html":[7,1,0,73],
+"conceptdetray_1_1concepts_1_1shape.html":[6,0,4,1,74],
+"conceptdetray_1_1concepts_1_1shape.html":[7,1,0,74]
 };

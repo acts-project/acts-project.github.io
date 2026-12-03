@@ -4,7 +4,7 @@ var searchData=
   ['gamma_1',['gamma',['../structdetray_1_1euler__rotation.html#a56cb243feefb1825e17c17e636c63291',1,'detray::euler_rotation']]],
   ['gap_2',['gap',['../struct_acts_1_1_toroid_field_1_1_ect_config.html#abc66cb89acd022170db77d1592f3d1e3',1,'Acts::ToroidField::EctConfig']]],
   ['gauss_3',['Gauss',['../namespace_acts_1_1_unit_constants.html#a460297d96da277703a7e05ec39c29e90',1,'Acts::UnitConstants']]],
-  ['gbtsid_4',['gbtsId',['../struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_description.html#a7d09028ec5c3154cd84b7204e4377805',1,'Acts::Experimental::GbtsLayerConnectionTool::LayerDescription']]],
+  ['gbtsid_4',['gbtsId',['../struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_layer_description.html#afe2574f51b7924d747d59f989d0a99b5',1,'Acts::Experimental::GbtsBinConnectionTool::LayerDescription']]],
   ['gctx_5',['gctx',['../struct_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend_1_1_config.html#a56e92b23e4971f5519d13aceb009458a',1,'ActsPlugins::DD4hep::DD4hepBackend::Config']]],
   ['generatedparticles_6',['generatedParticles',['../struct_acts_fatras_1_1_single_particle_simulation_result.html#a8192f12f171ce615db929fa57f24fbe5',1,'ActsFatras::SingleParticleSimulationResult']]],
   ['generator_7',['generator',['../structdetray_1_1actor_1_1random__scatterer_1_1state.html#ac426fec99bb56b6ddb8443415d6b2109',1,'detray::actor::random_scatterer::state']]],

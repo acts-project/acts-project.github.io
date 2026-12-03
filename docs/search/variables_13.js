@@ -126,7 +126,7 @@ var searchData=
   ['splitverticestrkinvfraction_123',['splitVerticesTrkInvFraction',['../struct_acts_1_1_iterative_vertex_finder_1_1_config.html#ad9af2c845a6e72f7b163c81be0047d41',1,'Acts::IterativeVertexFinder::Config']]],
   ['sqrt2_124',['sqrt2',['../structdetray_1_1constant.html#a3b62be4ffe0e430c865dbb53f541b5e3',1,'detray::constant']]],
   ['square_5fcross_5fsect_125',['square_cross_sect',['../classdetray_1_1line.html#a966c862c4fca3d29bfabd4321b302d80',1,'detray::line']]],
-  ['src_126',['src',['../struct_acts_1_1_experimental_1_1_gbts_layer_connection.html#a4ae667a946a92428286d3435f79609c4',1,'Acts::Experimental::GbtsLayerConnection']]],
+  ['src_126',['src',['../struct_acts_1_1_experimental_1_1_gbts_bin_connection.html#a38d52a456c2b978c53254bfa3964ff6d',1,'Acts::Experimental::GbtsBinConnection']]],
   ['st_127',['st',['../struct_acts_plugins_1_1_fpe_monitor_1_1_result_1_1_fpe_info.html#a6ffa1b85fe435e3e8bff1b29eb54b8f9',1,'ActsPlugins::FpeMonitor::Result::FpeInfo']]],
   ['stage_128',['stage',['../struct_acts_1_1_propagator_state.html#add522fa657a6c3ac60e7e9403be766e5',1,'Acts::PropagatorState']]],
   ['startlayer_129',['startLayer',['../struct_acts_1_1_navigator_1_1_state.html#ab60b9f0f8c6248efd957c338531d984b',1,'Acts::Navigator::State']]],

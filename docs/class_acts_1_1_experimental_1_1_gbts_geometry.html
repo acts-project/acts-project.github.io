@@ -133,10 +133,12 @@ $(function(){initNavTree('class_acts_1_1_experimental_1_1_gbts_geometry.html',''
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aac0ef4f33f7f976a72ea538484f68076" id="r_aac0ef4f33f7f976a72ea538484f68076"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac0ef4f33f7f976a72ea538484f68076">GbtsGeometry</a> (std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &gt; layerDescriptions, std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_connection.html">GbtsLayerConnection</a> &gt; layerConnections, float etaBinWidth, const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_z0_range.html">GbtsZ0Range</a> &amp;<a class="el" href="#a78867ead836bec7a5958e22f1caa5bc0">z0Range</a>={}, const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &amp;logger=<a class="el" href="namespace_acts.html#ac3958b2d3af64792cac019893486c394">getDummyLogger</a>())</td></tr>
-<tr class="memdesc:aac0ef4f33f7f976a72ea538484f68076"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="memitem:ae165084077bbc1a78a7bdfb84eec8e72" id="r_ae165084077bbc1a78a7bdfb84eec8e72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae165084077bbc1a78a7bdfb84eec8e72">GbtsGeometry</a> (std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &gt; layerDescriptions, std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt; binConnections, float etaBinWidth, const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_z0_range.html">GbtsZ0Range</a> &amp;<a class="el" href="#a78867ead836bec7a5958e22f1caa5bc0">z0Range</a>={}, const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &amp;logger=<a class="el" href="namespace_acts.html#ac3958b2d3af64792cac019893486c394">getDummyLogger</a>())</td></tr>
+<tr class="memdesc:ae165084077bbc1a78a7bdfb84eec8e72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
 <tr class="memitem:a280466c1812bd87ead783b151b3fd4ba" id="r_a280466c1812bd87ead783b151b3fd4ba"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_group.html">GbtsBinGroup</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a280466c1812bd87ead783b151b3fd4ba">binGroups</a> () const</td></tr>
 <tr class="memdesc:a280466c1812bd87ead783b151b3fd4ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta bin pairs the graph is built over, in build order.  <br /></td></tr>
+<tr class="memitem:a427a8b2dd5bb20ef09f5a425224f774e" id="r_a427a8b2dd5bb20ef09f5a425224f774e"><td class="memItemLeft" align="right" valign="top">std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a427a8b2dd5bb20ef09f5a425224f774e">etaBin</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx, float z, float r) const</td></tr>
+<tr class="memdesc:a427a8b2dd5bb20ef09f5a425224f774e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta bin a point on a layer falls into.  <br /></td></tr>
 <tr class="memitem:ad0909671a6e7261a5c9421ea0e0709ad" id="r_ad0909671a6e7261a5c9421ea0e0709ad"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_binning.html">GbtsLayerBinning</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0909671a6e7261a5c9421ea0e0709ad">layerBinning</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx) const</td></tr>
 <tr class="memdesc:ad0909671a6e7261a5c9421ea0e0709ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta binning the geometry gave a layer.  <br /></td></tr>
 <tr class="memitem:a73e5b254d151f7259dd453dda89b0c11" id="r_a73e5b254d151f7259dd453dda89b0c11"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73e5b254d151f7259dd453dda89b0c11">layerDescription</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx) const</td></tr>
@@ -153,8 +155,8 @@ Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Geometry helper built from layers and connectors. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aac0ef4f33f7f976a72ea538484f68076" name="aac0ef4f33f7f976a72ea538484f68076"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aac0ef4f33f7f976a72ea538484f68076">&#9670;&#160;</a></span>GbtsGeometry()</h2>
+<a id="ae165084077bbc1a78a7bdfb84eec8e72" name="ae165084077bbc1a78a7bdfb84eec8e72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae165084077bbc1a78a7bdfb84eec8e72">&#9670;&#160;</a></span>GbtsGeometry()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -167,7 +169,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_connection.html">GbtsLayerConnection</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>layerConnections</em></span>, </td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>binConnections</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -191,7 +193,7 @@ Public Member Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">layerDescriptions</td><td>Layer descriptions for the layers </td></tr>
-    <tr><td class="paramname">layerConnections</td><td>Pairs of layers the seeder may connect </td></tr>
+    <tr><td class="paramname">binConnections</td><td>Pairs of eta bins the seeder may connect </td></tr>
     <tr><td class="paramname">etaBinWidth</td><td>Width of the eta bins each layer is split into </td></tr>
     <tr><td class="paramname">z0Range</td><td>z0 range the bin table is built against </td></tr>
     <tr><td class="paramname">logger</td><td>Logging instance, only used during construction </td></tr>
@@ -219,6 +221,43 @@ Public Member Functions</h2></td></tr>
 
 <p>Get the eta bin pairs the graph is built over, in build order. </p>
 <dl class="section return"><dt>Returns</dt><dd>The bin groups </dd></dl>
+
+</div>
+</div>
+<a id="a427a8b2dd5bb20ef09f5a425224f774e" name="a427a8b2dd5bb20ef09f5a425224f774e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a427a8b2dd5bb20ef09f5a425224f774e">&#9670;&#160;</a></span>etaBin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t Acts::Experimental::GbtsGeometry::etaBin </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a></td>          <td class="paramname"><span class="paramname"><em>idx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>z</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the eta bin a point on a layer falls into. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">idx</td><td>Index of the layer the point is on </td></tr>
+    <tr><td class="paramname">z</td><td>Global z </td></tr>
+    <tr><td class="paramname">r</td><td>Transverse radius </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The index of the bin inside that layer </dd></dl>
 
 </div>
 </div>

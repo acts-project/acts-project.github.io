@@ -34,7 +34,7 @@ var searchData=
   ['read_5fdetector_5fjson_31',['read_detector_json',['../namespacedetray_1_1io.html#a1c2d54c032604822e995d2ed3c8f753e',1,'detray::io']]],
   ['reader_32',['reader',['../struct_acts_plugins_1_1_geo_model_tree_1_1_volume_publisher.html#a49ef59f65ad7b91326ffc60fa569069a',1,'ActsPlugins::GeoModelTree::VolumePublisher']]],
   ['readfromdb_33',['readFromDb',['../group__geomodel__plugin.html#gab3d7ecc66157246a8e3471378760dd67',1,'ActsPlugins::GeoModelReader']]],
-  ['readgbtsconnections_34',['readGbtsConnections',['../group__json__plugin.html#gae9387a5c86dc8999ed90e70c71c8ff13',1,'Acts::Experimental']]],
+  ['readgbtsconnections_34',['readGbtsConnections',['../group__json__plugin.html#gaff0df14303d2adb60dca99b6afe08cc0',1,'Acts::Experimental']]],
   ['readgbtslayers_35',['readGbtsLayers',['../group__json__plugin.html#gaac1e5564b63de93de86b7fc229289453',1,'Acts::Experimental']]],
   ['readgbtstaulookuptable_36',['readGbtsTauLookupTable',['../group__json__plugin.html#gaf0bce7944fefa90e13830c26c57706d2',1,'Acts::Experimental']]],
   ['readtrack_37',['readTrack',['../group__edm4hep__plugin.html#ga17be63d58e6871eb2728756ec3799de8',1,'ActsPlugins::EDM4hepUtil::readTrack(const Acts::GeometryContext &amp;gctx, const Acts::MagneticFieldContext &amp;mctx, const edm4hep::Track &amp;from, track_proxy_t &amp;track, const Acts::MagneticFieldProvider &amp;magneticField, const Acts::Logger &amp;logger=Acts::getDummyLogger())'],['../group__edm4hep__plugin.html#gafd933cfa2a2f01a1747f04bfca3005e7',1,'ActsPlugins::EDM4hepUtil::readTrack(const Acts::GeometryContext &amp;gctx, const edm4hep::Track &amp;from, track_proxy_t &amp;track, double Bz, const Acts::Logger &amp;logger=Acts::getDummyLogger())']]],

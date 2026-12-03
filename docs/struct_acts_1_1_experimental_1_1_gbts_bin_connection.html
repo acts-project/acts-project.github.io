@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ACTS: Acts::Experimental::GbtsLayerConnectionTool::LayerDescription Struct Reference</title>
+<title>ACTS: Acts::Experimental::GbtsBinConnection Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,7 +96,7 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_description.html','','struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_description-members'); });
+$(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_bin_connection.html','','struct_acts_1_1_experimental_1_1_gbts_bin_connection-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -122,35 +122,48 @@ $(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_layer_connection
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Acts::Experimental::GbtsLayerConnectionTool::LayerDescription Struct Reference</div></div>
+  <div class="headertitle"><div class="title">Acts::Experimental::GbtsBinConnection Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Struct to hold r and z bounds for a given detector layer.  
+<p>A pair of eta bins the seeder may build a graph edge between.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_gbts_layer_connection_tool_8hpp_source.html">Acts/Seeding/GbtsLayerConnectionTool.hpp</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="_gbts_bin_connection_8hpp_source.html">Acts/Seeding/GbtsBinConnection.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Collaboration diagram for Acts::Experimental::GbtsBinConnection:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="struct_acts_1_1_experimental_1_1_gbts_bin_connection__coll__graph.svg" width="164" height="196"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a7d09028ec5c3154cd84b7204e4377805" id="r_a7d09028ec5c3154cd84b7204e4377805"><td class="memItemLeft" align="right" valign="top"><a id="a7d09028ec5c3154cd84b7204e4377805" name="a7d09028ec5c3154cd84b7204e4377805"></a>
-<a class="el" href="namespace_acts_1_1_experimental.html#a3cf30a79d2cc7b16985ee9e4c7475644">GbtsExperimentLayerId</a>&#160;</td><td class="memItemRight" valign="bottom"><b>gbtsId</b> {}</td></tr>
-<tr class="memdesc:a7d09028ec5c3154cd84b7204e4377805"><td class="mdescLeft">&#160;</td><td class="mdescRight">layer ID <br /></td></tr>
-<tr class="memitem:a1ff766b466667f6fadcaa65f2c4c1020" id="r_a1ff766b466667f6fadcaa65f2c4c1020"><td class="memItemLeft" align="right" valign="top"><a id="a1ff766b466667f6fadcaa65f2c4c1020" name="a1ff766b466667f6fadcaa65f2c4c1020"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>maxR</b> {}</td></tr>
-<tr class="memdesc:a1ff766b466667f6fadcaa65f2c4c1020"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum radius. <br /></td></tr>
-<tr class="memitem:a434157f8f95b51c50ff79322a1bdccf9" id="r_a434157f8f95b51c50ff79322a1bdccf9"><td class="memItemLeft" align="right" valign="top"><a id="a434157f8f95b51c50ff79322a1bdccf9" name="a434157f8f95b51c50ff79322a1bdccf9"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>maxZ</b> {}</td></tr>
-<tr class="memdesc:a434157f8f95b51c50ff79322a1bdccf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum z coordinate. <br /></td></tr>
-<tr class="memitem:a1542f7be1fe9016a54ff79990239774e" id="r_a1542f7be1fe9016a54ff79990239774e"><td class="memItemLeft" align="right" valign="top"><a id="a1542f7be1fe9016a54ff79990239774e" name="a1542f7be1fe9016a54ff79990239774e"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>minR</b> {}</td></tr>
-<tr class="memdesc:a1542f7be1fe9016a54ff79990239774e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum radius. <br /></td></tr>
-<tr class="memitem:a0a05a23621ecaccb5c4003611cba34fe" id="r_a0a05a23621ecaccb5c4003611cba34fe"><td class="memItemLeft" align="right" valign="top"><a id="a0a05a23621ecaccb5c4003611cba34fe" name="a0a05a23621ecaccb5c4003611cba34fe"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>minZ</b> {}</td></tr>
-<tr class="memdesc:a0a05a23621ecaccb5c4003611cba34fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum z coordinate. <br /></td></tr>
+<tr class="memitem:af260365d7e5925090defdd20dcc3bbb4" id="r_af260365d7e5925090defdd20dcc3bbb4"><td class="memItemLeft" align="right" valign="top"><a id="af260365d7e5925090defdd20dcc3bbb4" name="af260365d7e5925090defdd20dcc3bbb4"></a>
+<a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_bin.html">GbtsLayerBin</a>&#160;</td><td class="memItemRight" valign="bottom"><b>dst</b> {}</td></tr>
+<tr class="memdesc:af260365d7e5925090defdd20dcc3bbb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inner bin. <br /></td></tr>
+<tr class="memitem:aa5262e144a2494dc682454e34a697f3f" id="r_aa5262e144a2494dc682454e34a697f3f"><td class="memItemLeft" align="right" valign="top"><a id="aa5262e144a2494dc682454e34a697f3f" name="aa5262e144a2494dc682454e34a697f3f"></a>
+std::uint8_t&#160;</td><td class="memItemRight" valign="bottom"><b>minSeedLevel</b> = 3</td></tr>
+<tr class="memdesc:aa5262e144a2494dc682454e34a697f3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Chain length, in edges, a seed candidate whose innermost edge joins this pair must reach: a triplet plus one confirmation by default. <br /></td></tr>
+<tr class="memitem:a38d52a456c2b978c53254bfa3964ff6d" id="r_a38d52a456c2b978c53254bfa3964ff6d"><td class="memItemLeft" align="right" valign="top"><a id="a38d52a456c2b978c53254bfa3964ff6d" name="a38d52a456c2b978c53254bfa3964ff6d"></a>
+<a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_bin.html">GbtsLayerBin</a>&#160;</td><td class="memItemRight" valign="bottom"><b>src</b> {}</td></tr>
+<tr class="memdesc:a38d52a456c2b978c53254bfa3964ff6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outer bin. <br /></td></tr>
+<tr class="memitem:a6f64d0184127c06728219c9867df177e" id="r_a6f64d0184127c06728219c9867df177e"><td class="memItemLeft" align="right" valign="top"><a id="a6f64d0184127c06728219c9867df177e" name="a6f64d0184127c06728219c9867df177e"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>tauRatioCutInner</b> = 0.007f</td></tr>
+<tr class="memdesc:a6f64d0184127c06728219c9867df177e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest |tau ratio| if this is the inner pair of a triplet. <br /></td></tr>
+<tr class="memitem:a0c92ad266e010226b741b184254d99a5" id="r_a0c92ad266e010226b741b184254d99a5"><td class="memItemLeft" align="right" valign="top"><a id="a0c92ad266e010226b741b184254d99a5" name="a0c92ad266e010226b741b184254d99a5"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>tauRatioCutOuter</b> = 0.007f</td></tr>
+<tr class="memdesc:a0c92ad266e010226b741b184254d99a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest |tau ratio| if this is the outer pair of a triplet. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:ab122d84a1fc6a22c3d63324052b035b6" id="r_ab122d84a1fc6a22c3d63324052b035b6"><td class="memItemLeft" align="right" valign="top"><a id="ab122d84a1fc6a22c3d63324052b035b6" name="ab122d84a1fc6a22c3d63324052b035b6"></a>
+static constexpr std::uint8_t&#160;</td><td class="memItemRight" valign="bottom"><b>kSmallestMinSeedLevel</b> = 2</td></tr>
+<tr class="memdesc:ab122d84a1fc6a22c3d63324052b035b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Smallest <span class="tt">minSeedLevel</span>: a seed has at least three space points. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Struct to hold r and z bounds for a given detector layer. </p>
+<div class="textblock"><p>A pair of eta bins the seeder may build a graph edge between. </p>
+<p>Edges are made outside-in, so a hit in <code>src</code> is the outer end of the doublet and a hit in <code>dst</code> the inner one.</p>
+<p>A triplet is cut at the larger of the tolerances its inner and outer pair carry for that role. </p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">
@@ -164,7 +177,7 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>minZ</b> {}</td></tr
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="namespace_acts.html">Acts</a></li><li class="navelem"><a href="namespace_acts_1_1_experimental.html">Experimental</a></li><li class="navelem"><a href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">GbtsLayerConnectionTool</a></li><li class="navelem"><a href="struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_description.html">LayerDescription</a></li>
+    <li class="navelem"><a href="namespace_acts.html">Acts</a></li><li class="navelem"><a href="namespace_acts_1_1_experimental.html">Experimental</a></li><li class="navelem"><a href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

@@ -533,7 +533,7 @@ var searchData=
   ['squarematrix3_530',['SquareMatrix3',['../group__algebra__types.html#ga864d7f61366a0ea1436890803b2f3469',1,'Acts']]],
   ['squarematrix4_531',['SquareMatrix4',['../group__algebra__types.html#gaa3f7405c2f5c3ee11fec4797a91acf99',1,'Acts']]],
   ['squarematrixd_532',['SquareMatrixD',['../class_acts_1_1_fixed_subspace_helper.html#aaf386bde142c5e5cb24386658ce8dc36',1,'Acts::FixedSubspaceHelper']]],
-  ['src_533',['src',['../struct_acts_1_1_experimental_1_1_gbts_layer_connection.html#a4ae667a946a92428286d3435f79609c4',1,'Acts::Experimental::GbtsLayerConnection']]],
+  ['src_533',['src',['../struct_acts_1_1_experimental_1_1_gbts_bin_connection.html#a38d52a456c2b978c53254bfa3964ff6d',1,'Acts::Experimental::GbtsBinConnection']]],
   ['st_534',['st',['../struct_acts_plugins_1_1_fpe_monitor_1_1_result_1_1_fpe_info.html#a6ffa1b85fe435e3e8bff1b29eb54b8f9',1,'ActsPlugins::FpeMonitor::Result::FpeInfo']]],
   ['stable_20surface_20assignment_20keys_535',['Stable surface assignment keys',['../material_mapping_howto.html#autotoc_md157',1,'Stable surface assignment keys'],['../material_map_json_format.html#autotoc_md174',1,'Stable surface assignment keys']]],
   ['stacktraces_536',['stackTraces',['../struct_acts_plugins_1_1_fpe_monitor_1_1_result.html#afd78aac499b6ee506643370d87f2d955',1,'ActsPlugins::FpeMonitor::Result']]],

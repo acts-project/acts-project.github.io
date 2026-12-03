@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ACTS: Member List</title>
+<title>ACTS: Acts::Experimental::GbtsBinConnectionTool::Config Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,7 +96,7 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html','',''); });
+$(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_config.html','','struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_config-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -122,24 +122,48 @@ $(function(){initNavTree('class_acts_1_1_experimental_1_1_gbts_layer_connection_
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Acts::Experimental::GbtsLayerConnectionTool Member List</div></div>
+  <div class="headertitle"><div class="title">Acts::Experimental::GbtsBinConnectionTool::Config Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>This is the complete list of members for <a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a>, including all inherited members.</p>
-<table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#ad3895b783232202d6534640f3af6e0da">addTrack</a>(std::span&lt; const GbtsExperimentLayerId &gt; track)</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a626dda3ed6669ddb2716ac7c2035cd9e">createConnectionTable</a>() const</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a685be0c36117e066970cf2baaff59fc8">GbtsLayerConnectionTool</a>(const Config &amp;config, std::unique_ptr&lt; const Logger &gt; logger=getDefaultLogger(&quot;GbtsLayerConnectionTool&quot;, Logging::Level::INFO))</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"><span class="mlabel">explicit</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a4f06cb7a12bfc02c91c92140db719a2b">LayerIdPair</a> typedef</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a3ab414b72b2ccd88805333e5fd4174c0">LayerIdPairMap</a> typedef</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a2cd2059db6c6e6a0c05cb0d19412f353">LayerIdPairs</a> typedef</td><td class="entry"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">Acts::Experimental::GbtsLayerConnectionTool</a></td><td class="entry"></td></tr>
-</table></div><!-- contents -->
+<p>Configuration for the bin connection tool.  
+ <a href="#details">More...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_gbts_bin_connection_tool_8hpp_source.html">Acts/Seeding/GbtsBinConnectionTool.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Collaboration diagram for Acts::Experimental::GbtsBinConnectionTool::Config:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_config__coll__graph.svg" width="306" height="352"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public Attributes</h2></td></tr>
+<tr class="memitem:a252224f9fcb187232146f585621cc01a" id="r_a252224f9fcb187232146f585621cc01a"><td class="memItemLeft" align="right" valign="top"><a id="a252224f9fcb187232146f585621cc01a" name="a252224f9fcb187232146f585621cc01a"></a>
+std::vector&lt; <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_layer_description.html">LayerDescription</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>detectorGeometry</b> {}</td></tr>
+<tr class="memdesc:a252224f9fcb187232146f585621cc01a"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of detector layers. <br /></td></tr>
+<tr class="memitem:a44e5a4c8cb53682539a71266daecdd79" id="r_a44e5a4c8cb53682539a71266daecdd79"><td class="memItemLeft" align="right" valign="top"><a id="a44e5a4c8cb53682539a71266daecdd79" name="a44e5a4c8cb53682539a71266daecdd79"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>doSymmetrization</b> = false</td></tr>
+<tr class="memdesc:a44e5a4c8cb53682539a71266daecdd79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Symmeterize bin connection table. <br /></td></tr>
+<tr class="memitem:ae7790a04b0758366906284d8da1c5a23" id="r_ae7790a04b0758366906284d8da1c5a23"><td class="memItemLeft" align="right" valign="top"><a id="ae7790a04b0758366906284d8da1c5a23" name="ae7790a04b0758366906284d8da1c5a23"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>probThreshold</b> = 1e-4f</td></tr>
+<tr class="memdesc:ae7790a04b0758366906284d8da1c5a23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum probability cut applied to bin transitions. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Configuration for the bin connection tool. </p>
+</div></div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
+    <li class="navelem"><a href="namespace_acts.html">Acts</a></li><li class="navelem"><a href="namespace_acts_1_1_experimental.html">Experimental</a></li><li class="navelem"><a href="class_acts_1_1_experimental_1_1_gbts_bin_connection_tool.html">GbtsBinConnectionTool</a></li><li class="navelem"><a href="struct_acts_1_1_experimental_1_1_gbts_bin_connection_tool_1_1_config.html">Config</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

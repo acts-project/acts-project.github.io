@@ -1,5 +1,8 @@
 var NAVTREEINDEX64 =
 {
+"namespace_acts_plugins.html#adbf2696929f3ff34ce66755b356c1ee9":[6,0,3,134],
+"namespace_acts_plugins.html#af5ce6b7d9a68cece7e747f9753030831":[6,0,3,133],
+"namespace_acts_plugins_1_1_svg_1_1_event_data_converter.html":[5,10,0,0],
 "namespace_acts_plugins_1_1_svg_1_1_surface_array_converter.html":[5,10,0,1],
 "namespacedetray.html":[6,0,4],
 "namespacedetray.html#a0178e047bd986e284724cb521165ca7c":[6,0,4,292],
@@ -246,8 +249,5 @@ var NAVTREEINDEX64 =
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[6,0,0,14,0,0],
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[8,0,0,20,0,0],
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[6,0,0,14,0,3],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[8,0,0,20,0,3],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[6,0,0,14,0,7],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[8,0,0,20,0,7],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a6949275c388d6517986985614c617d03":[6,0,0,14,0,8]
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[8,0,0,20,0,3]
 };

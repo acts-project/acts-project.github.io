@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ACTS: Acts::Experimental::GbtsLayerConnectionTool::LayerIdPairHash Struct Reference</title>
+<title>ACTS: Acts::Experimental::GbtsConnectionTable Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,7 +96,7 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_id_pair_hash.html','','struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_id_pair_hash-members'); });
+$(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_connection_table.html','','struct_acts_1_1_experimental_1_1_gbts_connection_table-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -122,58 +122,35 @@ $(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_layer_connection
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Acts::Experimental::GbtsLayerConnectionTool::LayerIdPairHash Struct Reference</div></div>
+  <div class="headertitle"><div class="title">Acts::Experimental::GbtsConnectionTable Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Hash id used for unordered sets and maps.  
+<p>The bin pairs of a connection table and how the layers were split into eta bins, which the seeding splits them by for the bins to match.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_gbts_layer_connection_tool_8hpp_source.html">Acts/Seeding/GbtsLayerConnectionTool.hpp</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="_gbts_bin_connection_8hpp_source.html">Acts/Seeding/GbtsBinConnection.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Collaboration diagram for Acts::Experimental::GbtsConnectionTable:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="struct_acts_1_1_experimental_1_1_gbts_connection_table__coll__graph.svg" width="302" height="296"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr class="memitem:a20d76fe287344d9b6f735b01d97ebd12" id="r_a20d76fe287344d9b6f735b01d97ebd12"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20d76fe287344d9b6f735b01d97ebd12">operator()</a> (const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a4f06cb7a12bfc02c91c92140db719a2b">LayerIdPair</a> &amp;pair) const noexcept</td></tr>
-<tr class="memdesc:a20d76fe287344d9b6f735b01d97ebd12"><td class="mdescLeft">&#160;</td><td class="mdescRight">operator to allow the lookup of std::pair objects in unordered maps or sets  <br /></td></tr>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public Attributes</h2></td></tr>
+<tr class="memitem:ad588ebbd394be80200f9d279d637482c" id="r_ad588ebbd394be80200f9d279d637482c"><td class="memItemLeft" align="right" valign="top"><a id="ad588ebbd394be80200f9d279d637482c" name="ad588ebbd394be80200f9d279d637482c"></a>
+std::vector&lt; <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>connections</b> {}</td></tr>
+<tr class="memdesc:ad588ebbd394be80200f9d279d637482c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The bin pairs. <br /></td></tr>
+<tr class="memitem:ae763a1d34d12fad27cc23470899e1d59" id="r_ae763a1d34d12fad27cc23470899e1d59"><td class="memItemLeft" align="right" valign="top"><a id="ae763a1d34d12fad27cc23470899e1d59" name="ae763a1d34d12fad27cc23470899e1d59"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>etaBinWidth</b> = 0.2f</td></tr>
+<tr class="memdesc:ae763a1d34d12fad27cc23470899e1d59"><td class="mdescLeft">&#160;</td><td class="mdescRight">Width of the eta bins the layers are split into. <br /></td></tr>
+<tr class="memitem:a1ad077e3da70967139b279fc56f79cfa" id="r_a1ad077e3da70967139b279fc56f79cfa"><td class="memItemLeft" align="right" valign="top"><a id="a1ad077e3da70967139b279fc56f79cfa" name="a1ad077e3da70967139b279fc56f79cfa"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>useLayerTilt</b> = false</td></tr>
+<tr class="memdesc:a1ad077e3da70967139b279fc56f79cfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the eta bins are cut along the module tilt of inclined layers. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Hash id used for unordered sets and maps. </p>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a20d76fe287344d9b6f735b01d97ebd12" name="a20d76fe287344d9b6f735b01d97ebd12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a20d76fe287344d9b6f735b01d97ebd12">&#9670;&#160;</a></span>operator()()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::size_t Acts::Experimental::GbtsLayerConnectionTool::LayerIdPairHash::operator() </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html#a4f06cb7a12bfc02c91c92140db719a2b">LayerIdPair</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pair</em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>operator to allow the lookup of std::pair objects in unordered maps or sets </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">pair</td><td>Layer transition pair </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>hash id </dd></dl>
-
-</div>
-</div>
-</div><!-- contents -->
+<div class="textblock"><p>The bin pairs of a connection table and how the layers were split into eta bins, which the seeding splits them by for the bins to match. </p>
+</div></div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">
 <div id="page-nav-resize-handle"></div>
@@ -186,7 +163,7 @@ Public Member Functions</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="namespace_acts.html">Acts</a></li><li class="navelem"><a href="namespace_acts_1_1_experimental.html">Experimental</a></li><li class="navelem"><a href="class_acts_1_1_experimental_1_1_gbts_layer_connection_tool.html">GbtsLayerConnectionTool</a></li><li class="navelem"><a href="struct_acts_1_1_experimental_1_1_gbts_layer_connection_tool_1_1_layer_id_pair_hash.html">LayerIdPairHash</a></li>
+    <li class="navelem"><a href="namespace_acts.html">Acts</a></li><li class="navelem"><a href="namespace_acts_1_1_experimental.html">Experimental</a></li><li class="navelem"><a href="struct_acts_1_1_experimental_1_1_gbts_connection_table.html">GbtsConnectionTable</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

@@ -45,7 +45,7 @@ var searchData=
   ['configuration_42',['Configuration',['../group__gbts.html#gbts-configuration',1,'']]],
   ['configuration_43',['Histogram comparison configuration',['../physmon.html#autotoc_md116',1,'']]],
   ['configuration_20and_20tuning_44',['Configuration and tuning',['../group__gsf.html#gsf-configuration',1,'']]],
-  ['connections_45',['Geometry and layer connections',['../group__gbts.html#gbts-geometry',1,'']]],
+  ['connections_45',['Geometry and bin connections',['../group__gbts.html#gbts-geometry',1,'']]],
   ['const_20reference_20argument_20pattern_46',['Const Reference Argument Pattern',['../group__logging.html#autotoc_md43',1,'']]],
   ['construction_47',['Construction',['../class_acts_1_1_geometry_context.html#autotoc_md182',1,'']]],
   ['container_48',['In a container',['../building_acts.html#autotoc_md111',1,'']]],

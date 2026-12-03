@@ -1,0 +1,7 @@
+<map id="Acts::Experimental::GbtsConnectionTable" name="Acts::Experimental::GbtsConnectionTable">
+<area shape="rect" id="Node000001" title="The bin pairs of a connection table and how the layers were split into eta bins, which the seeding sp..." alt="" coords="50,246,216,291"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,128,261,173"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,187,136,246,130,245,131,191"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="69,5,197,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,46,136,129,130,128,132,51"/>
+</map>

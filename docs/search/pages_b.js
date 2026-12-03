@@ -10,7 +10,7 @@ var searchData=
   ['generator_7',['Documenting a code generator',['../building_acts.html#codegen-notebooks',1,'']]],
   ['generic_20product_8',['The generic product',['../codegen_sympy_jac.html#autotoc_md88',1,'']]],
   ['genericrungekuttastepper_9',['GenericRungeKuttaStepper',['../group__propagation.html#autotoc_md55',1,'']]],
-  ['geometry_20and_20layer_20connections_10',['Geometry and layer connections',['../group__gbts.html#gbts-geometry',1,'']]],
+  ['geometry_20and_20bin_20connections_10',['Geometry and bin connections',['../group__gbts.html#gbts-geometry',1,'']]],
   ['geometry_20and_20material_20modelling_11',['Geometry and material modelling',['../tracking.html#geometry-and-material-modelling',1,'']]],
   ['geometry_20contexts_12',['geometry contexts',['../examples_geometry_contexts.html',1,'Simulation and reconstruction geometry contexts'],['../examples_geometry_contexts.html#autotoc_md144',1,'Simulation and reconstruction geometry contexts']]],
   ['geometry_20from_20json_13',['Loading detector geometry from JSON',['../group__python__data__io.html#autotoc_md64',1,'']]],

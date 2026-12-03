@@ -89,7 +89,7 @@ var searchData=
   ['write_5fswitch_86',['write_switch',['../structdetray_1_1io_1_1detail_1_1write__switch.html',1,'detray::io::detail']]],
   ['write_5fto_5ffile_87',['write_to_file',['../classdetray_1_1io_1_1output__file__converter__interface.html#a6ffcd569ffc98260c3bf386211b6a026',1,'detray::io::output_file_converter_interface::write_to_file()'],['../classdetray_1_1io_1_1json__output__converter.html#afbb03483b2888735e3e7ef367b541953',1,'detray::io::json_output_converter::write_to_file()']]],
   ['write_5ftracks_88',['write_tracks',['../namespacedetray_1_1detector__scanner.html#a8668c54c5366a8e71b0c6e74fc5347f2',1,'detray::detector_scanner']]],
-  ['writegbtsconnections_89',['writeGbtsConnections',['../group__json__plugin.html#ga2116f5067f4a44ff3997e8533e845dd9',1,'Acts::Experimental']]],
+  ['writegbtsconnections_89',['writeGbtsConnections',['../group__json__plugin.html#gac75a242e7f83e9cb1e7b32b6465c3d97',1,'Acts::Experimental']]],
   ['writeidentity_90',['writeIdentity',['../struct_acts_1_1_transform3_json_converter_1_1_options.html#a27162806c46e1e6103e9d62f08aab398',1,'Acts::Transform3JsonConverter::Options']]],
   ['writematerial_91',['writeMaterial',['../group__json__plugin.html#gaa37197f466651421892c0b9d6cc45920',1,'Acts::SurfaceJsonConverter::Options::writeMaterial'],['../struct_acts_1_1_tracking_geometry_json_converter_1_1_options.html#a16dd03f80e6462e2d5d89b00ed317f1b',1,'Acts::TrackingGeometryJsonConverter::Options::writeMaterial']]],
   ['writeprojectedsurfaces_92',['writeProjectedSurfaces',['../struct_acts_1_1_index_grid_navigation_json_converter_1_1_options.html#aaa1fa9237d6d00f66101ab7c9f3bc406',1,'Acts::IndexGridNavigationJsonConverter::Options']]],
