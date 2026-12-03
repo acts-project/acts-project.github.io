@@ -1,5 +1,13 @@
 var NAVTREEINDEX95 =
 {
+"structdetray_1_1material__map__config.html#a68d4e7bc9b40e5d2653ceed72da705fd":[8,0,3,132,4],
+"structdetray_1_1material__map__config.html#aa4797413835a8fdec7d2ec1ab25638b6":[6,0,4,119,2],
+"structdetray_1_1material__map__config.html#aa4797413835a8fdec7d2ec1ab25638b6":[8,0,3,132,2],
+"structdetray_1_1material__map__config.html#aa8f318671b4bb8ac133fb1685d1ec345":[6,0,4,119,1],
+"structdetray_1_1material__map__config.html#aa8f318671b4bb8ac133fb1685d1ec345":[8,0,3,132,1],
+"structdetray_1_1material__map__config.html#ae320bf1148e2f698d32b437924166aca":[6,0,4,119,3],
+"structdetray_1_1material__map__config.html#ae320bf1148e2f698d32b437924166aca":[8,0,3,132,3],
+"structdetray_1_1material__map__config_1_1map__config.html":[6,0,4,119,0],
 "structdetray_1_1material__map__config_1_1map__config.html":[8,0,3,132,0],
 "structdetray_1_1material__map__config_1_1map__config.html#a0d3341fbc44f103afc75f8feeaa61e53":[6,0,4,119,0,4],
 "structdetray_1_1material__map__config_1_1map__config.html#a0d3341fbc44f103afc75f8feeaa61e53":[8,0,3,132,0,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX95 =
 "structdetray_1_1perigee__stopper.html#afbee0158bbef8968e0b404a2bf9561f7":[8,0,3,148,2],
 "structdetray_1_1perigee__stopper_1_1state.html":[6,0,4,135,0],
 "structdetray_1_1perigee__stopper_1_1state.html":[8,0,3,148,0],
-"structdetray_1_1perigee__stopper_1_1state.html#a59e473d530c7148f788b369c24f3cb82":[6,0,4,135,0,2],
-"structdetray_1_1perigee__stopper_1_1state.html#a59e473d530c7148f788b369c24f3cb82":[8,0,3,148,0,2],
-"structdetray_1_1perigee__stopper_1_1state.html#ab9fd6bab0e14e83b300aa7cadbdd519c":[6,0,4,135,0,0],
-"structdetray_1_1perigee__stopper_1_1state.html#ab9fd6bab0e14e83b300aa7cadbdd519c":[8,0,3,148,0,0],
-"structdetray_1_1perigee__stopper_1_1state.html#ad8c66f7978418b8ebfa31533dce413ab":[6,0,4,135,0,1],
-"structdetray_1_1perigee__stopper_1_1state.html#ad8c66f7978418b8ebfa31533dce413ab":[8,0,3,148,0,1],
-"structdetray_1_1photon.html":[6,0,4,136],
-"structdetray_1_1photon.html":[8,0,3,149],
-"structdetray_1_1photon.html#acf4a4de385940498dff8b0210db8caa3":[6,0,4,136,0]
+"structdetray_1_1perigee__stopper_1_1state.html#a59e473d530c7148f788b369c24f3cb82":[6,0,4,135,0,2]
 };

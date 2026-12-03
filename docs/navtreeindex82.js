@@ -1,5 +1,13 @@
 var NAVTREEINDEX82 =
 {
+"struct_acts_1_1_volume_config.html#a45373e2a970db82f91ba7cf0d1beb897":[8,0,0,463,17],
+"struct_acts_1_1_volume_config.html#a580ec827f0a228420158b65e228bdcf5":[6,0,0,457,0],
+"struct_acts_1_1_volume_config.html#a580ec827f0a228420158b65e228bdcf5":[8,0,0,463,0],
+"struct_acts_1_1_volume_config.html#a58d14cc387a40cede1513b75cf64f98b":[6,0,0,457,12],
+"struct_acts_1_1_volume_config.html#a58d14cc387a40cede1513b75cf64f98b":[8,0,0,463,12],
+"struct_acts_1_1_volume_config.html#a6ca56f36b694350e316eb7a8523cce17":[6,0,0,457,13],
+"struct_acts_1_1_volume_config.html#a6ca56f36b694350e316eb7a8523cce17":[8,0,0,463,13],
+"struct_acts_1_1_volume_config.html#a6f64dc4ba4fe08de869c1e3a5234413b":[6,0,0,457,2],
 "struct_acts_1_1_volume_config.html#a6f64dc4ba4fe08de869c1e3a5234413b":[8,0,0,463,2],
 "struct_acts_1_1_volume_config.html#a828c5cbf144ffc27db7b2bf5edecc41b":[6,0,0,457,8],
 "struct_acts_1_1_volume_config.html#a828c5cbf144ffc27db7b2bf5edecc41b":[8,0,0,463,8],
@@ -241,13 +249,5 @@ var NAVTREEINDEX82 =
 "struct_acts_fatras_1_1_interaction_list_1_1_selection.html#a666009daa9134f5ea48d9efb70f60dfd":[8,0,1,18,0,0],
 "struct_acts_fatras_1_1_interaction_list_1_1_selection.html#a7863ac744f3112f16e807c3ab4b96409":[6,0,2,17,0,3],
 "struct_acts_fatras_1_1_interaction_list_1_1_selection.html#a7863ac744f3112f16e807c3ab4b96409":[8,0,1,18,0,3],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html":[6,0,2,18,0],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html":[8,0,1,19,0],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a03d23a2bd1a2c2731e2da3c480666063":[6,0,2,18,0,2],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a03d23a2bd1a2c2731e2da3c480666063":[8,0,1,19,0,2],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a17ba3f876f4e404f33674b61de715c55":[6,0,2,18,0,0],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a17ba3f876f4e404f33674b61de715c55":[8,0,1,19,0,0],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a30d68dec055aa12f5b1fd6ff15213287":[6,0,2,18,0,3],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a30d68dec055aa12f5b1fd6ff15213287":[8,0,1,19,0,3],
-"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html#a3c5321e0bb8e7f4206da59d7dda1beb0":[6,0,2,18,0,7]
+"struct_acts_fatras_1_1_landau_distribution_1_1param__type.html":[6,0,2,18,0]
 };

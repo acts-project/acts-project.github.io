@@ -1,5 +1,13 @@
 var NAVTREEINDEX64 =
 {
+"namespace_acts_plugins.html#a937cfa045100748431006cb044d5a9ed":[6,0,3,137],
+"namespace_acts_plugins.html#a9dbaf86c9ff1a9d971ebe4d6dfe1e733":[6,0,3,136],
+"namespace_acts_plugins.html#aafbee9abd742ee35551c04421ce92d5c":[6,0,3,135],
+"namespace_acts_plugins.html#aba45b13b16c2b37fd8b2d12cd8b62c31":[6,0,3,79],
+"namespace_acts_plugins.html#ace3dd8bb081de5ce49ea7df921683716":[6,0,3,90],
+"namespace_acts_plugins.html#ad9153da85f18849b12ea1de8b125e64b":[6,0,3,95],
+"namespace_acts_plugins.html#adbf2696929f3ff34ce66755b356c1ee9":[6,0,3,134],
+"namespace_acts_plugins.html#af5ce6b7d9a68cece7e747f9753030831":[6,0,3,133],
 "namespace_acts_plugins_1_1_svg_1_1_event_data_converter.html":[5,10,0,0],
 "namespace_acts_plugins_1_1_svg_1_1_surface_array_converter.html":[5,10,0,1],
 "namespacedetray.html":[6,0,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX64 =
 "struct_acts_1_1_actor_list.html#ab3d50968db9e83d49c9ffb2e420ee095":[6,0,0,13,0],
 "struct_acts_1_1_actor_list.html#ab3d50968db9e83d49c9ffb2e420ee095":[8,0,0,19,0],
 "struct_acts_1_1_actor_list.html#aec102e6401786cbc530bf4c183beb305":[6,0,0,13,4],
-"struct_acts_1_1_actor_list.html#aec102e6401786cbc530bf4c183beb305":[8,0,0,19,4],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html":[6,0,0,14,0],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html":[8,0,0,20,0],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[6,0,0,14,0,0],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[8,0,0,20,0,0],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[6,0,0,14,0,3],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[8,0,0,20,0,3],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[6,0,0,14,0,7],
-"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[8,0,0,20,0,7]
+"struct_acts_1_1_actor_list.html#aec102e6401786cbc530bf4c183beb305":[8,0,0,19,4]
 };

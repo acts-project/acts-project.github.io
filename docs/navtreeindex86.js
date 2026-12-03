@@ -1,5 +1,13 @@
 var NAVTREEINDEX86 =
 {
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html":[8,0,3,0,9,1],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a252b193264f5100d4cca7c2209bf5576":[8,0,3,0,9,1,5],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a2ce1cf518f01c65719dd7dea3b8807fe":[8,0,3,0,9,1,6],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a67451a26e111457c289715f88cf609ad":[8,0,3,0,9,1,4],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a8009599e6e74b48012c60b69fbc945f0":[8,0,3,0,9,1,1],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a80947cc288eef5f9224fc39df013b510":[8,0,3,0,9,1,0],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#a959c4a065aac74354315b2f83bca283e":[8,0,3,0,9,1,3],
+"structdetray_1_1actor_1_1pointwise__material__interactor_1_1state.html#ab057d7ac7d9548fa567f638f18164d26":[8,0,3,0,9,1,2],
 "structdetray_1_1actor_1_1random__scatterer.html":[8,0,3,0,10],
 "structdetray_1_1actor_1_1random__scatterer.html#a391400c935aedfffebb9d77a61b78ed2":[8,0,3,0,10,3],
 "structdetray_1_1actor_1_1random__scatterer.html#a7816effd9a134b08d3ace12044faff82":[8,0,3,0,10,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX86 =
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor.html":[8,0,3,1,4,1,0,0],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor.html#a85dacc2fbc01fe39a2294f4015cc9e30":[8,0,3,1,4,1,0,0,3],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor.html#afe585af0377f167790c944c7c5074986":[8,0,3,1,4,1,0,0,2],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper.html":[8,0,3,1,4,1,0,0,0],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html":[8,0,3,1,4,1,0,0,1],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#ac0e203ecb6b4e1439a930551a77cda72":[8,0,3,1,4,1,0,0,1,0],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#ac9e7f18dc313bbc06fdcb35b2814b71c":[8,0,3,1,4,1,0,0,1,1],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#aeec3b1ac71213fca6c576e485cfd0470":[8,0,3,1,4,1,0,0,1,2],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html":[8,0,3,1,4,1,1,0],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#a2ba44581a963143498f20b83f042257d":[8,0,3,1,4,1,1,0,4],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#a999a2068935a1840b2b4eddfb5e1943e":[8,0,3,1,4,1,1,0,1],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#aa7b283b31b4f34c69556185b40bf52e5":[8,0,3,1,4,1,1,0,3]
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper.html":[8,0,3,1,4,1,0,0,0]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX98 =
 {
+"structdetray_1_1ranges_1_1views_1_1static__join.html#aac42c3945a13641301d4540638c61967":[8,0,3,12,1,7,0],
+"structdetray_1_1ratio__sum.html":[6,0,4,148],
+"structdetray_1_1ratio__sum.html":[8,0,3,161],
+"structdetray_1_1ratio__sum.html#a05d20bc2bc924d4bd75033bf4d9d916b":[6,0,4,148,0],
+"structdetray_1_1ratio__sum.html#a05d20bc2bc924d4bd75033bf4d9d916b":[8,0,3,161,0],
+"structdetray_1_1ratio__sum.html#ae5c1e795972c497459825e3b0b2f5d03":[6,0,4,148,1],
+"structdetray_1_1ratio__sum.html#ae5c1e795972c497459825e3b0b2f5d03":[8,0,3,161,1],
+"structdetray_1_1ratio__sum__helper.html":[6,0,4,149],
 "structdetray_1_1ratio__sum__helper.html":[8,0,3,162],
 "structdetray_1_1ratio__sum__helper_3_01_r_01_4.html":[6,0,4,150],
 "structdetray_1_1ratio__sum__helper_3_01_r_01_4.html":[8,0,3,163],
@@ -241,13 +249,5 @@ var NAVTREEINDEX98 =
 "structdetray_1_1silicon__with__ded.html#a34600c26c13fbf4d15cf678e486bd3d0":[8,0,3,178,0],
 "structdetray_1_1smatrix.html":[6,0,4,167],
 "structdetray_1_1smatrix.html":[8,0,3,180],
-"structdetray_1_1smatrix.html#a06fe8160475add1113ba34e54c2f3e99":[6,0,4,167,0],
-"structdetray_1_1smatrix.html#a06fe8160475add1113ba34e54c2f3e99":[8,0,3,180,0],
-"structdetray_1_1smatrix.html#a342ef83c8e14085c3667413eab074a56":[6,0,4,167,8],
-"structdetray_1_1smatrix.html#a342ef83c8e14085c3667413eab074a56":[8,0,3,180,8],
-"structdetray_1_1smatrix.html#a5d387cbac347dc1820a12f43d335f540":[6,0,4,167,3],
-"structdetray_1_1smatrix.html#a5d387cbac347dc1820a12f43d335f540":[8,0,3,180,3],
-"structdetray_1_1smatrix.html#a6bd7973a005b760b2fdd7c933ba8f228":[6,0,4,167,7],
-"structdetray_1_1smatrix.html#a6bd7973a005b760b2fdd7c933ba8f228":[8,0,3,180,7],
-"structdetray_1_1smatrix.html#a78f4ddc2f3eb66dcc766c09dee958c61":[6,0,4,167,5]
+"structdetray_1_1smatrix.html#a06fe8160475add1113ba34e54c2f3e99":[6,0,4,167,0]
 };

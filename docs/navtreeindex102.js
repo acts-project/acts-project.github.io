@@ -1,5 +1,13 @@
 var NAVTREEINDEX102 =
 {
+"structdetray_1_1traits_1_1index_3_01algebra_1_1vc__aos_1_1storage__type_3_01_t_00_01_n_01_4_01_4.html#a01a70f458a03adcb013208089c651174":[8,0,3,16,20,0],
+"structdetray_1_1traits_1_1matrix.html":[8,0,3,16,24],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o_w_s77ced41dfecd0a6d8f21b9e509d010e8.html":[8,0,3,16,25],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o_w_s77ced41dfecd0a6d8f21b9e509d010e8.html#a434f04402ca5ad9e224d214e9418f819":[8,0,3,16,25,1],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o_w_s77ced41dfecd0a6d8f21b9e509d010e8.html#adfc6322bcd93ebe40267250061e2930d":[8,0,3,16,25,0],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html":[8,0,3,16,26],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html#a253e88855eeab530998925dcedcc31fb":[8,0,3,16,26,0],
+"structdetray_1_1traits_1_1matrix_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html#a82a7a813fb09c9b0c44c45ce096728a6":[8,0,3,16,26,1],
 "structdetray_1_1traits_1_1scalar.html":[8,0,3,16,27],
 "structdetray_1_1traits_1_1scalar.html#a382e3ddb4b3504a7a49e24bd6e7d3698":[8,0,3,16,27,0],
 "structdetray_1_1traits_1_1scalar_3_01algebra_1_1storage_1_1matrix_3_01algebra_1_1vc__soa_1_1stor75facf90d3b97d1c7a4ed0aa38a96421.html":[8,0,3,16,28],
@@ -241,13 +249,5 @@ var NAVTREEINDEX102 =
 "structdetray_1_1uniform__track__generator__config.html#a4ed6ad20e22a94081477a23ef1d50908":[8,0,3,202,47],
 "structdetray_1_1uniform__track__generator__config.html#a5252817afbb1bb75e34b7b331fa68acd":[6,0,4,189,2],
 "structdetray_1_1uniform__track__generator__config.html#a5252817afbb1bb75e34b7b331fa68acd":[8,0,3,202,2],
-"structdetray_1_1uniform__track__generator__config.html#a55f5b74adc6300b3f04bab04df8013ac":[6,0,4,189,43],
-"structdetray_1_1uniform__track__generator__config.html#a55f5b74adc6300b3f04bab04df8013ac":[8,0,3,202,43],
-"structdetray_1_1uniform__track__generator__config.html#a60d9d1b696b4ee2b5c1c3bc0ea68fb61":[6,0,4,189,22],
-"structdetray_1_1uniform__track__generator__config.html#a60d9d1b696b4ee2b5c1c3bc0ea68fb61":[8,0,3,202,22],
-"structdetray_1_1uniform__track__generator__config.html#a61844b8f1eea0ca655f133d75e27620f":[6,0,4,189,40],
-"structdetray_1_1uniform__track__generator__config.html#a61844b8f1eea0ca655f133d75e27620f":[8,0,3,202,40],
-"structdetray_1_1uniform__track__generator__config.html#a6437975db6be30f243261cab98ebe150":[6,0,4,189,26],
-"structdetray_1_1uniform__track__generator__config.html#a6437975db6be30f243261cab98ebe150":[8,0,3,202,26],
-"structdetray_1_1uniform__track__generator__config.html#a6ad3deb7c47d1e7c73214225f2c86cc9":[6,0,4,189,6]
+"structdetray_1_1uniform__track__generator__config.html#a55f5b74adc6300b3f04bab04df8013ac":[6,0,4,189,43]
 };

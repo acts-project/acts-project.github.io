@@ -1,5 +1,13 @@
 var NAVTREEINDEX88 =
 {
+"structdetray_1_1axis__rotation.html#a08c37e2cda409485ca289300ee8c0f0d":[8,0,3,32,2],
+"structdetray_1_1axis__rotation.html#a34db4ed685de0d76ecb491a2a9dab7ff":[6,0,4,19,0],
+"structdetray_1_1axis__rotation.html#a34db4ed685de0d76ecb491a2a9dab7ff":[8,0,3,32,0],
+"structdetray_1_1axis__rotation.html#a448b0a4901e8d5859c8306abd6874efc":[6,0,4,19,1],
+"structdetray_1_1axis__rotation.html#a448b0a4901e8d5859c8306abd6874efc":[8,0,3,32,1],
+"structdetray_1_1axis__rotation.html#ac6358c039e33e96e805e0f9ed8726eea":[6,0,4,19,5],
+"structdetray_1_1axis__rotation.html#ac6358c039e33e96e805e0f9ed8726eea":[8,0,3,32,5],
+"structdetray_1_1axis__rotation.html#af70fb70d1538a2942fd53fdcfb4ff742":[6,0,4,19,4],
 "structdetray_1_1axis__rotation.html#af70fb70d1538a2942fd53fdcfb4ff742":[8,0,3,32,4],
 "structdetray_1_1axis__rotation.html#afe3a4981c8c3edc2f0087b1aa820afc8":[6,0,4,19,3],
 "structdetray_1_1axis__rotation.html#afe3a4981c8c3edc2f0087b1aa820afc8":[8,0,3,32,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX88 =
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html":[8,0,3,42,0],
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html#a0915290cba77d55a4eaadc112948ad07":[6,0,4,29,0,5],
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html#a0915290cba77d55a4eaadc112948ad07":[8,0,3,42,0,5],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a114ea14a8a5d8c0bde4f971b844868fb":[6,0,4,29,0,4],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a114ea14a8a5d8c0bde4f971b844868fb":[8,0,3,42,0,4],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a2e01a2a9371d33b2344e9cae4149e31c":[6,0,4,29,0,12],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a2e01a2a9371d33b2344e9cae4149e31c":[8,0,3,42,0,12],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a396fde12312501cacfccc1c5935e1d1c":[6,0,4,29,0,9],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a396fde12312501cacfccc1c5935e1d1c":[8,0,3,42,0,9],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a5ff35ace63fdd9466836c5c682c3f444":[6,0,4,29,0,3],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a5ff35ace63fdd9466836c5c682c3f444":[8,0,3,42,0,3],
-"structdetray_1_1brute__force__collection_1_1brute__forcer.html#aa1d1c5c15a15095959196f34d5dc432b":[6,0,4,29,0,1]
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a114ea14a8a5d8c0bde4f971b844868fb":[6,0,4,29,0,4]
 };

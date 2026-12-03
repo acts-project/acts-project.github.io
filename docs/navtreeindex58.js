@@ -1,5 +1,13 @@
 var NAVTREEINDEX58 =
 {
+"concept_acts_1_1_actor_has_abort.html":[7,0,4],
+"concept_acts_1_1_actor_has_abort_with_state.html":[6,0,0,465],
+"concept_acts_1_1_actor_has_abort_with_state.html":[7,0,6],
+"concept_acts_1_1_actor_has_abort_without_state.html":[6,0,0,464],
+"concept_acts_1_1_actor_has_abort_without_state.html":[7,0,5],
+"concept_acts_1_1_actor_has_act.html":[6,0,0,466],
+"concept_acts_1_1_actor_has_act.html":[7,0,7],
+"concept_acts_1_1_actor_has_act_with_state.html":[6,0,0,468],
 "concept_acts_1_1_actor_has_act_with_state.html":[7,0,9],
 "concept_acts_1_1_actor_has_act_without_state.html":[6,0,0,467],
 "concept_acts_1_1_actor_has_act_without_state.html":[7,0,8],
@@ -241,13 +249,5 @@ var NAVTREEINDEX58 =
 "conceptdetray_1_1concepts_1_1row__matrix3_d.html":[6,0,4,1,70],
 "conceptdetray_1_1concepts_1_1row__matrix3_d.html":[7,1,0,70],
 "conceptdetray_1_1concepts_1_1same__as__cvref.html":[6,0,4,1,71],
-"conceptdetray_1_1concepts_1_1same__as__cvref.html":[7,1,0,71],
-"conceptdetray_1_1concepts_1_1same__as__no__const.html":[6,0,4,1,72],
-"conceptdetray_1_1concepts_1_1same__as__no__const.html":[7,1,0,72],
-"conceptdetray_1_1concepts_1_1scalar.html":[6,0,4,1,73],
-"conceptdetray_1_1concepts_1_1scalar.html":[7,1,0,73],
-"conceptdetray_1_1concepts_1_1shape.html":[6,0,4,1,74],
-"conceptdetray_1_1concepts_1_1shape.html":[7,1,0,74],
-"conceptdetray_1_1concepts_1_1simd__scalar.html":[6,0,4,1,75],
-"conceptdetray_1_1concepts_1_1simd__scalar.html":[7,1,0,75]
+"conceptdetray_1_1concepts_1_1same__as__cvref.html":[7,1,0,71]
 };

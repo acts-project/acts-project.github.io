@@ -6,7 +6,9 @@ var class_acts_1_1_result_3_01void_00_01_e_01_4 =
     [ "Result", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a8330d0c2d22cb5b2aa4d1176d16127c5", null ],
     [ "Result", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a81f36b8e53451c04b5f0bd3af12c8a2b", null ],
     [ "Result", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a56cf5be4d2ddc74befdfbbc5544e0f4f", null ],
-    [ "and_then", "class_acts_1_1_result.html#a6a4f28f263ae0225d000ee6bd8919878", null ],
+    [ "Result", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a4ee45354aad790a99bc660fd65ba90b6", null ],
+    [ "Result", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a6a49d6661b61196d812857ddd4a28351", null ],
+    [ "and_then", "class_acts_1_1_result.html#a924f54515f6ca899b4795fe950283d3e", null ],
     [ "error", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a7d0d7d200ca8e630e55efca7c1ca04b7", null ],
     [ "error", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a7994a801a6cfcb50993cd57117052bcf", null ],
     [ "error", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a47a9f6d4c26ded54c431c481f49a6502", null ],
@@ -17,8 +19,10 @@ var class_acts_1_1_result_3_01void_00_01_e_01_4 =
     [ "operator=", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a5f004de25b3d68f5fff1fde572801dae", null ],
     [ "operator=", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a7b9f3fa30ba05c7ab0c8d376d033fc90", null ],
     [ "operator=", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#ae1e937b8f9f908cccfeda8d22b6dd252", null ],
+    [ "operator=", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a8b97e7ba68d206a3cd4a8d7acd36fd8d", null ],
+    [ "operator=", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a52bbaeebb642c100979d1cb64121c9b3", null ],
     [ "success", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a1296135c4d85532f98dd67de06d226d5", null ],
-    [ "transform", "class_acts_1_1_result.html#a435660eba3f124f50c6ee433e42c1fbb", null ],
     [ "value", "class_acts_1_1_result_3_01void_00_01_e_01_4.html#a8bf32aee596baf3f8bae49194e46f252", null ],
-    [ "value_or", "class_acts_1_1_result.html#a3b0743dbfd49286dbfa3539bc06d9456", null ]
+    [ "value_or", "class_acts_1_1_result.html#a5f5cce44829bd7ab3ca72d6a490188f5", null ],
+    [ "valueOr", "class_acts_1_1_result.html#a0bd8212954f9b9fa8640951d8ff8184d", null ]
 ];

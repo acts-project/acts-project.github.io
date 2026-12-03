@@ -172,6 +172,12 @@ var hierarchy =
       [ "Acts::PropagatorOptions< stepper_options_t, navigator_options_t, actor_t >", "struct_acts_1_1_propagator_options.html", null ],
       [ "Acts::PropagatorPlainOptions", "struct_acts_1_1_propagator_plain_options.html", null ]
     ] ],
+    [ "Acts::detail::ResultOperations", null, [
+      [ "Acts::Result< CkfTypes::BranchVector< TrackIndexType > >", "class_acts_1_1_result.html", null ],
+      [ "Acts::Result< void, E >", "class_acts_1_1_result_3_01void_00_01_e_01_4.html", null ],
+      [ "Acts::Result< T, E >", "class_acts_1_1_result.html", null ],
+      [ "Acts::Result< void, E >", "class_acts_1_1_result_3_01void_00_01_e_01_4.html", null ]
+    ] ],
     [ "Acts::detail::SpacePointGridBase", null, [
       [ "Acts::Experimental::SphericalSpacePointGrid", "class_acts_1_1_experimental_1_1_spherical_space_point_grid.html", null ]
     ] ],
@@ -739,8 +745,6 @@ var hierarchy =
     [ "Acts::RefHolder&lt; T &gt;", "struct_acts_1_1_ref_holder.html", null ],
     [ "Acts::RemovePointer&lt; T &gt;", "struct_acts_1_1_remove_pointer.html", null ],
     [ "Acts::RemovePointer&lt; T &gt;", "struct_acts_1_1_remove_pointer_3_01_t_01_4.html", null ],
-    [ "Acts::Result&lt; T, E &gt;", "class_acts_1_1_result.html", null ],
-    [ "Acts::Result&lt; void, E &gt;", "class_acts_1_1_result_3_01void_00_01_e_01_4.html", null ],
     [ "Acts::RzGridVolumeLookup::Config", "struct_acts_1_1_rz_grid_volume_lookup_1_1_config.html", null ],
     [ "Acts::ScopedTimer", "class_acts_1_1_scoped_timer.html", null ],
     [ "Acts::ScoreBasedAmbiguityResolution", "class_acts_1_1_score_based_ambiguity_resolution.html", null ],

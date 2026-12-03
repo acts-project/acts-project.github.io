@@ -133,12 +133,12 @@ $(function(){initNavTree('class_acts_1_1_result_3_01void_00_01_e_01_4.html','','
 <div class="dynheader">
 Inheritance diagram for Acts::Result&lt; void, E &gt;:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_acts_1_1_result_3_01void_00_01_e_01_4__inherit__graph.svg" width="183" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_acts_1_1_result_3_01void_00_01_e_01_4__inherit__graph.svg" width="320" height="216"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
 Collaboration diagram for Acts::Result&lt; void, E &gt;:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_acts_1_1_result_3_01void_00_01_e_01_4__coll__graph.svg" width="183" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_acts_1_1_result_3_01void_00_01_e_01_4__coll__graph.svg" width="320" height="216"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -162,8 +162,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a56cf5be4d2ddc74befdfbbc5544e0f4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor from error.  <br /></td></tr>
 <tr class="memitem:a81f36b8e53451c04b5f0bd3af12c8a2b" id="r_a81f36b8e53451c04b5f0bd3af12c8a2b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81f36b8e53451c04b5f0bd3af12c8a2b">Result</a> (Result&lt; void, E &gt; &amp;&amp;other)=default</td></tr>
 <tr class="memdesc:a81f36b8e53451c04b5f0bd3af12c8a2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor.  <br /></td></tr>
-<tr class="memitem:a6a4f28f263ae0225d000ee6bd8919878" id="r_a6a4f28f263ae0225d000ee6bd8919878"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a6a4f28f263ae0225d000ee6bd8919878">and_then</a> (C &amp;&amp;callable) const &amp;</td></tr>
-<tr class="memdesc:a6a4f28f263ae0225d000ee6bd8919878"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind a function to this result monadically.  <br /></td></tr>
+<tr class="memitem:a6a49d6661b61196d812857ddd4a28351" id="r_a6a49d6661b61196d812857ddd4a28351"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a49d6661b61196d812857ddd4a28351">Result</a> (std::nullopt_t tag) noexcept</td></tr>
+<tr class="memdesc:a6a49d6661b61196d812857ddd4a28351"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a successful void result.  <br /></td></tr>
+<tr class="memitem:a4ee45354aad790a99bc660fd65ba90b6" id="r_a4ee45354aad790a99bc660fd65ba90b6"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; <br />
+requires std::constructible_from&lt;std::optional&lt;E&gt;, std::optional&lt;U&gt;&gt;</td></tr>
+<tr class="memitem:a4ee45354aad790a99bc660fd65ba90b6 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ee45354aad790a99bc660fd65ba90b6">Result</a> (std::optional&lt; U &gt; <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>) noexcept</td></tr>
+<tr class="memdesc:a4ee45354aad790a99bc660fd65ba90b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from an optional error.  <br /></td></tr>
+<tr class="memitem:a924f54515f6ca899b4795fe950283d3e" id="r_a924f54515f6ca899b4795fe950283d3e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a924f54515f6ca899b4795fe950283d3e">and_then</a> (F &amp;&amp;callable) const &amp;</td></tr>
 <tr class="memitem:a7d0d7d200ca8e630e55efca7c1ca04b7" id="r_a7d0d7d200ca8e630e55efca7c1ca04b7"><td class="memItemLeft" align="right" valign="top">E&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d0d7d200ca8e630e55efca7c1ca04b7">error</a> () &amp;&amp;noexcept</td></tr>
 <tr class="memdesc:a7d0d7d200ca8e630e55efca7c1ca04b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the error by-value.  <br /></td></tr>
 <tr class="memitem:a7994a801a6cfcb50993cd57117052bcf" id="r_a7994a801a6cfcb50993cd57117052bcf"><td class="memItemLeft" align="right" valign="top">E &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a> () &amp;noexcept</td></tr>
@@ -173,34 +178,38 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa6aa55645396953967b049bc6da86656" id="r_aa6aa55645396953967b049bc6da86656"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6aa55645396953967b049bc6da86656">ok</a> () const noexcept</td></tr>
 <tr class="memdesc:aa6aa55645396953967b049bc6da86656"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether this result is in the ok state, and no error.  <br /></td></tr>
 <tr class="memitem:a05bc8d47b7af0d3285f2cbf8320af9f2" id="r_a05bc8d47b7af0d3285f2cbf8320af9f2"><td class="memItemLeft" align="right" valign="top">void &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a05bc8d47b7af0d3285f2cbf8320af9f2">operator*</a> () noexcept</td></tr>
-<tr class="memdesc:a05bc8d47b7af0d3285f2cbf8320af9f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a reference into the variant to the valid value.  <br /></td></tr>
+<tr class="memdesc:a05bc8d47b7af0d3285f2cbf8320af9f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a reference to the valid value.  <br /></td></tr>
 <tr class="memitem:abba1e94c0bef933868d66e125228e543" id="r_abba1e94c0bef933868d66e125228e543"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#abba1e94c0bef933868d66e125228e543">operator-&gt;</a> () noexcept</td></tr>
 <tr class="memdesc:abba1e94c0bef933868d66e125228e543"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows to access members of the stored object with <span class="tt">res-&gt;foo</span> similar to <span class="tt">std::optional</span>.  <br /></td></tr>
-<tr class="memitem:a5f004de25b3d68f5fff1fde572801dae" id="r_a5f004de25b3d68f5fff1fde572801dae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f004de25b3d68f5fff1fde572801dae">operator=</a> (const <a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;other)=default</td></tr>
+<tr class="memitem:a5f004de25b3d68f5fff1fde572801dae" id="r_a5f004de25b3d68f5fff1fde572801dae"><td class="memItemLeft" align="right" valign="top">Result&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f004de25b3d68f5fff1fde572801dae">operator=</a> (const Result&lt; void, E &gt; &amp;other)=default</td></tr>
 <tr class="memdesc:a5f004de25b3d68f5fff1fde572801dae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy assignment operator.  <br /></td></tr>
 <tr class="memitem:a7b9f3fa30ba05c7ab0c8d376d033fc90" id="r_a7b9f3fa30ba05c7ab0c8d376d033fc90"><td class="memTemplParams" colspan="2">template&lt;typename E2&gt; </td></tr>
-<tr class="memitem:a7b9f3fa30ba05c7ab0c8d376d033fc90 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b9f3fa30ba05c7ab0c8d376d033fc90">operator=</a> (E2 <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>)</td></tr>
+<tr class="memitem:a7b9f3fa30ba05c7ab0c8d376d033fc90 template"><td class="memItemLeft" align="right" valign="top">Result&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b9f3fa30ba05c7ab0c8d376d033fc90">operator=</a> (E2 <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>)</td></tr>
 <tr class="memdesc:a7b9f3fa30ba05c7ab0c8d376d033fc90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator from an error.  <br /></td></tr>
-<tr class="memitem:ae1e937b8f9f908cccfeda8d22b6dd252" id="r_ae1e937b8f9f908cccfeda8d22b6dd252"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1e937b8f9f908cccfeda8d22b6dd252">operator=</a> (<a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;&amp;other)=default</td></tr>
+<tr class="memitem:ae1e937b8f9f908cccfeda8d22b6dd252" id="r_ae1e937b8f9f908cccfeda8d22b6dd252"><td class="memItemLeft" align="right" valign="top">Result&lt; void, E &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1e937b8f9f908cccfeda8d22b6dd252">operator=</a> (Result&lt; void, E &gt; &amp;&amp;other)=default</td></tr>
 <tr class="memdesc:ae1e937b8f9f908cccfeda8d22b6dd252"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment operator.  <br /></td></tr>
-<tr class="memitem:a435660eba3f124f50c6ee433e42c1fbb" id="r_a435660eba3f124f50c6ee433e42c1fbb"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a435660eba3f124f50c6ee433e42c1fbb">transform</a> (C &amp;&amp;callable) const &amp;</td></tr>
-<tr class="memdesc:a435660eba3f124f50c6ee433e42c1fbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms the value contained in this result.  <br /></td></tr>
+<tr class="memitem:a8b97e7ba68d206a3cd4a8d7acd36fd8d" id="r_a8b97e7ba68d206a3cd4a8d7acd36fd8d"><td class="memItemLeft" align="right" valign="top">Result &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b97e7ba68d206a3cd4a8d7acd36fd8d">operator=</a> (std::nullopt_t tag) noexcept</td></tr>
+<tr class="memdesc:a8b97e7ba68d206a3cd4a8d7acd36fd8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset to success.  <br /></td></tr>
+<tr class="memitem:a52bbaeebb642c100979d1cb64121c9b3" id="r_a52bbaeebb642c100979d1cb64121c9b3"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:a52bbaeebb642c100979d1cb64121c9b3 template"><td class="memItemLeft" align="right" valign="top">Result &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52bbaeebb642c100979d1cb64121c9b3">operator=</a> (std::optional&lt; U &gt; <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>)</td></tr>
+<tr class="memdesc:a52bbaeebb642c100979d1cb64121c9b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assign from an optional error.  <br /></td></tr>
 <tr class="memitem:a8bf32aee596baf3f8bae49194e46f252" id="r_a8bf32aee596baf3f8bae49194e46f252"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8bf32aee596baf3f8bae49194e46f252">value</a> () const</td></tr>
 <tr class="memdesc:a8bf32aee596baf3f8bae49194e46f252"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates this void result and throws if an error is present.  <br /></td></tr>
-<tr class="memitem:a3b0743dbfd49286dbfa3539bc06d9456" id="r_a3b0743dbfd49286dbfa3539bc06d9456"><td class="memItemLeft" align="right" valign="top">std::conditional_t&lt; std::is_reference_v&lt; U &gt;, const void &amp;, void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a3b0743dbfd49286dbfa3539bc06d9456">value_or</a> (U &amp;&amp;v) const &amp;</td></tr>
-<tr class="memdesc:a3b0743dbfd49286dbfa3539bc06d9456"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the valid value from the result object, or returns a default value if no valid value exists.  <br /></td></tr>
+<tr class="memitem:a5f5cce44829bd7ab3ca72d6a490188f5" id="r_a5f5cce44829bd7ab3ca72d6a490188f5"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a5f5cce44829bd7ab3ca72d6a490188f5">value_or</a> (U &amp;&amp;v) const &amp;</td></tr>
+<tr class="memitem:a0bd8212954f9b9fa8640951d8ff8184d" id="r_a0bd8212954f9b9fa8640951d8ff8184d"><td class="memItemLeft" align="right" valign="top">std::conditional_t&lt; std::is_reference_v&lt; U &gt;, const void &amp;, void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_result.html#a0bd8212954f9b9fa8640951d8ff8184d">valueOr</a> (U &amp;&amp;v) const &amp;</td></tr>
+<tr class="memdesc:a0bd8212954f9b9fa8640951d8ff8184d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the valid value from the result object, or returns a default value if no valid value exists.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a92f6eeb87c887bad281cdfc3827aa14b" id="r_a92f6eeb87c887bad281cdfc3827aa14b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92f6eeb87c887bad281cdfc3827aa14b">failure</a> (E <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>)</td></tr>
+<tr class="memitem:a92f6eeb87c887bad281cdfc3827aa14b" id="r_a92f6eeb87c887bad281cdfc3827aa14b"><td class="memItemLeft" align="right" valign="top">static Result&lt; void, E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92f6eeb87c887bad281cdfc3827aa14b">failure</a> (E <a class="el" href="#a7994a801a6cfcb50993cd57117052bcf">error</a>)</td></tr>
 <tr class="memdesc:a92f6eeb87c887bad281cdfc3827aa14b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static factory function to initialize the result in the error state.  <br /></td></tr>
-<tr class="memitem:a1296135c4d85532f98dd67de06d226d5" id="r_a1296135c4d85532f98dd67de06d226d5"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1296135c4d85532f98dd67de06d226d5">success</a> ()</td></tr>
+<tr class="memitem:a1296135c4d85532f98dd67de06d226d5" id="r_a1296135c4d85532f98dd67de06d226d5"><td class="memItemLeft" align="right" valign="top">static Result&lt; void, E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1296135c4d85532f98dd67de06d226d5">success</a> ()</td></tr>
 <tr class="memdesc:a1296135c4d85532f98dd67de06d226d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static factory function to initialize the result in the ok state.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename E&gt;<br />
 class Acts::Result&lt; void, E &gt;</div><p>Template specialization for the void case. </p>
-<p>This specialization handles the case where there is no actual return value, but an error might be returned. Returning the error directly would make handling different from other functions using the <span class="tt">Result&lt;T, E&gt;</span> mechanism. <span class="tt">Result&lt;void, E&gt;</span> does not have the dereference operator, and value methods. The static <span class="tt">success</span> factory does not accept a value. </p><dl class="section note"><dt>Note</dt><dd>To ease usage, this <span class="tt">Result&lt;void, E&gt;</span> is default constructible in the <em>ok</em> state, whereas <span class="tt">Result&lt;T, E&gt;</span> is not. </dd></dl>
+<p>This specialization handles the case where there is no actual return value, but an error might be returned. Returning the error directly would make handling different from other functions using the <span class="tt">Result&lt;T, E&gt;</span> mechanism. <span class="tt">Result&lt;void, E&gt;::value()</span> checks for success without returning a value. The static <span class="tt">success</span> factory does not accept a value. </p><dl class="section note"><dt>Note</dt><dd>To ease usage, this <span class="tt">Result&lt;void, E&gt;</span> is default constructible in the <em>ok</em> state, whereas <span class="tt">Result&lt;T, E&gt;</span> is not. </dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">E</td><td>The type of the error </td></tr>
@@ -209,7 +218,7 @@ class Acts::Result&lt; void, E &gt;</div><p>Template specialization for the void
 </dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8330d0c2d22cb5b2aa4d1176d16127c5" name="a8330d0c2d22cb5b2aa4d1176d16127c5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8330d0c2d22cb5b2aa4d1176d16127c5">&#9670;&#160;</a></span>Result() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8330d0c2d22cb5b2aa4d1176d16127c5">&#9670;&#160;</a></span>Result() <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -244,7 +253,7 @@ template&lt;typename E&gt; </div>
 </div>
 </div>
 <a id="a81f36b8e53451c04b5f0bd3af12c8a2b" name="a81f36b8e53451c04b5f0bd3af12c8a2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a81f36b8e53451c04b5f0bd3af12c8a2b">&#9670;&#160;</a></span>Result() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a81f36b8e53451c04b5f0bd3af12c8a2b">&#9670;&#160;</a></span>Result() <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -279,7 +288,7 @@ template&lt;typename E&gt; </div>
 </div>
 </div>
 <a id="a56cf5be4d2ddc74befdfbbc5544e0f4f" name="a56cf5be4d2ddc74befdfbbc5544e0f4f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a56cf5be4d2ddc74befdfbbc5544e0f4f">&#9670;&#160;</a></span>Result() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a56cf5be4d2ddc74befdfbbc5544e0f4f">&#9670;&#160;</a></span>Result() <span class="overload">[3/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -321,9 +330,82 @@ template&lt;typename E2&gt; </div>
 
 </div>
 </div>
+<a id="a4ee45354aad790a99bc660fd65ba90b6" name="a4ee45354aad790a99bc660fd65ba90b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ee45354aad790a99bc660fd65ba90b6">&#9670;&#160;</a></span>Result() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename E&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; <br />
+requires std::constructible_from&lt;std::optional&lt;E&gt;, std::optional&lt;U&gt;&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::Result </td>
+          <td>(</td>
+          <td class="paramtype">std::optional&lt; U &gt;</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct from an optional error. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>The error to store, or an empty optional for success. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6a49d6661b61196d812857ddd4a28351" name="a6a49d6661b61196d812857ddd4a28351"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a49d6661b61196d812857ddd4a28351">&#9670;&#160;</a></span>Result() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::Result </td>
+          <td>(</td>
+          <td class="paramtype">std::nullopt_t</td>          <td class="paramname"><span class="paramname"><em>tag</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct a successful void result. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tag</td><td>The empty optional tag. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a6a4f28f263ae0225d000ee6bd8919878" name="a6a4f28f263ae0225d000ee6bd8919878"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6a4f28f263ae0225d000ee6bd8919878">&#9670;&#160;</a></span>and_then()</h2>
+<a id="a924f54515f6ca899b4795fe950283d3e" name="a924f54515f6ca899b4795fe950283d3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a924f54515f6ca899b4795fe950283d3e">&#9670;&#160;</a></span>and_then()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -331,24 +413,19 @@ template&lt;typename E2&gt; </div>
         <tr>
           <td class="memname">auto <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::and_then </td>
           <td>(</td>
-          <td class="paramtype">C &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>callable</em></span></td><td>)</td>
+          <td class="paramtype">F &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>callable</em></span></td><td>)</td>
           <td> const &amp;</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Bind a function to this result monadically. </p>
-<p>This function takes a function <span class="tt">f</span> and, if this result contains a valid value <span class="tt">x</span>, returns <span class="tt">f(x)</span>. If the type of <span class="tt">x</span> is <span class="tt">T</span>, then <span class="tt">f</span> is expected to accept type <span class="tt">T</span> and return <span class="tt">Result&lt;U&gt;</span>. In this case, <span class="tt">transform</span> would return the unhelpful type <span class="tt">Result&lt;Result&lt;U&gt;&gt;</span>, so <span class="tt">and_then</span> strips away the outer layer to return <span class="tt">Result&lt;U&gt;</span>. If the value is invalid, this returns an invalid value in <span class="tt">Result&lt;U&gt;</span>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">callable</td><td>The transformation function to apply. </td></tr>
+    <tr><td class="paramname">callable</td><td>Function returning a result with the same error type. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>This is the lvalue version. </dd>
-<dd>
-This functions is <span class="tt">&gt;&gt;=</span> on the functor in <span class="tt">A</span> of <span class="tt">Result&lt;A, E&gt;</span>. </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>The modified valid value if exists, or an error otherwise. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The callback result on success, or the original error. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000092">Deprecated</a></b></dt><dd>Use andThen(). </dd></dl>
 
 </div>
 </div>
@@ -457,7 +534,7 @@ template&lt;typename E&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::failure </td>
+          <td class="memname">Result&lt; void, E &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::failure </td>
           <td>(</td>
           <td class="paramtype">E</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
           <td></td>
@@ -534,9 +611,9 @@ template&lt;typename E&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Returns a reference into the variant to the valid value. </p>
+<p>Returns a reference to the valid value. </p>
 <dl class="section note"><dt>Note</dt><dd>If <span class="tt">!res.ok()</span>, this method will abort (noexcept) </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>Reference to value stored in the variant. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Reference to value stored in the result. </dd></dl>
 
 </div>
 </div>
@@ -565,12 +642,12 @@ template&lt;typename E&gt; </div>
 
 <p>Allows to access members of the stored object with <span class="tt">res-&gt;foo</span> similar to <span class="tt">std::optional</span>. </p>
 <dl class="section note"><dt>Note</dt><dd>If <span class="tt">!res.ok()</span>, this method will abort (noexcept) </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>Pointer to value stored in the variant. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to value stored in the result. </dd></dl>
 
 </div>
 </div>
 <a id="a5f004de25b3d68f5fff1fde572801dae" name="a5f004de25b3d68f5fff1fde572801dae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f004de25b3d68f5fff1fde572801dae">&#9670;&#160;</a></span>operator=() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f004de25b3d68f5fff1fde572801dae">&#9670;&#160;</a></span>operator=() <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -581,9 +658,9 @@ template&lt;typename E&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
+          <td class="memname">Result&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td class="paramtype">const Result&lt; void, E &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -606,7 +683,7 @@ template&lt;typename E&gt; </div>
 </div>
 </div>
 <a id="a7b9f3fa30ba05c7ab0c8d376d033fc90" name="a7b9f3fa30ba05c7ab0c8d376d033fc90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7b9f3fa30ba05c7ab0c8d376d033fc90">&#9670;&#160;</a></span>operator=() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b9f3fa30ba05c7ab0c8d376d033fc90">&#9670;&#160;</a></span>operator=() <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -616,7 +693,7 @@ template&lt;typename E&gt; </div>
 template&lt;typename E2&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
+          <td class="memname">Result&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
           <td>(</td>
           <td class="paramtype">E2</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
           <td></td>
@@ -642,7 +719,7 @@ template&lt;typename E2&gt; </div>
 </div>
 </div>
 <a id="ae1e937b8f9f908cccfeda8d22b6dd252" name="ae1e937b8f9f908cccfeda8d22b6dd252"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae1e937b8f9f908cccfeda8d22b6dd252">&#9670;&#160;</a></span>operator=() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1e937b8f9f908cccfeda8d22b6dd252">&#9670;&#160;</a></span>operator=() <span class="overload">[3/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -653,9 +730,9 @@ template&lt;typename E&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
+          <td class="memname">Result&lt; void, E &gt; &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td class="paramtype">Result&lt; void, E &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -677,6 +754,72 @@ template&lt;typename E&gt; </div>
 
 </div>
 </div>
+<a id="a8b97e7ba68d206a3cd4a8d7acd36fd8d" name="a8b97e7ba68d206a3cd4a8d7acd36fd8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b97e7ba68d206a3cd4a8d7acd36fd8d">&#9670;&#160;</a></span>operator=() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Result &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">std::nullopt_t</td>          <td class="paramname"><span class="paramname"><em>tag</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reset to success. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tag</td><td>The empty optional tag. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>This result after assignment. </dd></dl>
+
+</div>
+</div>
+<a id="a52bbaeebb642c100979d1cb64121c9b3" name="a52bbaeebb642c100979d1cb64121c9b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52bbaeebb642c100979d1cb64121c9b3">&#9670;&#160;</a></span>operator=() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename E&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">Result &amp; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">std::optional&lt; U &gt;</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Assign from an optional error. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>The error to store, or an empty optional for success. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>This result after assignment. </dd></dl>
+
+</div>
+</div>
 <a id="a1296135c4d85532f98dd67de06d226d5" name="a1296135c4d85532f98dd67de06d226d5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1296135c4d85532f98dd67de06d226d5">&#9670;&#160;</a></span>success()</h2>
 
@@ -689,7 +832,7 @@ template&lt;typename E&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a8e3069644a04baa48477a237b910d9b3">Result</a>&lt; void, E &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::success </td>
+          <td class="memname">Result&lt; void, E &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::success </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -704,36 +847,6 @@ template&lt;typename E&gt; </div>
 
 <p>Static factory function to initialize the result in the ok state. </p>
 <dl class="section return"><dt>Returns</dt><dd>Result object, in ok state </dd></dl>
-
-</div>
-</div>
-<a id="a435660eba3f124f50c6ee433e42c1fbb" name="a435660eba3f124f50c6ee433e42c1fbb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a435660eba3f124f50c6ee433e42c1fbb">&#9670;&#160;</a></span>transform()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::transform </td>
-          <td>(</td>
-          <td class="paramtype">C &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>callable</em></span></td><td>)</td>
-          <td> const &amp;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Transforms the value contained in this result. </p>
-<p>Applying a function <span class="tt">f</span> to a valid value <span class="tt">x</span> returns <span class="tt">f(x)</span>, while applying <span class="tt">f</span> to an invalid value returns another invalid value.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">callable</td><td>The transformation function to apply. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section note"><dt>Note</dt><dd>This is the lvalue version. </dd>
-<dd>
-This functions is <span class="tt">fmap</span> on the functor in <span class="tt">A</span> of <span class="tt">Result&lt;A, E&gt;</span>. </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>The modified valid value if exists, or an error otherwise. </dd></dl>
 
 </div>
 </div>
@@ -765,14 +878,39 @@ template&lt;typename E&gt; </div>
 
 </div>
 </div>
-<a id="a3b0743dbfd49286dbfa3539bc06d9456" name="a3b0743dbfd49286dbfa3539bc06d9456"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b0743dbfd49286dbfa3539bc06d9456">&#9670;&#160;</a></span>value_or()</h2>
+<a id="a5f5cce44829bd7ab3ca72d6a490188f5" name="a5f5cce44829bd7ab3ca72d6a490188f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f5cce44829bd7ab3ca72d6a490188f5">&#9670;&#160;</a></span>value_or()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::conditional_t&lt; std::is_reference_v&lt; U &gt;, const void &amp;, void &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::value_or </td>
+          <td class="memname">decltype(auto) <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::value_or </td>
+          <td>(</td>
+          <td class="paramtype">U &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td> const &amp;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>The fallback value to use on failure. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The stored value or the fallback. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000090">Deprecated</a></b></dt><dd>Use valueOr(). </dd></dl>
+
+</div>
+</div>
+<a id="a0bd8212954f9b9fa8640951d8ff8184d" name="a0bd8212954f9b9fa8640951d8ff8184d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bd8212954f9b9fa8640951d8ff8184d">&#9670;&#160;</a></span>valueOr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::conditional_t&lt; std::is_reference_v&lt; U &gt;, const void &amp;, void &gt; <a class="el" href="class_acts_1_1_result.html">Acts::Result</a>&lt; void, E &gt;::valueOr </td>
           <td>(</td>
           <td class="paramtype">U &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
           <td> const &amp;</td>
@@ -789,7 +927,7 @@ template&lt;typename E&gt; </div>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>This is the lvalue version. </dd>
 <dd>
-This function always returns by value. </dd></dl>
+An lvalue fallback yields a reference, an rvalue fallback yields a value. </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>Either the valid value, or the given substitute. </dd></dl>
 
 </div>

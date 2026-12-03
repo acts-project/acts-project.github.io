@@ -1,5 +1,13 @@
 var NAVTREEINDEX80 =
 {
+"struct_acts_1_1_track_at_vertex.html#a67639e906cd264660a06a59f67bf599d":[6,0,0,406,6],
+"struct_acts_1_1_track_at_vertex.html#a67639e906cd264660a06a59f67bf599d":[8,0,0,412,6],
+"struct_acts_1_1_track_at_vertex.html#a8cdfdadf6827caf8097081d3aa5f3b60":[6,0,0,406,7],
+"struct_acts_1_1_track_at_vertex.html#a8cdfdadf6827caf8097081d3aa5f3b60":[8,0,0,412,7],
+"struct_acts_1_1_track_at_vertex.html#a95809671c89a42218e024b025c16c398":[6,0,0,406,5],
+"struct_acts_1_1_track_at_vertex.html#a95809671c89a42218e024b025c16c398":[8,0,0,412,5],
+"struct_acts_1_1_track_at_vertex.html#aaa5e0c23dafc8d497d9421d188fb8b19":[6,0,0,406,1],
+"struct_acts_1_1_track_at_vertex.html#aaa5e0c23dafc8d497d9421d188fb8b19":[8,0,0,412,1],
 "struct_acts_1_1_track_density_vertex_finder_1_1_config.html":[6,0,0,408,0],
 "struct_acts_1_1_track_density_vertex_finder_1_1_config.html":[8,0,0,414,0],
 "struct_acts_1_1_track_density_vertex_finder_1_1_config.html#aeb1fd39ab4c2e690543c3e17f36c734a":[6,0,0,408,0,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX80 =
 "struct_acts_1_1_transform3_json_converter_1_1_options.html#a328243a6d3fd16b3b7af8049ab45d8ce":[8,0,0,14,0,0],
 "struct_acts_1_1_triplet_seed_finder_1_1_config.html":[6,0,0,434,0],
 "struct_acts_1_1_triplet_seed_finder_1_1_config.html":[8,0,0,440,0],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a125afabc9c3413738ec6786e7271b246":[6,0,0,434,0,6],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a125afabc9c3413738ec6786e7271b246":[8,0,0,440,0,6],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2ab085da515e074758ee85d32396bbd8":[6,0,0,434,0,1],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2ab085da515e074758ee85d32396bbd8":[8,0,0,440,0,1],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2b53ee52ca5a8e67699a16f6a82fe150":[6,0,0,434,0,3],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2b53ee52ca5a8e67699a16f6a82fe150":[8,0,0,440,0,3],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3222ca8e4e50ad639009caec135762e4":[6,0,0,434,0,10],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3222ca8e4e50ad639009caec135762e4":[8,0,0,440,0,10],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3689f281628a3346aa3df4afd061a200":[6,0,0,434,0,5]
+"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a125afabc9c3413738ec6786e7271b246":[6,0,0,434,0,6]
 };

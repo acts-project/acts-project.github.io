@@ -1,5 +1,13 @@
 var NAVTREEINDEX78 =
 {
+"struct_acts_1_1_ref_holder.html#afeaf3d802d762b433cbf4ea074788057":[8,0,0,359,4],
+"struct_acts_1_1_remove_pointer.html":[6,0,0,355],
+"struct_acts_1_1_remove_pointer.html":[8,0,0,361],
+"struct_acts_1_1_remove_pointer.html#a5fc62c15e5752255e084baed34703464":[6,0,0,355,0],
+"struct_acts_1_1_remove_pointer.html#a5fc62c15e5752255e084baed34703464":[8,0,0,361,0],
+"struct_acts_1_1_remove_pointer_3_01_t_01_4.html":[6,0,0,356],
+"struct_acts_1_1_remove_pointer_3_01_t_01_4.html":[8,0,0,362],
+"struct_acts_1_1_remove_pointer_3_01_t_01_4.html#a07a32634408556efd71eff1ceddf0f4c":[6,0,0,356,0],
 "struct_acts_1_1_remove_pointer_3_01_t_01_4.html#a07a32634408556efd71eff1ceddf0f4c":[8,0,0,362,0],
 "struct_acts_1_1_remove_pointer_3_01_t_01_4.html#a1d729ed4c289f41c66e8647c4b2b759b":[6,0,0,356,1],
 "struct_acts_1_1_remove_pointer_3_01_t_01_4.html#a1d729ed4c289f41c66e8647c4b2b759b":[8,0,0,362,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX78 =
 "struct_acts_1_1_straight_line_stepper_1_1_state.html#aadeddf8df7bd05da836e7aa9adddac6d":[8,0,0,388,2,0],
 "struct_acts_1_1_straight_line_stepper_1_1_state.html#ab39d7d10051950389c6b3433cb94f8f8":[6,0,0,382,2,4],
 "struct_acts_1_1_straight_line_stepper_1_1_state.html#ab39d7d10051950389c6b3433cb94f8f8":[8,0,0,388,2,4],
-"struct_acts_1_1_straight_line_stepper_1_1_state.html#acb5d9620aa5bb80c0b473c4275df456f":[6,0,0,382,2,6],
-"struct_acts_1_1_straight_line_stepper_1_1_state.html#acb5d9620aa5bb80c0b473c4275df456f":[8,0,0,388,2,6],
-"struct_acts_1_1_straight_line_stepper_1_1_state.html#adf816302a1f2caef55827b8b4006149a":[6,0,0,382,2,1],
-"struct_acts_1_1_straight_line_stepper_1_1_state.html#adf816302a1f2caef55827b8b4006149a":[8,0,0,388,2,1],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html":[8,0,0,13,0],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a0228b6f3bf61608d70c1eccc5353181d":[8,0,0,13,0,0],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a58f78ec7bdd22e3086b0388631323c26":[8,0,0,13,0,2],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a656dc079210078a31fb4860522909ce6":[8,0,0,13,0,3],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#aeaac5fe821760f51006dfc9635cfa482":[8,0,0,13,0,1]
+"struct_acts_1_1_straight_line_stepper_1_1_state.html#acb5d9620aa5bb80c0b473c4275df456f":[6,0,0,382,2,6]
 };

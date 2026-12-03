@@ -1,5 +1,13 @@
 var NAVTREEINDEX65 =
 {
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html":[6,0,0,14,0],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html":[8,0,0,20,0],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[6,0,0,14,0,0],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a0732eea8a9989f8cf4e5e387833c55a7":[8,0,0,20,0,0],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[6,0,0,14,0,3],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a3529c2967ca59d834bd96817527ce96f":[8,0,0,20,0,3],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[6,0,0,14,0,7],
+"struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a4f9022577ec913e22e2f7eb98a05b5f7":[8,0,0,20,0,7],
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a6949275c388d6517986985614c617d03":[6,0,0,14,0,8],
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#a6949275c388d6517986985614c617d03":[8,0,0,20,0,8],
 "struct_acts_1_1_adaptive_grid_density_vertex_finder_1_1_config.html#abbcff7b034827a5ff7a1cbc10cc8a60c":[6,0,0,14,0,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX65 =
 "struct_acts_1_1_axis_spec_1_1_equidistant_params.html#acffe6d2d88c1267c5ffe48d1453cdf61":[8,0,0,46,1,3],
 "struct_acts_1_1_axis_spec_1_1_variable_params.html":[6,0,0,40,2],
 "struct_acts_1_1_axis_spec_1_1_variable_params.html":[8,0,0,46,2],
-"struct_acts_1_1_axis_spec_1_1_variable_params.html#aa744bd079679e5020abcb14b24fd00ec":[6,0,0,40,2,1],
-"struct_acts_1_1_axis_spec_1_1_variable_params.html#aa744bd079679e5020abcb14b24fd00ec":[8,0,0,46,2,1],
-"struct_acts_1_1_axis_spec_1_1_variable_params.html#aec4edb15c3bf62d94b206f027dbb41ff":[6,0,0,40,2,0],
-"struct_acts_1_1_axis_spec_1_1_variable_params.html#aec4edb15c3bf62d94b206f027dbb41ff":[8,0,0,46,2,0],
-"struct_acts_1_1_axis_spec_options.html":[6,0,0,41],
-"struct_acts_1_1_axis_spec_options.html":[8,0,0,47],
-"struct_acts_1_1_axis_spec_options.html#a21676d088f97b13fdfb5691cb653f246":[6,0,0,41,0],
-"struct_acts_1_1_axis_spec_options.html#a21676d088f97b13fdfb5691cb653f246":[8,0,0,47,0],
-"struct_acts_1_1_axis_spec_options.html#a60bfa8326059970640b0f4dea3cbaca2":[6,0,0,41,3]
+"struct_acts_1_1_axis_spec_1_1_variable_params.html#aa744bd079679e5020abcb14b24fd00ec":[6,0,0,40,2,1]
 };

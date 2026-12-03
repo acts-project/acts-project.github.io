@@ -1,5 +1,13 @@
 var NAVTREEINDEX77 =
 {
+"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ad0351df2835f7ae791b3f82746faef67":[8,0,0,316,3],
+"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ae12bcb2f5966295669734baefe29dab1":[6,0,0,310,1],
+"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ae12bcb2f5966295669734baefe29dab1":[8,0,0,316,1],
+"struct_acts_1_1_particle_data.html":[6,0,0,315],
+"struct_acts_1_1_particle_data.html":[8,0,0,321],
+"struct_acts_1_1_particle_data.html#a1340a640ff69e7de70f51118ed44457c":[6,0,0,315,1],
+"struct_acts_1_1_particle_data.html#a1340a640ff69e7de70f51118ed44457c":[8,0,0,321,1],
+"struct_acts_1_1_particle_data.html#a52302036fe8ebf75a9a540b5710f1233":[6,0,0,315,0],
 "struct_acts_1_1_particle_data.html#a52302036fe8ebf75a9a540b5710f1233":[8,0,0,321,0],
 "struct_acts_1_1_particle_data.html#a5bc1dde2638a8ef882c941196298b61b":[6,0,0,315,2],
 "struct_acts_1_1_particle_data.html#a5bc1dde2638a8ef882c941196298b61b":[8,0,0,321,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX77 =
 "struct_acts_1_1_ref_holder.html#ac2cbb2493b017c3586bff470d5ef19b5":[8,0,0,359,3],
 "struct_acts_1_1_ref_holder.html#ac6ee45189cb557ade8b2e774d844df57":[6,0,0,353,8],
 "struct_acts_1_1_ref_holder.html#ac6ee45189cb557ade8b2e774d844df57":[8,0,0,359,8],
-"struct_acts_1_1_ref_holder.html#afeaf3d802d762b433cbf4ea074788057":[6,0,0,353,4],
-"struct_acts_1_1_ref_holder.html#afeaf3d802d762b433cbf4ea074788057":[8,0,0,359,4],
-"struct_acts_1_1_remove_pointer.html":[6,0,0,355],
-"struct_acts_1_1_remove_pointer.html":[8,0,0,361],
-"struct_acts_1_1_remove_pointer.html#a5fc62c15e5752255e084baed34703464":[6,0,0,355,0],
-"struct_acts_1_1_remove_pointer.html#a5fc62c15e5752255e084baed34703464":[8,0,0,361,0],
-"struct_acts_1_1_remove_pointer_3_01_t_01_4.html":[6,0,0,356],
-"struct_acts_1_1_remove_pointer_3_01_t_01_4.html":[8,0,0,362],
-"struct_acts_1_1_remove_pointer_3_01_t_01_4.html#a07a32634408556efd71eff1ceddf0f4c":[6,0,0,356,0]
+"struct_acts_1_1_ref_holder.html#afeaf3d802d762b433cbf4ea074788057":[6,0,0,353,4]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX75 =
 {
+"struct_acts_1_1_iterative_vertex_finder_1_1_state.html#abe4dcb8991eae56af183590cb1834c89":[8,0,0,230,1,2],
+"struct_acts_1_1_iterative_vertex_finder_1_1_state.html#accc21202a4ef0bc65bad1c4ff58b7385":[6,0,0,224,1,3],
+"struct_acts_1_1_iterative_vertex_finder_1_1_state.html#accc21202a4ef0bc65bad1c4ff58b7385":[8,0,0,230,1,3],
+"struct_acts_1_1_json_surfaces_reader_1_1_options.html":[8,0,0,8,0],
+"struct_acts_1_1_json_surfaces_reader_1_1_options.html#a57e0b29472eaed7612f4c352b68d3eea":[8,0,0,8,0,1],
+"struct_acts_1_1_json_surfaces_reader_1_1_options.html#a8037eec28ccc78bce7a51eb7c06a215e":[8,0,0,8,0,0],
+"struct_acts_1_1_kalman_fitter_extensions.html":[5,13,17],
+"struct_acts_1_1_kalman_fitter_extensions.html#a012886161318b7ef7b80ae9445104f0f":[5,13,17,11],
 "struct_acts_1_1_kalman_fitter_extensions.html#a06733afeb43462b8ee35d45662c02784":[5,13,17,7],
 "struct_acts_1_1_kalman_fitter_extensions.html#a07720c7dd0207e4e553ae5d60b2fa826":[5,13,17,13],
 "struct_acts_1_1_kalman_fitter_extensions.html#a308d00114e629e536e844f2f26f283e4":[5,13,17,10],
@@ -241,13 +249,5 @@ var NAVTREEINDEX75 =
 "struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html":[8,0,0,11,0],
 "struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a03458ebd39b878843ca3267fd411c129":[8,0,0,11,0,11],
 "struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a1fe8b8ea3d3a9dc6f40298322ba8f96e":[8,0,0,11,0,12],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a3f21656720a02a046fc53ea9c4990e90":[8,0,0,11,0,5],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a622a3e3abd0fb89ad38142e83306237b":[8,0,0,11,0,13],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a72d7b093a5438e95495054fa3c7a03ab":[8,0,0,11,0,0],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a94505601e945a50a99b0de5ad5066806":[8,0,0,11,0,4],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#aa0954fa684b22f5606a2dfb1f99dec02":[8,0,0,11,0,7],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#aaa040163b118207defdf856c937623d1":[8,0,0,11,0,8],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ac10b44c3e812160d82bf82dd6eca85d7":[8,0,0,11,0,10],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ad5c3093b2432ca94921320359834c52b":[8,0,0,11,0,3],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#adadf65077d823e2562cf062dae00c7e9":[8,0,0,11,0,1]
+"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a3f21656720a02a046fc53ea9c4990e90":[8,0,0,11,0,5]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX89 =
 {
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a114ea14a8a5d8c0bde4f971b844868fb":[8,0,3,42,0,4],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a2e01a2a9371d33b2344e9cae4149e31c":[6,0,4,29,0,12],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a2e01a2a9371d33b2344e9cae4149e31c":[8,0,3,42,0,12],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a396fde12312501cacfccc1c5935e1d1c":[6,0,4,29,0,9],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a396fde12312501cacfccc1c5935e1d1c":[8,0,3,42,0,9],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a5ff35ace63fdd9466836c5c682c3f444":[6,0,4,29,0,3],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#a5ff35ace63fdd9466836c5c682c3f444":[8,0,3,42,0,3],
+"structdetray_1_1brute__force__collection_1_1brute__forcer.html#aa1d1c5c15a15095959196f34d5dc432b":[6,0,4,29,0,1],
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html#aa1d1c5c15a15095959196f34d5dc432b":[8,0,3,42,0,1],
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html#aae78c406adca4cb4750c6304ed7475a6":[6,0,4,29,0,7],
 "structdetray_1_1brute__force__collection_1_1brute__forcer.html#aae78c406adca4cb4750c6304ed7475a6":[8,0,3,42,0,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX89 =
 "structdetray_1_1cylinder__portal__config.html#a5cb180ece5f61fb6d276fafdcd329913":[8,0,3,66,2],
 "structdetray_1_1cylinder__portal__config.html#a66857bc81023b1c21a3b7507f498b678":[6,0,4,53,14],
 "structdetray_1_1cylinder__portal__config.html#a66857bc81023b1c21a3b7507f498b678":[8,0,3,66,14],
-"structdetray_1_1cylinder__portal__config.html#a70cc0188d7ef8a883d11ac3e2834ed4a":[6,0,4,53,8],
-"structdetray_1_1cylinder__portal__config.html#a70cc0188d7ef8a883d11ac3e2834ed4a":[8,0,3,66,8],
-"structdetray_1_1cylinder__portal__config.html#a75b9de98bd38ce8f91e3b16c7da1ec5e":[6,0,4,53,23],
-"structdetray_1_1cylinder__portal__config.html#a75b9de98bd38ce8f91e3b16c7da1ec5e":[8,0,3,66,23],
-"structdetray_1_1cylinder__portal__config.html#a75c4c8ed91d3ef8fdf33adc7c12a208d":[6,0,4,53,1],
-"structdetray_1_1cylinder__portal__config.html#a75c4c8ed91d3ef8fdf33adc7c12a208d":[8,0,3,66,1],
-"structdetray_1_1cylinder__portal__config.html#a7ce6cdb104e4b64b6a816213bc9a7b7b":[6,0,4,53,4],
-"structdetray_1_1cylinder__portal__config.html#a7ce6cdb104e4b64b6a816213bc9a7b7b":[8,0,3,66,4],
-"structdetray_1_1cylinder__portal__config.html#a7d20028a78f7b6433b34b2d290dee2ba":[6,0,4,53,20]
+"structdetray_1_1cylinder__portal__config.html#a70cc0188d7ef8a883d11ac3e2834ed4a":[6,0,4,53,8]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX69 =
 {
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html":[8,0,0,3,6,2],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a00d357b2ed736dd1a26352636a77c99d":[6,0,0,1,6,2,3],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a00d357b2ed736dd1a26352636a77c99d":[8,0,0,3,6,2,3],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a1c8174dff52f877ec429a2897c24a053":[6,0,0,1,6,2,6],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a1c8174dff52f877ec429a2897c24a053":[8,0,0,3,6,2,6],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a2716efe7cb3a400719be0994b2e08cff":[6,0,0,1,6,2,5],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a2716efe7cb3a400719be0994b2e08cff":[8,0,0,3,6,2,5],
+"struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a34499ce43d4024a65ba4e8907c934664":[6,0,0,1,6,2,4],
 "struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a34499ce43d4024a65ba4e8907c934664":[8,0,0,3,6,2,4],
 "struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a7e34c49ac7127c0ec751ed0071ac76d7":[6,0,0,1,6,2,2],
 "struct_acts_1_1_experimental_1_1_composite_space_point_line_fitter_1_1_fit_options.html#a7e34c49ac7127c0ec751ed0071ac76d7":[8,0,0,3,6,2,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX69 =
 "struct_acts_1_1_experimental_1_1_gbts_bin_link.html#abc2ab2ac88f80f003e57886fb1f19e37":[8,0,0,3,22,0],
 "struct_acts_1_1_experimental_1_1_gbts_bin_link.html#abe74b7413267afa0af8a722d17679f80":[6,0,0,1,22,3],
 "struct_acts_1_1_experimental_1_1_gbts_bin_link.html#abe74b7413267afa0af8a722d17679f80":[8,0,0,3,22,3],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html":[6,0,0,1,23],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html":[8,0,0,3,23],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#a1ad077e3da70967139b279fc56f79cfa":[6,0,0,1,23,2],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#a1ad077e3da70967139b279fc56f79cfa":[8,0,0,3,23,2],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ad588ebbd394be80200f9d279d637482c":[6,0,0,1,23,0],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ad588ebbd394be80200f9d279d637482c":[8,0,0,3,23,0],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ae763a1d34d12fad27cc23470899e1d59":[6,0,0,1,23,1],
-"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ae763a1d34d12fad27cc23470899e1d59":[8,0,0,3,23,1],
-"struct_acts_1_1_experimental_1_1_gbts_edge.html":[6,0,0,1,24]
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html":[6,0,0,1,23]
 };

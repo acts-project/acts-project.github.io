@@ -1,5 +1,13 @@
 var NAVTREEINDEX70 =
 {
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html":[8,0,0,3,23],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#a1ad077e3da70967139b279fc56f79cfa":[6,0,0,1,23,2],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#a1ad077e3da70967139b279fc56f79cfa":[8,0,0,3,23,2],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ad588ebbd394be80200f9d279d637482c":[6,0,0,1,23,0],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ad588ebbd394be80200f9d279d637482c":[8,0,0,3,23,0],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ae763a1d34d12fad27cc23470899e1d59":[6,0,0,1,23,1],
+"struct_acts_1_1_experimental_1_1_gbts_connection_table.html#ae763a1d34d12fad27cc23470899e1d59":[8,0,0,3,23,1],
+"struct_acts_1_1_experimental_1_1_gbts_edge.html":[6,0,0,1,24],
 "struct_acts_1_1_experimental_1_1_gbts_edge.html":[8,0,0,3,24],
 "struct_acts_1_1_experimental_1_1_gbts_edge.html#a1f26659b946083de750d6ca6363e51bf":[6,0,0,1,24,6],
 "struct_acts_1_1_experimental_1_1_gbts_edge.html#a1f26659b946083de750d6ca6363e51bf":[8,0,0,3,24,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX70 =
 "struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_derived_config.html#ad217ab8559d02260a71fde067999ab79":[8,0,0,3,40,1,1],
 "struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_options.html":[6,0,0,1,40,2],
 "struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_options.html":[8,0,0,3,40,2],
-"struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_options.html#abdfff1f6ff1cb212b21ff87a89422b70":[6,0,0,1,40,2,0],
-"struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_options.html#abdfff1f6ff1cb212b21ff87a89422b70":[8,0,0,3,40,2,0],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html":[5,13,6],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#a0478f79f75de203b2879708b2c32936e":[5,13,6,8],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#a26648638d331daa29debaaed1a716750":[5,13,6,2],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#a5fe189ea410d2b8ad9bb18cfb348ed8f":[5,13,6,10],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#a8d2ae5a4badbe0cd03db13d2bb032a0c":[5,13,6,7],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#aa1a4748ebccbed22d91a8f67de688e89":[5,13,6,9],
-"struct_acts_1_1_experimental_1_1_gx2_fitter_extensions.html#ab4a3da3bea12d5b68895052b12feb50a":[5,13,6,6]
+"struct_acts_1_1_experimental_1_1_graph_based_track_seeder_1_1_options.html#abdfff1f6ff1cb212b21ff87a89422b70":[6,0,0,1,40,2,0]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX91 =
 {
+"structdetray_1_1eigen.html#ad88cb1308d9888be0fd1714ada8d295f":[6,0,4,63,0],
+"structdetray_1_1eigen.html#ad88cb1308d9888be0fd1714ada8d295f":[8,0,3,76,0],
+"structdetray_1_1electron.html":[6,0,4,64],
+"structdetray_1_1electron.html":[8,0,3,77],
+"structdetray_1_1electron.html#af9a7eae6a0b9917520bd1cf4da09f4db":[6,0,4,64,0],
+"structdetray_1_1electron.html#af9a7eae6a0b9917520bd1cf4da09f4db":[8,0,3,77,0],
+"structdetray_1_1endcap__generator__config.html":[6,0,4,66],
+"structdetray_1_1endcap__generator__config.html":[8,0,3,79],
 "structdetray_1_1endcap__generator__config.html#a23b02149e537ba3993018706158757a7":[6,0,4,66,25],
 "structdetray_1_1endcap__generator__config.html#a23b02149e537ba3993018706158757a7":[8,0,3,79,25],
 "structdetray_1_1endcap__generator__config.html#a2935582da50369795f0cdc7d2ca32b77":[6,0,4,66,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX91 =
 "structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html":[6,0,4,86],
 "structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html":[8,0,3,99],
 "structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a28e2b7a60d0aca5617046f97eba448e2":[6,0,4,86,0],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a28e2b7a60d0aca5617046f97eba448e2":[8,0,3,99,0],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a469769da9969fdd35c1e844d76333e8c":[6,0,4,86,1],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a469769da9969fdd35c1e844d76333e8c":[8,0,3,99,1],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a717a8797f949c6e0792533c4ed1aeffa":[6,0,4,86,2],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a717a8797f949c6e0792533c4ed1aeffa":[8,0,3,99,2],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a781027fbbf71a1b795184d995b67d5ab":[6,0,4,86,5],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a781027fbbf71a1b795184d995b67d5ab":[8,0,3,99,5],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9a7145a2a2bd63ab92e8a254a40a043c":[6,0,4,86,3],
-"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9a7145a2a2bd63ab92e8a254a40a043c":[8,0,3,99,3]
+"structdetray_1_1helix__intersector__impl_3_01concentric__cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a28e2b7a60d0aca5617046f97eba448e2":[8,0,3,99,0]
 };

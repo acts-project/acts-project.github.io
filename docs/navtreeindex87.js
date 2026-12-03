@@ -1,5 +1,13 @@
 var NAVTREEINDEX87 =
 {
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html":[8,0,3,1,4,1,0,0,1],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#ac0e203ecb6b4e1439a930551a77cda72":[8,0,3,1,4,1,0,0,1,0],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#ac9e7f18dc313bbc06fdcb35b2814b71c":[8,0,3,1,4,1,0,0,1,1],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1adjoint_1_1cofactor_1_1adjoint__getter__helper_3_01_n_01_4.html#aeec3b1ac71213fca6c576e485cfd0470":[8,0,3,1,4,1,0,0,1,2],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html":[8,0,3,1,4,1,1,0],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#a2ba44581a963143498f20b83f042257d":[8,0,3,1,4,1,1,0,4],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#a999a2068935a1840b2b4eddfb5e1943e":[8,0,3,1,4,1,1,0,1],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#aa7b283b31b4f34c69556185b40bf52e5":[8,0,3,1,4,1,1,0,3],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud.html#abaf0247ab90b57a1bc3cd301b0f97c4e":[8,0,3,1,4,1,1,0,2],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html":[8,0,3,1,4,1,1,0,0],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html#a0e29bfedee22b5ed0c309323325e1496":[8,0,3,1,4,1,1,0,0,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX87 =
 "structdetray_1_1axis_1_1single__axis.html#af1f4d69bb40550aa0ae4f0ca4fae84e5":[8,0,3,2,4,14],
 "structdetray_1_1axis__rotation.html":[6,0,4,19],
 "structdetray_1_1axis__rotation.html":[8,0,3,32],
-"structdetray_1_1axis__rotation.html#a08c37e2cda409485ca289300ee8c0f0d":[6,0,4,19,2],
-"structdetray_1_1axis__rotation.html#a08c37e2cda409485ca289300ee8c0f0d":[8,0,3,32,2],
-"structdetray_1_1axis__rotation.html#a34db4ed685de0d76ecb491a2a9dab7ff":[6,0,4,19,0],
-"structdetray_1_1axis__rotation.html#a34db4ed685de0d76ecb491a2a9dab7ff":[8,0,3,32,0],
-"structdetray_1_1axis__rotation.html#a448b0a4901e8d5859c8306abd6874efc":[6,0,4,19,1],
-"structdetray_1_1axis__rotation.html#a448b0a4901e8d5859c8306abd6874efc":[8,0,3,32,1],
-"structdetray_1_1axis__rotation.html#ac6358c039e33e96e805e0f9ed8726eea":[6,0,4,19,5],
-"structdetray_1_1axis__rotation.html#ac6358c039e33e96e805e0f9ed8726eea":[8,0,3,32,5],
-"structdetray_1_1axis__rotation.html#af70fb70d1538a2942fd53fdcfb4ff742":[6,0,4,19,4]
+"structdetray_1_1axis__rotation.html#a08c37e2cda409485ca289300ee8c0f0d":[6,0,4,19,2]
 };
