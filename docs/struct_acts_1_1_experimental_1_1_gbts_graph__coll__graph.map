@@ -1,10 +1,10 @@
 <map id="Acts::Experimental::GbtsGraph" name="Acts::Experimental::GbtsGraph">
-<area shape="rect" id="Node000001" title="The doublet graph of the GBTS workflow, as built by GbtsGraphBuilder." alt="" coords="102,246,246,291"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,148,151"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,161,137,220,157,246,151,245,132,224,95,166"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="110,5,238,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="111,42,95,59,83,82,79,107,74,105,78,80,91,55,114,38"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="172,114,373,142"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="218,38,240,55,260,85,271,115,266,114,255,88,236,59,218,44"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="264,155,248,190,227,224,203,248,200,244,222,220,244,187,260,158"/>
+<area shape="rect" id="Node000001" title="The doublet graph of the GBTS workflow, as built by GbtsGraphBuilder." alt="" coords="139,268,284,313"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,128,199,173"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,183,197,267,192,269,127,188"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="147,5,276,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="155,42,138,59,126,75,118,93,108,129,103,127,113,91,122,72,134,55,159,38"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="223,137,424,164"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="261,38,284,55,299,75,310,97,323,137,318,136,305,99,294,78,280,59,261,43"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="313,177,295,212,271,246,244,270,242,266,267,243,291,210,309,180"/>
 </map>

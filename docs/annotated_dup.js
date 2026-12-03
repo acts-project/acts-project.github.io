@@ -45,6 +45,7 @@ var annotated_dup =
         [ "GbtsBinGroup", "struct_acts_1_1_experimental_1_1_gbts_bin_group.html", "struct_acts_1_1_experimental_1_1_gbts_bin_group" ],
         [ "GbtsBinLink", "struct_acts_1_1_experimental_1_1_gbts_bin_link.html", "struct_acts_1_1_experimental_1_1_gbts_bin_link" ],
         [ "GbtsConnectionTable", "struct_acts_1_1_experimental_1_1_gbts_connection_table.html", "struct_acts_1_1_experimental_1_1_gbts_connection_table" ],
+        [ "GbtsEdge", "struct_acts_1_1_experimental_1_1_gbts_edge.html", "struct_acts_1_1_experimental_1_1_gbts_edge" ],
         [ "GbtsGeometry", "class_acts_1_1_experimental_1_1_gbts_geometry.html", "class_acts_1_1_experimental_1_1_gbts_geometry" ],
         [ "GbtsGraph", "struct_acts_1_1_experimental_1_1_gbts_graph.html", "struct_acts_1_1_experimental_1_1_gbts_graph" ],
         [ "GbtsGraphBuilder", "class_acts_1_1_experimental_1_1_gbts_graph_builder.html", "class_acts_1_1_experimental_1_1_gbts_graph_builder" ],

@@ -1,7 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"group__edm4hep__plugin.html#ga20ef2aa8c6f4f2b87a10d9f86b95bf9f":[5,10,4,24],
-"group__edm4hep__plugin.html#ga2143b7e06aabc08d2685e932719767a3":[5,10,4,26],
 "group__edm4hep__plugin.html#ga5078e7ae55f2087994c20b0337dfcc41":[5,10,4,25],
 "group__edm4hep__plugin.html#ga577cd7bfa516e4382f05200a128eb95a":[5,10,4,13],
 "group__edm4hep__plugin.html#gaabac31d15341c5a6f7550c8954ddfd0d":[5,10,4,17],
@@ -249,5 +247,7 @@ var NAVTREEINDEX60 =
 "group__json__plugin.html#gaed6669d419953835091c5f33f53b7949":[5,10,10,19],
 "group__json__plugin.html#gaee816f677b99eb0cbeb1d35a580cc391":[5,10,10,26],
 "group__json__plugin.html#gaf0bce7944fefa90e13830c26c57706d2":[5,10,10,65],
-"group__json__plugin.html#gaf82572e503169d94a3cbe03a3a0af6cf":[5,10,10,27]
+"group__json__plugin.html#gaf82572e503169d94a3cbe03a3a0af6cf":[5,10,10,27],
+"group__json__plugin.html#gaff0df14303d2adb60dca99b6afe08cc0":[5,10,10,63],
+"group__kf__material__effects.html":[5,13,0]
 };

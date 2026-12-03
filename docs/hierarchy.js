@@ -258,6 +258,7 @@ var hierarchy =
     [ "Acts::Experimental::GbtsBinGroup", "struct_acts_1_1_experimental_1_1_gbts_bin_group.html", null ],
     [ "Acts::Experimental::GbtsBinLink", "struct_acts_1_1_experimental_1_1_gbts_bin_link.html", null ],
     [ "Acts::Experimental::GbtsConnectionTable", "struct_acts_1_1_experimental_1_1_gbts_connection_table.html", null ],
+    [ "Acts::Experimental::GbtsEdge", "struct_acts_1_1_experimental_1_1_gbts_edge.html", null ],
     [ "Acts::Experimental::GbtsGeometry", "class_acts_1_1_experimental_1_1_gbts_geometry.html", null ],
     [ "Acts::Experimental::GbtsGraph", "struct_acts_1_1_experimental_1_1_gbts_graph.html", null ],
     [ "Acts::Experimental::GbtsGraphBuilder", "class_acts_1_1_experimental_1_1_gbts_graph_builder.html", null ],

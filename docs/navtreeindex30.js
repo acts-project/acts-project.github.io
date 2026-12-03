@@ -1,7 +1,5 @@
 var NAVTREEINDEX30 =
 {
-"class_acts_1_1_polynomial_bethe_heitler_approx.html#ae267dff7881455ebe2f589601e942a85":[5,13,21,6],
-"class_acts_1_1_portal.html":[6,0,0,328],
 "class_acts_1_1_portal.html":[8,0,0,334],
 "class_acts_1_1_portal.html#a10ba520625eec5cc05f75e7aaea6729b":[6,0,0,328,12],
 "class_acts_1_1_portal.html#a10ba520625eec5cc05f75e7aaea6729b":[8,0,0,334,12],
@@ -249,5 +247,7 @@ var NAVTREEINDEX30 =
 "class_acts_1_1_radial_bounds.html#ac4bd51bec3c63f0ac9a16296ca46ed80":[8,0,0,354,18],
 "class_acts_1_1_radial_bounds.html#ad89891c0f8703660f4814687d49c7e10":[6,0,0,348,17],
 "class_acts_1_1_radial_bounds.html#ad89891c0f8703660f4814687d49c7e10":[8,0,0,354,17],
-"class_acts_1_1_radial_bounds.html#ada43d43c4c93c77c92e956b62cf57a5b":[6,0,0,348,5]
+"class_acts_1_1_radial_bounds.html#ada43d43c4c93c77c92e956b62cf57a5b":[6,0,0,348,5],
+"class_acts_1_1_radial_bounds.html#ada43d43c4c93c77c92e956b62cf57a5b":[8,0,0,354,5],
+"class_acts_1_1_radial_bounds.html#adaf0b6816d98f22ef72518f05efe1e7e":[6,0,0,348,19]
 };

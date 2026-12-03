@@ -1,7 +1,5 @@
 var NAVTREEINDEX43 =
 {
-"class_acts_1_1_volume.html#a52a486e5db50638555898a6914360ec6":[6,0,0,455,1],
-"class_acts_1_1_volume.html#a52a486e5db50638555898a6914360ec6":[8,0,0,461,1],
 "class_acts_1_1_volume.html#a545e9e249d401a0dbfbe7598be4cea53":[6,0,0,455,4],
 "class_acts_1_1_volume.html#a545e9e249d401a0dbfbe7598be4cea53":[8,0,0,461,4],
 "class_acts_1_1_volume.html#a616b41e486cc4b37d72456d7819e2455":[6,0,0,455,19],
@@ -249,5 +247,7 @@ var NAVTREEINDEX43 =
 "class_acts_fatras_1_1_landau_distribution.html#a135f615d5596078858cca158067e1033":[6,0,2,18,10],
 "class_acts_fatras_1_1_landau_distribution.html#a135f615d5596078858cca158067e1033":[8,0,1,19,10],
 "class_acts_fatras_1_1_landau_distribution.html#a1d267938a78a5597a838efb0aa6f8e2c":[6,0,2,18,3],
-"class_acts_fatras_1_1_landau_distribution.html#a1d267938a78a5597a838efb0aa6f8e2c":[8,0,1,19,3]
+"class_acts_fatras_1_1_landau_distribution.html#a1d267938a78a5597a838efb0aa6f8e2c":[8,0,1,19,3],
+"class_acts_fatras_1_1_landau_distribution.html#a29e2c45909b0146fa4b5b3c1a2272a7d":[6,0,2,18,14],
+"class_acts_fatras_1_1_landau_distribution.html#a29e2c45909b0146fa4b5b3c1a2272a7d":[8,0,1,19,14]
 };

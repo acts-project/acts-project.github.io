@@ -1,7 +1,5 @@
 var NAVTREEINDEX44 =
 {
-"class_acts_fatras_1_1_landau_distribution.html#a29e2c45909b0146fa4b5b3c1a2272a7d":[6,0,2,18,14],
-"class_acts_fatras_1_1_landau_distribution.html#a29e2c45909b0146fa4b5b3c1a2272a7d":[8,0,1,19,14],
 "class_acts_fatras_1_1_landau_distribution.html#a2d519a2dafc93fd9188a1aa401e095d5":[6,0,2,18,9],
 "class_acts_fatras_1_1_landau_distribution.html#a2d519a2dafc93fd9188a1aa401e095d5":[8,0,1,19,9],
 "class_acts_fatras_1_1_landau_distribution.html#a354d03a325ef176d94f1942e9885275c":[6,0,2,18,7],
@@ -249,5 +247,7 @@ var NAVTREEINDEX44 =
 "class_acts_plugins_1_1_d_d4hep_field_adapter.html#ac2c767633bbcae343a1d639d5358008c":[5,3,1,8,3],
 "class_acts_plugins_1_1_d_d4hep_field_adapter.html#ac2c767633bbcae343a1d639d5358008c":[5,10,2,3,3],
 "class_acts_plugins_1_1_d_d4hep_field_adapter.html#ac2c767633bbcae343a1d639d5358008c":[5,11,0,8,3],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html":[5,10,2,4]
+"class_acts_plugins_1_1_d_d4hep_layer_builder.html":[5,10,2,4],
+"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a32455d875cd1930ccbdfbcfc17594a4b":[5,10,2,4,8],
+"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a66939736abb772ae6b039dd3549913f8":[5,10,2,4,4]
 };

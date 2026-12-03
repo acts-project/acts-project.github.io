@@ -34,7 +34,7 @@ var searchData=
   ['edges_5fbuilder_31',['edges_builder',['../structdetray_1_1volume__graph_1_1edge__generator_1_1edges__builder.html',1,'detray::volume_graph::edge_generator']]],
   ['edges_5fcontainer_5ftype_32',['edges_container_type',['../classdetray_1_1axis_1_1multi__axis.html#a137179df2f32d028fa1abb76e8eb6d3f',1,'detray::axis::multi_axis::edges_container_type'],['../classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#a36f93bc7a55527030fd67e7827bf80a5',1,'detray::grid_collection&lt; detray::grid_impl&lt; axes_t, bin_t, serializer_t &gt; &gt;::edges_container_type']]],
   ['edgescores_33',['edgeScores',['../struct_acts_plugins_1_1_pipeline_tensors.html#aa1eb3257c5ca1a5bb5219c8f83053b2c',1,'ActsPlugins::PipelineTensors']]],
-  ['edgestorage_34',['edgeStorage',['../struct_acts_1_1_experimental_1_1_gbts_graph.html#a24295c8d140de911f2db7c4acb4f2143',1,'Acts::Experimental::GbtsGraph']]],
+  ['edgestorage_34',['edgeStorage',['../struct_acts_1_1_experimental_1_1_gbts_graph.html#a99f8de3c816fb28b2c3fcb03b22f3229',1,'Acts::Experimental::GbtsGraph']]],
   ['ediscardandmark_35',['eDiscardAndMark',['../namespace_acts.html#a73319f7de9c3e7bcd4ad6b3c22630d77a6eb9e26df262497a8dbebce92e450334',1,'Acts']]],
   ['edit_20the_20config_36',['1c. Edit the config',['../material_mapping_howto.html#autotoc_md153',1,'']]],
   ['editable_20config_37',['1b. Reduce it to an editable config',['../material_mapping_howto.html#autotoc_md152',1,'']]],

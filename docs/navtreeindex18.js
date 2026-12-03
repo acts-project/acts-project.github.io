@@ -1,7 +1,5 @@
 var NAVTREEINDEX18 =
 {
-"class_acts_1_1_generic_runge_kutta_stepper.html#a7c0afd0bc041adac9335da179858262c":[6,0,0,157,21],
-"class_acts_1_1_generic_runge_kutta_stepper.html#a7c0afd0bc041adac9335da179858262c":[8,0,0,163,21],
 "class_acts_1_1_generic_runge_kutta_stepper.html#a7d1564af2ce557e73c53396374bcce04":[6,0,0,157,38],
 "class_acts_1_1_generic_runge_kutta_stepper.html#a7d1564af2ce557e73c53396374bcce04":[8,0,0,163,38],
 "class_acts_1_1_generic_runge_kutta_stepper.html#a8037e5dd2b8382ad51dacd53c0e994a4":[6,0,0,157,27],
@@ -249,5 +247,7 @@ var NAVTREEINDEX18 =
 "class_acts_1_1_grid.html#a3b0be5ab1a0e692f7c79d5091a1f7731":[6,0,0,170,45],
 "class_acts_1_1_grid.html#a3b0be5ab1a0e692f7c79d5091a1f7731":[8,0,0,176,45],
 "class_acts_1_1_grid.html#a437b937ba46437ca3b00b5ec80afcf30":[6,0,0,170,52],
-"class_acts_1_1_grid.html#a437b937ba46437ca3b00b5ec80afcf30":[8,0,0,176,52]
+"class_acts_1_1_grid.html#a437b937ba46437ca3b00b5ec80afcf30":[8,0,0,176,52],
+"class_acts_1_1_grid.html#a44cc942e6ff8cdf6e4b4cb8f5e170fff":[6,0,0,170,27],
+"class_acts_1_1_grid.html#a44cc942e6ff8cdf6e4b4cb8f5e170fff":[8,0,0,176,27]
 };

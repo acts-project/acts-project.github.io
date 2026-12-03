@@ -221,29 +221,29 @@ Building the graph</h2>
 </table>
 <p>with \(\tau = \Delta z/\Delta r\), \(z_0 = z_1 - r_1\tau\) and the curvature proxy \(\kappa = (\phi_2-\phi_1)/\Delta r\).</p>
 <p>Surviving pairs are appended to a flat edge array:</p>
-<div class="fragment"><div class="line"><span class="keyword">struct </span>GbtsEdge final {</div>
+<div class="fragment"><div class="line"><span class="keyword">struct </span><a class="code hl_struct" href="struct_acts_1_1_experimental_1_1_gbts_edge.html">GbtsEdge</a> final {</div>
 <div class="line">  GbtsEdge() = <span class="keywordflow">default</span>;</div>
 <div class="line"></div>
-<div class="line">  GbtsEdge(SpacePointIndex n1_, SpacePointIndex n2_, <span class="keywordtype">float</span> tauRatioCut_,</div>
+<div class="line">  GbtsEdge(<a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> n1_, <a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> n2_, <span class="keywordtype">float</span> tauRatioCut_,</div>
 <div class="line">           <span class="keywordtype">bool</span> n2PixelBarrel_, std::uint8_t minSeedLevel_, <span class="keywordtype">float</span> p1_,</div>
 <div class="line">           <span class="keywordtype">float</span> p2_, <span class="keywordtype">float</span> p3_)</div>
-<div class="line">      : n1{n1_},</div>
-<div class="line">        n2{n2_},</div>
-<div class="line">        n2PixelBarrel{n2PixelBarrel_},</div>
-<div class="line">        minSeedLevel{minSeedLevel_},</div>
-<div class="line">        p{p1_, p2_, p3_},</div>
-<div class="line">        tauRatioCut{tauRatioCut_} {}</div>
+<div class="line">      : <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#ac62094f13d4464aaaf0de5c4b5f4f118">n1</a>{n1_},</div>
+<div class="line">        <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a21e6d8ec2e0cd9be65cdc9480ac0e1b5">n2</a>{n2_},</div>
+<div class="line">        <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a3aa51075272e9418c30e93301b713a0d">n2PixelBarrel</a>{n2PixelBarrel_},</div>
+<div class="line">        <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a781df6b26cf8cb727fc217b5b80e01be">minSeedLevel</a>{minSeedLevel_},</div>
+<div class="line">        <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a7a4e15213cd429c48d990a34a004c0ec">p</a>{p1_, p2_, p3_},</div>
+<div class="line">        <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a1f26659b946083de750d6ca6363e51bf">tauRatioCut</a>{tauRatioCut_} {}</div>
 <div class="line"></div>
-<div class="line">  <a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> n1{kSpacePointIndexInvalid};</div>
-<div class="line">  <a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> n2{kSpacePointIndexInvalid};</div>
+<div class="line">  <a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#ac62094f13d4464aaaf0de5c4b5f4f118">n1</a>{<a class="code hl_variable" href="namespace_acts.html#a4e0fcfc9b5225bb75c32f47d65e687df">kSpacePointIndexInvalid</a>};</div>
+<div class="line">  <a class="code hl_typedef" href="namespace_acts.html#a22317e6b568d121dd169e79bec0bff8c">SpacePointIndex</a> <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a21e6d8ec2e0cd9be65cdc9480ac0e1b5">n2</a>{<a class="code hl_variable" href="namespace_acts.html#a4e0fcfc9b5225bb75c32f47d65e687df">kSpacePointIndexInvalid</a>};</div>
 <div class="line"></div>
-<div class="line">  <span class="keywordtype">bool</span> n2PixelBarrel{};</div>
+<div class="line">  <span class="keywordtype">bool</span> <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a3aa51075272e9418c30e93301b713a0d">n2PixelBarrel</a>{};</div>
 <div class="line"></div>
-<div class="line">  std::uint8_t minSeedLevel{};</div>
-<div class="line"> </div>
-<div class="line">  std::array&lt;float, 3&gt; p{};</div>
+<div class="line">  std::uint8_t <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a781df6b26cf8cb727fc217b5b80e01be">minSeedLevel</a>{};</div>
 <div class="line"></div>
-<div class="line">  <span class="keywordtype">float</span> tauRatioCut{};</div>
+<div class="line">  std::array&lt;float, 3&gt; <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a7a4e15213cd429c48d990a34a004c0ec">p</a>{};</div>
+<div class="line"></div>
+<div class="line">  <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_acts_1_1_experimental_1_1_gbts_edge.html#a1f26659b946083de750d6ca6363e51bf">tauRatioCut</a>{};</div>
 <div class="line">};</div>
 </div><!-- fragment --><p>The three fit parameters <span class="tt">p</span> are  \(\{\exp(-\eta),\ \kappa,\ \phi_1 + \kappa
 r_1\}\).</p>
@@ -342,7 +342,8 @@ Configuration</h2>
 Implementation pointers</h2>
 <ul>
 <li>Seeder and configuration: <a class="el" href="class_acts_1_1_experimental_1_1_graph_based_track_seeder.html">Acts::Experimental::GraphBasedTrackSeeder</a>.</li>
-<li>Node storage: <a class="el" href="class_acts_1_1_experimental_1_1_gbts_node_storage.html">Acts::Experimental::GbtsNodeStorage</a>. The graph EDM it holds - <span class="tt">GbtsNodeParams</span>, <span class="tt">GbtsNodeEdgeInfo</span>, <span class="tt">GbtsEtaBinInfo</span>, <span class="tt">GbtsEdge</span> - is internal and lives in <span class="tt">Acts/Seeding/detail/GbtsGraphTypes.hpp</span>.</li>
+<li>Node storage: <a class="el" href="class_acts_1_1_experimental_1_1_gbts_node_storage.html">Acts::Experimental::GbtsNodeStorage</a>. The graph EDM it holds - <span class="tt">GbtsNodeParams</span>, <span class="tt">GbtsNodeEdgeInfo</span>, <span class="tt">GbtsEtaBinInfo</span> - is internal and lives in <span class="tt">Acts/Seeding/detail/GbtsGraphTypes.hpp</span>.</li>
+<li>Graph edges: <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_edge.html">Acts::Experimental::GbtsEdge</a>, the public element type of <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph.html#a99f8de3c816fb28b2c3fcb03b22f3229">Acts::Experimental::GbtsGraph::edgeStorage</a>, in <span class="tt">Acts/Seeding/GbtsEdge.hpp</span>.</li>
 <li>Geometry: <a class="el" href="class_acts_1_1_experimental_1_1_gbts_geometry.html">Acts::Experimental::GbtsGeometry</a>, <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">Acts::Experimental::GbtsBinConnection</a>, the binning it hands back in <span class="tt">Acts/Seeding/GbtsBinning.hpp</span>, and the internal <span class="tt">GbtsLayer</span>.</li>
 <li>Chain following: <a class="el" href="class_acts_1_1_experimental_1_1_gbts_tracking_filter.html">Acts::Experimental::GbtsTrackingFilter</a> and its internal <span class="tt">GbtsEdgeState</span>.</li>
 <li>Region of interest: <a class="el" href="class_acts_1_1_experimental_1_1_gbts_roi_descriptor.html">Acts::Experimental::GbtsRoiDescriptor</a>.</li>

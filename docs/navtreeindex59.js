@@ -1,7 +1,5 @@
 var NAVTREEINDEX59 =
 {
-"conceptdetray_1_1concepts_1_1simd__scalar.html":[6,0,4,1,75],
-"conceptdetray_1_1concepts_1_1simd__scalar.html":[7,1,0,75],
 "conceptdetray_1_1concepts_1_1simd__storage__vector.html":[6,0,4,1,76],
 "conceptdetray_1_1concepts_1_1simd__storage__vector.html":[7,1,0,76],
 "conceptdetray_1_1concepts_1_1soa.html":[6,0,4,1,77],
@@ -249,5 +247,7 @@ var NAVTREEINDEX59 =
 "group__edm4hep__plugin.html":[5,10,4],
 "group__edm4hep__plugin.html#ga0553ea3f5ddda553c15902ee002f8f97":[5,10,4,16],
 "group__edm4hep__plugin.html#ga082e3d4629a8aa35e7a5a1e8415fa46b":[5,10,4,12],
-"group__edm4hep__plugin.html#ga17be63d58e6871eb2728756ec3799de8":[5,10,4,18]
+"group__edm4hep__plugin.html#ga17be63d58e6871eb2728756ec3799de8":[5,10,4,18],
+"group__edm4hep__plugin.html#ga20ef2aa8c6f4f2b87a10d9f86b95bf9f":[5,10,4,24],
+"group__edm4hep__plugin.html#ga2143b7e06aabc08d2685e932719767a3":[5,10,4,26]
 };

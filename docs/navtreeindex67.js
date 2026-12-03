@@ -1,7 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"struct_acts_1_1_combinatorial_kalman_filter_result.html#a5b651c101b3ac817c16a572282046f9d":[5,9,1,4,4],
-"struct_acts_1_1_combinatorial_kalman_filter_result.html#a7c5abbf62ad317d63b468bf4fc93b96c":[5,9,1,4,2],
 "struct_acts_1_1_combinatorial_kalman_filter_result.html#a8f56c400c28364d75fa408b2c237a888":[5,9,1,4,7],
 "struct_acts_1_1_combinatorial_kalman_filter_result.html#ab850eaba1be89fd518a10e150a4f5d08":[5,9,1,4,1],
 "struct_acts_1_1_combinatorial_kalman_filter_result.html#ac873f603dc57e07b43867ce2ef66e203":[5,9,1,4,9],
@@ -249,5 +247,7 @@ var NAVTREEINDEX67 =
 "struct_acts_1_1_doublet_seed_finder_1_1_config.html#a5042ed8d614a36a0657bf70f5d8f965d":[8,0,0,132,0,16],
 "struct_acts_1_1_doublet_seed_finder_1_1_config.html#a6127b73484142586a4536b5e3e7515ae":[6,0,0,126,0,12],
 "struct_acts_1_1_doublet_seed_finder_1_1_config.html#a6127b73484142586a4536b5e3e7515ae":[8,0,0,132,0,12],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a6d4eb9462a764393ed21d3866748f112":[6,0,0,126,0,3]
+"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a6d4eb9462a764393ed21d3866748f112":[6,0,0,126,0,3],
+"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a6d4eb9462a764393ed21d3866748f112":[8,0,0,132,0,3],
+"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a87f0d0d9f9366ab420ff3a457aa8bb03":[6,0,0,126,0,1]
 };

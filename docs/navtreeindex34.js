@@ -1,7 +1,5 @@
 var NAVTREEINDEX34 =
 {
-"class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a":[8,0,0,383,5],
-"class_acts_1_1_space_point_container.html#a21c60049849dfa2cac451556d44aa210":[6,0,0,377,74],
 "class_acts_1_1_space_point_container.html#a21c60049849dfa2cac451556d44aa210":[8,0,0,383,74],
 "class_acts_1_1_space_point_container.html#a21fbc2d3dd8c410f7a7adf3663a1df36":[6,0,0,377,78],
 "class_acts_1_1_space_point_container.html#a21fbc2d3dd8c410f7a7adf3663a1df36":[8,0,0,383,78],
@@ -249,5 +247,7 @@ var NAVTREEINDEX34 =
 "class_acts_1_1_space_point_proxy.html#acb79e4ebd868639ea8417a40e0e059e6":[8,0,0,384,16],
 "class_acts_1_1_space_point_proxy.html#ad0a9e832a8565820ba116ab261ac4071":[6,0,0,378,32],
 "class_acts_1_1_space_point_proxy.html#ad0a9e832a8565820ba116ab261ac4071":[8,0,0,384,32],
-"class_acts_1_1_space_point_proxy.html#ad804c762ac998397a8a8d942213a19e2":[6,0,0,378,51]
+"class_acts_1_1_space_point_proxy.html#ad804c762ac998397a8a8d942213a19e2":[6,0,0,378,51],
+"class_acts_1_1_space_point_proxy.html#ad804c762ac998397a8a8d942213a19e2":[8,0,0,384,51],
+"class_acts_1_1_space_point_proxy.html#ad813bdaea0aec24c9b870f0895da48a2":[6,0,0,378,21]
 };
