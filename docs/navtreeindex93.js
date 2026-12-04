@@ -1,13 +1,5 @@
 var NAVTREEINDEX93 =
 {
-"structdetray_1_1intersection__record.html#afab5c590e2d807c1c19bb9efa196e792":[8,0,3,116,16],
-"structdetray_1_1intersection__record.html#afc7947741c45e41f398b259aa876ba5e":[6,0,4,103,0],
-"structdetray_1_1intersection__record.html#afc7947741c45e41f398b259aa876ba5e":[8,0,3,116,0],
-"structdetray_1_1intersector.html":[6,0,4,104],
-"structdetray_1_1intersector.html":[8,0,3,117],
-"structdetray_1_1intersector.html#a29ab7fc6445eeda34d17a101aa098c71":[6,0,4,104,1],
-"structdetray_1_1intersector.html#a29ab7fc6445eeda34d17a101aa098c71":[8,0,3,117,1],
-"structdetray_1_1intersector.html#a3e5745bcc755b9ac746e735f249a5111":[6,0,4,104,3],
 "structdetray_1_1intersector.html#a3e5745bcc755b9ac746e735f249a5111":[8,0,3,117,3],
 "structdetray_1_1intersector.html#a462afd8106c7a594a7432f8af3d17f2b":[6,0,4,104,11],
 "structdetray_1_1intersector.html#a462afd8106c7a594a7432f8af3d17f2b":[8,0,3,117,11],
@@ -249,5 +241,13 @@ var NAVTREEINDEX93 =
 "structdetray_1_1io_1_1detector__writer__config.html#acd6d2dfddd4c7736df73d08509e594a1":[8,0,3,7,9,3],
 "structdetray_1_1io_1_1detector__writer__config.html#ad1b51f1ad342ad3443659ba6783819f7":[6,0,4,3,7,9],
 "structdetray_1_1io_1_1detector__writer__config.html#ad1b51f1ad342ad3443659ba6783819f7":[8,0,3,7,9,9],
-"structdetray_1_1io_1_1detector__writer__config.html#ae42e383d425b9d70216c1566dc9bf161":[6,0,4,3,7,7]
+"structdetray_1_1io_1_1detector__writer__config.html#ae42e383d425b9d70216c1566dc9bf161":[6,0,4,3,7,7],
+"structdetray_1_1io_1_1detector__writer__config.html#ae42e383d425b9d70216c1566dc9bf161":[8,0,3,7,9,7],
+"structdetray_1_1io_1_1detector__writer__config.html#aeba2cfe15ac9fa8566df70fefba995f3":[6,0,4,3,7,6],
+"structdetray_1_1io_1_1detector__writer__config.html#aeba2cfe15ac9fa8566df70fefba995f3":[8,0,3,7,9,6],
+"structdetray_1_1io_1_1detector__writer__config.html#af4855411b1f8760057350bbc58b56d68":[6,0,4,3,7,4],
+"structdetray_1_1io_1_1detector__writer__config.html#af4855411b1f8760057350bbc58b56d68":[8,0,3,7,9,4],
+"structdetray_1_1io_1_1detector__writer__config.html#af5d42d5802bbdd38526d0c7d02aa98d9":[6,0,4,3,7,13],
+"structdetray_1_1io_1_1detector__writer__config.html#af5d42d5802bbdd38526d0c7d02aa98d9":[8,0,3,7,9,13],
+"structdetray_1_1io_1_1geometry__header__payload.html":[6,0,4,3,9]
 };

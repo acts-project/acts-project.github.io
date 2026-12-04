@@ -1,13 +1,5 @@
 var NAVTREEINDEX89 =
 {
-"structdetray_1_1bound__track__parameters.html#a5e8c4eede082e4e686674cfdb201b84b":[8,0,3,41,11],
-"structdetray_1_1bound__track__parameters.html#a60f7c3fb7d3e785bb49ae4533c5a5173":[6,0,4,28,3],
-"structdetray_1_1bound__track__parameters.html#a60f7c3fb7d3e785bb49ae4533c5a5173":[8,0,3,41,3],
-"structdetray_1_1bound__track__parameters.html#a6a003af893225b59ba6794cd207b1f14":[6,0,4,28,9],
-"structdetray_1_1bound__track__parameters.html#a6a003af893225b59ba6794cd207b1f14":[8,0,3,41,9],
-"structdetray_1_1bound__track__parameters.html#a7480571c207797fcf39428a57ca4350d":[6,0,4,28,12],
-"structdetray_1_1bound__track__parameters.html#a7480571c207797fcf39428a57ca4350d":[8,0,3,41,12],
-"structdetray_1_1bound__track__parameters.html#a9b39eccbe687936174b6a6404a2bc891":[6,0,4,28,7],
 "structdetray_1_1bound__track__parameters.html#a9b39eccbe687936174b6a6404a2bc891":[8,0,3,41,7],
 "structdetray_1_1bound__track__parameters.html#aa56450482dd9b949418a383f43eacd1c":[6,0,4,28,4],
 "structdetray_1_1bound__track__parameters.html#aa56450482dd9b949418a383f43eacd1c":[8,0,3,41,4],
@@ -249,5 +241,13 @@ var NAVTREEINDEX89 =
 "structdetray_1_1curvilinear__frame.html#aa085744f5df7801df403506b6b1bbf81":[8,0,3,63,9],
 "structdetray_1_1curvilinear__frame.html#ab277b5c45a883ad4741fc7666122a1cc":[6,0,4,50,4],
 "structdetray_1_1curvilinear__frame.html#ab277b5c45a883ad4741fc7666122a1cc":[8,0,3,63,4],
-"structdetray_1_1curvilinear__frame.html#ac02d3075e31293bdd23864cde68d7c61":[6,0,4,50,6]
+"structdetray_1_1curvilinear__frame.html#ac02d3075e31293bdd23864cde68d7c61":[6,0,4,50,6],
+"structdetray_1_1curvilinear__frame.html#ac02d3075e31293bdd23864cde68d7c61":[8,0,3,63,6],
+"structdetray_1_1curvilinear__frame.html#ac58bcdc4abca2f85d0ba4a166525d5b2":[6,0,4,50,10],
+"structdetray_1_1curvilinear__frame.html#ac58bcdc4abca2f85d0ba4a166525d5b2":[8,0,3,63,10],
+"structdetray_1_1curvilinear__frame.html#acdc340259531d37f24605c5d273842e3":[6,0,4,50,5],
+"structdetray_1_1curvilinear__frame.html#acdc340259531d37f24605c5d273842e3":[8,0,3,63,5],
+"structdetray_1_1curvilinear__frame.html#ad94f2e4a8b2c0dce3e1cb5927b65c432":[6,0,4,50,7],
+"structdetray_1_1curvilinear__frame.html#ad94f2e4a8b2c0dce3e1cb5927b65c432":[8,0,3,63,7],
+"structdetray_1_1cylinder__portal__config.html":[6,0,4,53]
 };

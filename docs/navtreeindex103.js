@@ -1,13 +1,5 @@
 var NAVTREEINDEX103 =
 {
-"structdetray_1_1uniform__track__generator__config.html#a02172b1176ef53c4a1ea9e9a77f04c8d":[8,0,3,202,31],
-"structdetray_1_1uniform__track__generator__config.html#a0e46e732a6408766a91b147b2be17313":[6,0,4,189,34],
-"structdetray_1_1uniform__track__generator__config.html#a0e46e732a6408766a91b147b2be17313":[8,0,3,202,34],
-"structdetray_1_1uniform__track__generator__config.html#a118392e9cee64e6f49f08ef70512e1a8":[6,0,4,189,12],
-"structdetray_1_1uniform__track__generator__config.html#a118392e9cee64e6f49f08ef70512e1a8":[8,0,3,202,12],
-"structdetray_1_1uniform__track__generator__config.html#a1701e6db0dd931ff6b4a4cb1cf1fcbc0":[6,0,4,189,33],
-"structdetray_1_1uniform__track__generator__config.html#a1701e6db0dd931ff6b4a4cb1cf1fcbc0":[8,0,3,202,33],
-"structdetray_1_1uniform__track__generator__config.html#a1815d8560f5eb72939d34d97cdc71b97":[6,0,4,189,9],
 "structdetray_1_1uniform__track__generator__config.html#a1815d8560f5eb72939d34d97cdc71b97":[8,0,3,202,9],
 "structdetray_1_1uniform__track__generator__config.html#a2bac153bfbc4bc30e7b89731a1955ba8":[6,0,4,189,36],
 "structdetray_1_1uniform__track__generator__config.html#a2bac153bfbc4bc30e7b89731a1955ba8":[8,0,3,202,36],
@@ -249,5 +241,13 @@ var NAVTREEINDEX103 =
 "structdetray_1_1volume__builder__options.html#a876312a83fbf1f463609a3346bc82f01":[6,0,4,200,6],
 "structdetray_1_1volume__builder__options.html#a876312a83fbf1f463609a3346bc82f01":[8,0,3,213,6],
 "structdetray_1_1volume__builder__options.html#a9d2286c565e98b8398c80140c28f4366":[6,0,4,200,0],
-"structdetray_1_1volume__builder__options.html#a9d2286c565e98b8398c80140c28f4366":[8,0,3,213,0]
+"structdetray_1_1volume__builder__options.html#a9d2286c565e98b8398c80140c28f4366":[8,0,3,213,0],
+"structdetray_1_1volume__builder__options.html#aa7c2e28c86d3babb30e943ea47b4f5b7":[6,0,4,200,4],
+"structdetray_1_1volume__builder__options.html#aa7c2e28c86d3babb30e943ea47b4f5b7":[8,0,3,213,4],
+"structdetray_1_1volume__graph_1_1edge__generator.html":[6,0,4,203,0],
+"structdetray_1_1volume__graph_1_1edge__generator.html":[8,0,3,216,0],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a0d9a36d2c5451d25ce4e9f0a4f413404":[6,0,4,203,0,8],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a0d9a36d2c5451d25ce4e9f0a4f413404":[8,0,3,216,0,8],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a19c8edfacce8ad6e5477da66b48e2d7c":[6,0,4,203,0,3],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a19c8edfacce8ad6e5477da66b48e2d7c":[8,0,3,216,0,3]
 };

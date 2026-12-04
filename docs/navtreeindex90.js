@@ -1,13 +1,5 @@
 var NAVTREEINDEX90 =
 {
-"structdetray_1_1curvilinear__frame.html#ac02d3075e31293bdd23864cde68d7c61":[8,0,3,63,6],
-"structdetray_1_1curvilinear__frame.html#ac58bcdc4abca2f85d0ba4a166525d5b2":[6,0,4,50,10],
-"structdetray_1_1curvilinear__frame.html#ac58bcdc4abca2f85d0ba4a166525d5b2":[8,0,3,63,10],
-"structdetray_1_1curvilinear__frame.html#acdc340259531d37f24605c5d273842e3":[6,0,4,50,5],
-"structdetray_1_1curvilinear__frame.html#acdc340259531d37f24605c5d273842e3":[8,0,3,63,5],
-"structdetray_1_1curvilinear__frame.html#ad94f2e4a8b2c0dce3e1cb5927b65c432":[6,0,4,50,7],
-"structdetray_1_1curvilinear__frame.html#ad94f2e4a8b2c0dce3e1cb5927b65c432":[8,0,3,63,7],
-"structdetray_1_1cylinder__portal__config.html":[6,0,4,53],
 "structdetray_1_1cylinder__portal__config.html":[8,0,3,66],
 "structdetray_1_1cylinder__portal__config.html#a0fa1a7a1c18fc69d85aa46716c934212":[6,0,4,53,27],
 "structdetray_1_1cylinder__portal__config.html#a0fa1a7a1c18fc69d85aa46716c934212":[8,0,3,66,27],
@@ -249,5 +241,13 @@ var NAVTREEINDEX90 =
 "structdetray_1_1detector__traits_3_01metadata__t_01_4.html":[6,0,4,61],
 "structdetray_1_1detector__traits_3_01metadata__t_01_4.html":[8,0,3,74],
 "structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a03b5dc465c96a65f3b7ec986b60cb436":[6,0,4,61,0],
-"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a03b5dc465c96a65f3b7ec986b60cb436":[8,0,3,74,0]
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a03b5dc465c96a65f3b7ec986b60cb436":[8,0,3,74,0],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a352274d560bab7b8061ad850b1e24ea7":[6,0,4,61,3],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a352274d560bab7b8061ad850b1e24ea7":[8,0,3,74,3],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a521629631751d1c0cd84dd62b5b3d2ea":[6,0,4,61,2],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a521629631751d1c0cd84dd62b5b3d2ea":[8,0,3,74,2],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a5b58a879270b3be8ec42089feefa8f4b":[6,0,4,61,1],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a5b58a879270b3be8ec42089feefa8f4b":[8,0,3,74,1],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a8391b613f794d31677589da8734ba1a6":[6,0,4,61,4],
+"structdetray_1_1detector__traits_3_01metadata__t_01_4.html#a8391b613f794d31677589da8734ba1a6":[8,0,3,74,4]
 };
