@@ -11,5 +11,6 @@ var struct_acts_1_1_z_scan_vertex_finder_1_1_config =
     [ "minWeight", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#a80be30fe9aa7e931a6ef370eb1434199", null ],
     [ "mode1dFinder", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#aaf774dd4201c42669be5f6d8db744428", null ],
     [ "useLogPt", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#abf83ca5d8c6087076bfb6c110d1cfb36", null ],
-    [ "usePt", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#ac541abebd71a031bfb47473d2d678828", null ]
+    [ "usePt", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#ac541abebd71a031bfb47473d2d678828", null ],
+    [ "useReferenceForImpactParameters", "struct_acts_1_1_z_scan_vertex_finder_1_1_config.html#a486c57fe704a19de732f83a0d3c528aa", null ]
 ];

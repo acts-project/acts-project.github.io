@@ -1,5 +1,15 @@
 var NAVTREEINDEX67 =
 {
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a32cda750f9b9cc2d338b374a33b195c7":[5,9,1,3,4],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a382918c0da74defa038a1178436951af":[5,9,1,3,10],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a3e9ede3ff6b973cfa2474d70fdc61996":[5,9,1,3,1],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a4411303ec39804e83cf5bbc72703e5f7":[5,9,1,3,8],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a4623340e7a58ca3bf4623bfb8a53ffde":[5,9,1,3,5],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a5d14a321cc463961fd5b6a73a1116990":[5,9,1,3,2],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a8f1d96a67f55619a9432c8c0a0d7c9f4":[5,9,1,3,11],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#a9d49ea28002d1c42382cdc1fec4a2cfc":[5,9,1,3,6],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#ab133235c9ffb5d24455750421afeb502":[5,9,1,3,13],
+"struct_acts_1_1_combinatorial_kalman_filter_options.html#ab2f8aaa82bbf1d575c0d0acc68f2c2d3":[5,9,1,3,7],
 "struct_acts_1_1_combinatorial_kalman_filter_options.html#acd816e27a6a35cb4a9570f0df1d31b87":[5,9,1,3,3],
 "struct_acts_1_1_combinatorial_kalman_filter_result.html":[5,9,1,4],
 "struct_acts_1_1_combinatorial_kalman_filter_result.html#a0549359e0be5fd5670536928f4cd0867":[5,9,1,4,3],
@@ -239,15 +249,5 @@ var NAVTREEINDEX67 =
 "struct_acts_1_1_directed_proto_axis.html#a8267d75261e3b2c23a27b660ffbd0a9a":[8,0,0,124,1],
 "struct_acts_1_1_directed_proto_axis.html#a93095de3fd988043ef129f5cdfebc4f6":[6,0,0,118,5],
 "struct_acts_1_1_directed_proto_axis.html#a93095de3fd988043ef129f5cdfebc4f6":[8,0,0,124,5],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html":[6,0,0,126,0],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html":[8,0,0,132,0],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a15d5eb4a43f62109712fd4895bad1bce":[6,0,0,126,0,7],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a15d5eb4a43f62109712fd4895bad1bce":[8,0,0,132,0,7],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a299f92d61db9f553185dcfa312a8b9a9":[6,0,0,126,0,18],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a299f92d61db9f553185dcfa312a8b9a9":[8,0,0,132,0,18],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a2cecb51abdd6428f4692f0b7f0ce876b":[6,0,0,126,0,13],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a2cecb51abdd6428f4692f0b7f0ce876b":[8,0,0,132,0,13],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a4110bf1e1277c875d13497a54c13f331":[6,0,0,126,0,8],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a4110bf1e1277c875d13497a54c13f331":[8,0,0,132,0,8],
-"struct_acts_1_1_doublet_seed_finder_1_1_config.html#a48c63c4965469737f8079ae954973e31":[6,0,0,126,0,0]
+"struct_acts_1_1_doublet_seed_finder_1_1_config.html":[6,0,0,126,0]
 };

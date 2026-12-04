@@ -140,6 +140,8 @@ Collaboration diagram for Acts::AdaptiveMultiVertexFinder::Config:</div>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a79ef2ba5f5ab651398a2a30172589e0a" id="r_a79ef2ba5f5ab651398a2a30172589e0a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79ef2ba5f5ab651398a2a30172589e0a">Config</a> (Config &amp;&amp;other) noexcept=default</td></tr>
 <tr class="memdesc:a79ef2ba5f5ab651398a2a30172589e0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor.  <br /></td></tr>
+<tr class="memitem:a3c3079b66b7b8d5caee408f3c11d35c2" id="r_a3c3079b66b7b8d5caee408f3c11d35c2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c3079b66b7b8d5caee408f3c11d35c2">Config</a> (VertexFitter fitter, std::convertible_to&lt; std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_i_vertex_seeder.html">IVertexSeeder</a> &gt; &gt; auto sfinder, <a class="el" href="class_acts_1_1_impact_point_estimator.html">ImpactPointEstimator</a> ipEst, std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_magnetic_field_provider.html">MagneticFieldProvider</a> &gt; bIn) noexcept</td></tr>
+<tr class="memdesc:a3c3079b66b7b8d5caee408f3c11d35c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Config constructor.  <br /></td></tr>
 <tr class="memitem:a508cd2349242406f78624f95d045d2c8" id="r_a508cd2349242406f78624f95d045d2c8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a508cd2349242406f78624f95d045d2c8">Config</a> (VertexFitter fitter, std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_i_vertex_finder.html">IVertexFinder</a> &gt; sfinder, <a class="el" href="class_acts_1_1_impact_point_estimator.html">ImpactPointEstimator</a> ipEst, std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_magnetic_field_provider.html">MagneticFieldProvider</a> &gt; bIn) noexcept</td></tr>
 <tr class="memdesc:a508cd2349242406f78624f95d045d2c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Config constructor.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -204,8 +206,58 @@ VertexFitter&#160;</td><td class="memItemRight" valign="bottom"><b>vertexFitter<
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Configuration struct. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a3c3079b66b7b8d5caee408f3c11d35c2" name="a3c3079b66b7b8d5caee408f3c11d35c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c3079b66b7b8d5caee408f3c11d35c2">&#9670;&#160;</a></span>Config() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Acts::AdaptiveMultiVertexFinder::Config::Config </td>
+          <td>(</td>
+          <td class="paramtype">VertexFitter</td>          <td class="paramname"><span class="paramname"><em>fitter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::convertible_to&lt; std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_i_vertex_seeder.html">IVertexSeeder</a> &gt; &gt; auto</td>          <td class="paramname"><span class="paramname"><em>sfinder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_acts_1_1_impact_point_estimator.html">ImpactPointEstimator</a></td>          <td class="paramname"><span class="paramname"><em>ipEst</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_magnetic_field_provider.html">MagneticFieldProvider</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>bIn</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Config constructor. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fitter</td><td>The vertex fitter </td></tr>
+    <tr><td class="paramname">sfinder</td><td>The seed finder </td></tr>
+    <tr><td class="paramname">ipEst</td><td>ImpactPointEstimator </td></tr>
+    <tr><td class="paramname">bIn</td><td>Input magnetic field </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a508cd2349242406f78624f95d045d2c8" name="a508cd2349242406f78624f95d045d2c8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a508cd2349242406f78624f95d045d2c8">&#9670;&#160;</a></span>Config() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a508cd2349242406f78624f95d045d2c8">&#9670;&#160;</a></span>Config() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -251,11 +303,12 @@ VertexFitter&#160;</td><td class="memItemRight" valign="bottom"><b>vertexFitter<
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000095">Deprecated</a></b></dt><dd>Pass an IVertexSeeder to the config constructor. </dd></dl>
 
 </div>
 </div>
 <a id="a79ef2ba5f5ab651398a2a30172589e0a" name="a79ef2ba5f5ab651398a2a30172589e0a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79ef2ba5f5ab651398a2a30172589e0a">&#9670;&#160;</a></span>Config() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a79ef2ba5f5ab651398a2a30172589e0a">&#9670;&#160;</a></span>Config() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

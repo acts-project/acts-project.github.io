@@ -1,5 +1,13 @@
 var NAVTREEINDEX52 =
 {
+"classdetray_1_1io_1_1geometry__reader.html#a1fcb34ac161598fe92a800df81c0ddd6":[6,0,4,3,10,0],
+"classdetray_1_1io_1_1geometry__reader.html#a1fcb34ac161598fe92a800df81c0ddd6":[8,0,3,7,12,0],
+"classdetray_1_1io_1_1geometry__reader.html#aaa642700b8b4e60d86c114f6356341b2":[6,0,4,3,10,1],
+"classdetray_1_1io_1_1geometry__reader.html#aaa642700b8b4e60d86c114f6356341b2":[8,0,3,7,12,1],
+"classdetray_1_1io_1_1geometry__reader.html#ab3616663cfd969887cad94d0c9fb1d38":[6,0,4,3,10,4],
+"classdetray_1_1io_1_1geometry__reader.html#ab3616663cfd969887cad94d0c9fb1d38":[8,0,3,7,12,4],
+"classdetray_1_1io_1_1geometry__reader.html#ac44125463b0d2188d696d9c42516cb87":[6,0,4,3,10,3],
+"classdetray_1_1io_1_1geometry__reader.html#ac44125463b0d2188d696d9c42516cb87":[8,0,3,7,12,3],
 "classdetray_1_1io_1_1geometry__reader.html#ac4cff71b246ced8d3a2fdeadbaa7d91b":[6,0,4,3,10,5],
 "classdetray_1_1io_1_1geometry__reader.html#ac4cff71b246ced8d3a2fdeadbaa7d91b":[8,0,3,7,12,5],
 "classdetray_1_1io_1_1geometry__reader.html#aef61b14ef6f89d56dccb7a95e243d327":[6,0,4,3,10,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX52 =
 "classdetray_1_1mask.html#a15cc8a7cb5992547829dd980c5f76c1b":[6,0,4,115,39],
 "classdetray_1_1mask.html#a15cc8a7cb5992547829dd980c5f76c1b":[8,0,3,128,39],
 "classdetray_1_1mask.html#a166a060d0f6a2cd05e956785a7467098":[6,0,4,115,38],
-"classdetray_1_1mask.html#a166a060d0f6a2cd05e956785a7467098":[8,0,3,128,38],
-"classdetray_1_1mask.html#a1832873f46a3e022c75448914cf44ee8":[6,0,4,115,8],
-"classdetray_1_1mask.html#a1832873f46a3e022c75448914cf44ee8":[8,0,3,128,8],
-"classdetray_1_1mask.html#a18e1a21fc6499ffb655591bf05c706b6":[6,0,4,115,0],
-"classdetray_1_1mask.html#a18e1a21fc6499ffb655591bf05c706b6":[8,0,3,128,0],
-"classdetray_1_1mask.html#a1967952fb154dd2303396d72dfe9fa80":[6,0,4,115,17],
-"classdetray_1_1mask.html#a1967952fb154dd2303396d72dfe9fa80":[8,0,3,128,17],
-"classdetray_1_1mask.html#a1d90cf35182777198728679057c4e8f8":[6,0,4,115,31],
-"classdetray_1_1mask.html#a1d90cf35182777198728679057c4e8f8":[8,0,3,128,31]
+"classdetray_1_1mask.html#a166a060d0f6a2cd05e956785a7467098":[8,0,3,128,38]
 };

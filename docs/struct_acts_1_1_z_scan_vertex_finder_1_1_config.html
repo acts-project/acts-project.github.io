@@ -176,6 +176,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useLogPt</b> = true</
 <tr class="memitem:ac541abebd71a031bfb47473d2d678828" id="r_ac541abebd71a031bfb47473d2d678828"><td class="memItemLeft" align="right" valign="top"><a id="ac541abebd71a031bfb47473d2d678828" name="ac541abebd71a031bfb47473d2d678828"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>usePt</b> = false</td></tr>
 <tr class="memdesc:ac541abebd71a031bfb47473d2d678828"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag to use pT for track weighting. <br /></td></tr>
+<tr class="memitem:a486c57fe704a19de732f83a0d3c528aa" id="r_a486c57fe704a19de732f83a0d3c528aa"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a486c57fe704a19de732f83a0d3c528aa">useReferenceForImpactParameters</a> = true</td></tr>
+<tr class="memdesc:a486c57fe704a19de732f83a0d3c528aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use reference-relative track impact parameters when the reference has nonzero x variance.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Configuration struct. </p>
@@ -210,6 +212,24 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>usePt</b> = false</td
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a486c57fe704a19de732f83a0d3c528aa" name="a486c57fe704a19de732f83a0d3c528aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a486c57fe704a19de732f83a0d3c528aa">&#9670;&#160;</a></span>useReferenceForImpactParameters</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Acts::ZScanVertexFinder::Config::useReferenceForImpactParameters = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Use reference-relative track impact parameters when the reference has nonzero x variance. </p>
+<p>Applies to seed(), including calls from AMVF and IVF. Direct calls to the deprecated ZScan find() use the legacy per-call flag. </p>
 
 </div>
 </div>

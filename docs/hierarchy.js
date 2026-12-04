@@ -551,12 +551,14 @@ var hierarchy =
       [ "Acts::BroadTripletSeedFilter", "class_acts_1_1_broad_triplet_seed_filter.html", null ]
     ] ],
     [ "Acts::IVertexFinder", "class_acts_1_1_i_vertex_finder.html", [
-      [ "Acts::AdaptiveGridDensityVertexFinder", "class_acts_1_1_adaptive_grid_density_vertex_finder.html", null ],
       [ "Acts::AdaptiveMultiVertexFinder", "class_acts_1_1_adaptive_multi_vertex_finder.html", null ],
-      [ "Acts::GridDensityVertexFinder", "class_acts_1_1_grid_density_vertex_finder.html", null ],
-      [ "Acts::IterativeVertexFinder", "class_acts_1_1_iterative_vertex_finder.html", null ],
-      [ "Acts::TrackDensityVertexFinder", "class_acts_1_1_track_density_vertex_finder.html", null ],
-      [ "Acts::ZScanVertexFinder", "class_acts_1_1_z_scan_vertex_finder.html", null ]
+      [ "Acts::IVertexSeeder", "class_acts_1_1_i_vertex_seeder.html", [
+        [ "Acts::AdaptiveGridDensityVertexFinder", "class_acts_1_1_adaptive_grid_density_vertex_finder.html", null ],
+        [ "Acts::GridDensityVertexFinder", "class_acts_1_1_grid_density_vertex_finder.html", null ],
+        [ "Acts::TrackDensityVertexFinder", "class_acts_1_1_track_density_vertex_finder.html", null ],
+        [ "Acts::ZScanVertexFinder", "class_acts_1_1_z_scan_vertex_finder.html", null ]
+      ] ],
+      [ "Acts::IterativeVertexFinder", "class_acts_1_1_iterative_vertex_finder.html", null ]
     ] ],
     [ "Acts::IVertexFitter", "class_acts_1_1_i_vertex_fitter.html", [
       [ "Acts::FullBilloirVertexFitter", "class_acts_1_1_full_billoir_vertex_fitter.html", null ]
@@ -953,6 +955,8 @@ var hierarchy =
     [ "Acts::VertexFitProblem", "struct_acts_1_1_vertex_fit_problem.html", null ],
     [ "Acts::VertexInfo", "struct_acts_1_1_vertex_info.html", null ],
     [ "Acts::VertexingOptions", "struct_acts_1_1_vertexing_options.html", null ],
+    [ "Acts::VertexSeed", "struct_acts_1_1_vertex_seed.html", null ],
+    [ "Acts::VertexSeedingOptions", "struct_acts_1_1_vertex_seeding_options.html", null ],
     [ "Acts::ViewConfig", "struct_acts_1_1_view_config.html", null ],
     [ "Acts::VoidNavigator", "class_acts_1_1_void_navigator.html", null ],
     [ "Acts::VoidNavigator::Config", "struct_acts_1_1_void_navigator_1_1_config.html", null ],

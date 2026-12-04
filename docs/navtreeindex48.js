@@ -1,5 +1,13 @@
 var NAVTREEINDEX48 =
 {
+"classdetray_1_1brute__force__collection.html#ad4ce4ea4f5b2e4177488fa740e7632ae":[8,0,3,42,5],
+"classdetray_1_1brute__force__collection.html#ad4d50e8e805dfae57e32f680455edf65":[6,0,4,29,16],
+"classdetray_1_1brute__force__collection.html#ad4d50e8e805dfae57e32f680455edf65":[8,0,3,42,16],
+"classdetray_1_1brute__force__collection.html#aee42d4424fb70cc2efbdfb48d6e566b3":[6,0,4,29,3],
+"classdetray_1_1brute__force__collection.html#aee42d4424fb70cc2efbdfb48d6e566b3":[8,0,3,42,3],
+"classdetray_1_1brute__force__collection.html#af1008b1cf22ea81b01ca33bc71d87568":[6,0,4,29,6],
+"classdetray_1_1brute__force__collection.html#af1008b1cf22ea81b01ca33bc71d87568":[8,0,3,42,6],
+"classdetray_1_1brute__force__collection.html#afd6a2eda0cdc9ab0f564fae7e9bfde08":[6,0,4,29,8],
 "classdetray_1_1brute__force__collection.html#afd6a2eda0cdc9ab0f564fae7e9bfde08":[8,0,3,42,8],
 "classdetray_1_1brute__force__collection.html#afdf70914ab61e61eeb578cbd638a53c7":[6,0,4,29,22],
 "classdetray_1_1brute__force__collection.html#afdf70914ab61e61eeb578cbd638a53c7":[8,0,3,42,22],
@@ -241,13 +249,5 @@ var NAVTREEINDEX48 =
 "classdetray_1_1detail_1_1detector.html#ab39ce92817550c314fcf80d2f2f0e7ee":[8,0,3,4,2,35],
 "classdetray_1_1detail_1_1detector.html#ab3ca669443a5ef36b11a3c56b81b9c0c":[8,0,3,4,2,16],
 "classdetray_1_1detail_1_1detector.html#ac3747e02036c9e9b5991cfe530cebb5f":[8,0,3,4,2,17],
-"classdetray_1_1detail_1_1detector.html#ac8b46dff4d9d88499524435c3cfe34bc":[8,0,3,4,2,9],
-"classdetray_1_1detail_1_1detector.html#acb85a85370c18ba61d0bbe0d517fcbf8":[8,0,3,4,2,28],
-"classdetray_1_1detail_1_1detector.html#ad1f2fb1ec94cd52ffbb140ae3bde949b":[8,0,3,4,2,14],
-"classdetray_1_1detail_1_1detector.html#ad50931a837f41bc04dfa92ef00669844":[8,0,3,4,2,26],
-"classdetray_1_1detail_1_1detector.html#ad912c9f24c64415bec6cf81c8ea87ddd":[8,0,3,4,2,24],
-"classdetray_1_1detail_1_1detector.html#ada6be0c8dff30e40d84629ebc5048b7f":[8,0,3,4,2,27],
-"classdetray_1_1detail_1_1detector.html#ae2e80124f0efbc7ee6c1d1b65306ddff":[8,0,3,4,2,23],
-"classdetray_1_1detail_1_1detector.html#ae6d567d44fc50ed138cdf3c9cb603980":[8,0,3,4,2,39],
-"classdetray_1_1detail_1_1detector.html#aeba283ed8d16769dd3b69d14886a86bc":[8,0,3,4,2,7]
+"classdetray_1_1detail_1_1detector.html#ac8b46dff4d9d88499524435c3cfe34bc":[8,0,3,4,2,9]
 };

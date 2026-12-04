@@ -1,5 +1,6 @@
 var struct_acts_1_1_adaptive_multi_vertex_finder_1_1_config =
 [
+    [ "Config", "struct_acts_1_1_adaptive_multi_vertex_finder_1_1_config.html#a3c3079b66b7b8d5caee408f3c11d35c2", null ],
     [ "Config", "struct_acts_1_1_adaptive_multi_vertex_finder_1_1_config.html#a508cd2349242406f78624f95d045d2c8", null ],
     [ "Config", "struct_acts_1_1_adaptive_multi_vertex_finder_1_1_config.html#a79ef2ba5f5ab651398a2a30172589e0a", null ],
     [ "addSingleTrackVertices", "struct_acts_1_1_adaptive_multi_vertex_finder_1_1_config.html#a33b777b4571e04d466f590e260f70d10", null ],

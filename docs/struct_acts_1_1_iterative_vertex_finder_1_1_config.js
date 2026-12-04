@@ -1,5 +1,6 @@
 var struct_acts_1_1_iterative_vertex_finder_1_1_config =
 [
+    [ "Config", "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#a91287bc202f211811eb2d754cb6f0b7b", null ],
     [ "Config", "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#ac112f3d024ca5f8cc7ac7e3ca0a1b2a3", null ],
     [ "Config", "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#a749be021f060f01ab29b16cff9f4c882", null ],
     [ "createSplitVertices", "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#a6a107e61a7e5badaa03f648003eadf6b", null ],
