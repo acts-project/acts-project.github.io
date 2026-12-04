@@ -1,5 +1,9 @@
 var NAVTREEINDEX74 =
 {
+"struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_islands_around_max_config.html#a9eb54f4497d0a87921f0d5bf9041dfd6":[8,0,0,6,0,1,1],
+"struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_islands_around_max_config.html#aa8a8145a0b6254db642c3a8fe85d0f8e":[6,0,0,4,0,1,0],
+"struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_islands_around_max_config.html#aa8a8145a0b6254db642c3a8fe85d0f8e":[8,0,0,6,0,1,0],
+"struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_layer_guided_combinatoric_1_1_maximum.html":[6,0,0,4,0,2,0],
 "struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_layer_guided_combinatoric_1_1_maximum.html":[8,0,0,6,0,2,0],
 "struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_layer_guided_combinatoric_1_1_maximum.html#af74ac7e2ae6c39eb650bc7fc5c2e3378":[6,0,0,4,0,2,0,0],
 "struct_acts_1_1_hough_transform_utils_1_1_peak_finders_1_1_layer_guided_combinatoric_1_1_maximum.html#af74ac7e2ae6c39eb650bc7fc5c2e3378":[8,0,0,6,0,2,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX74 =
 "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#ad9af2c845a6e72f7b163c81be0047d41":[8,0,0,230,0,16],
 "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#aedd05c722f9b908d7a2fff70816a234b":[6,0,0,224,0,10],
 "struct_acts_1_1_iterative_vertex_finder_1_1_config.html#aedd05c722f9b908d7a2fff70816a234b":[8,0,0,230,0,10],
-"struct_acts_1_1_iterative_vertex_finder_1_1_config.html#af58b368b9461793379447bb27b600d53":[6,0,0,224,0,7],
-"struct_acts_1_1_iterative_vertex_finder_1_1_config.html#af58b368b9461793379447bb27b600d53":[8,0,0,230,0,7],
-"struct_acts_1_1_iterative_vertex_finder_1_1_state.html":[6,0,0,224,1],
-"struct_acts_1_1_iterative_vertex_finder_1_1_state.html":[8,0,0,230,1],
-"struct_acts_1_1_iterative_vertex_finder_1_1_state.html#a4ca4dce58bc9448255a86c0e0e35eb28":[6,0,0,224,1,1]
+"struct_acts_1_1_iterative_vertex_finder_1_1_config.html#af58b368b9461793379447bb27b600d53":[6,0,0,224,0,7]
 };

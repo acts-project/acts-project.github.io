@@ -1,5 +1,9 @@
 var NAVTREEINDEX92 =
 {
+"structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html":[6,0,4,85],
+"structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html":[8,0,3,98],
+"structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a16e7e43b16dff287a2616c4d2aae5e10":[6,0,4,85,7],
+"structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a16e7e43b16dff287a2616c4d2aae5e10":[8,0,3,98,7],
 "structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a62735315d729092ecf7e885144478b94":[6,0,4,85,2],
 "structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a62735315d729092ecf7e885144478b94":[8,0,3,98,2],
 "structdetray_1_1helix__intersector__impl_3_01cartesian2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#ac544e504bd124870a0801667f994e45f":[6,0,4,85,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX92 =
 "structdetray_1_1intersection__record.html#afab5c590e2d807c1c19bb9efa196e792":[8,0,3,116,16],
 "structdetray_1_1intersection__record.html#afc7947741c45e41f398b259aa876ba5e":[6,0,4,103,0],
 "structdetray_1_1intersection__record.html#afc7947741c45e41f398b259aa876ba5e":[8,0,3,116,0],
-"structdetray_1_1intersector.html":[6,0,4,104],
-"structdetray_1_1intersector.html":[8,0,3,117],
-"structdetray_1_1intersector.html#a29ab7fc6445eeda34d17a101aa098c71":[6,0,4,104,1],
-"structdetray_1_1intersector.html#a29ab7fc6445eeda34d17a101aa098c71":[8,0,3,117,1],
-"structdetray_1_1intersector.html#a3e5745bcc755b9ac746e735f249a5111":[6,0,4,104,3]
+"structdetray_1_1intersector.html":[6,0,4,104]
 };

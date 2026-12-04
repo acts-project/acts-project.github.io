@@ -1,5 +1,9 @@
 var NAVTREEINDEX96 =
 {
+"structdetray_1_1oxygen__liquid.html":[8,0,3,145],
+"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[6,0,4,132,0],
+"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[8,0,3,145,0],
+"structdetray_1_1pdg__particle.html":[6,0,4,133],
 "structdetray_1_1pdg__particle.html":[8,0,3,146],
 "structdetray_1_1pdg__particle.html#a12fa0ae7ef744dc6361016000639e671":[6,0,4,133,3],
 "structdetray_1_1pdg__particle.html#a12fa0ae7ef744dc6361016000639e671":[8,0,3,146,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX96 =
 "structdetray_1_1propagator_1_1state__base.html#aa6dc02f8e462daa5535b8e46301c9a35":[6,0,4,144,0,17],
 "structdetray_1_1propagator_1_1state__base.html#aa6dc02f8e462daa5535b8e46301c9a35":[8,0,3,157,0,17],
 "structdetray_1_1propagator_1_1state__base.html#aa7ec3d536844f2adfc74994c7fecdf93":[6,0,4,144,0,11],
-"structdetray_1_1propagator_1_1state__base.html#aa7ec3d536844f2adfc74994c7fecdf93":[8,0,3,157,0,11],
-"structdetray_1_1propagator_1_1state__base.html#aaa1c6b9e5ca9f5a85a3a9968e4a80a7b":[6,0,4,144,0,21],
-"structdetray_1_1propagator_1_1state__base.html#aaa1c6b9e5ca9f5a85a3a9968e4a80a7b":[8,0,3,157,0,21],
-"structdetray_1_1propagator_1_1state__base.html#aac874a6b1b62ff2e93c3c14ce17b2215":[6,0,4,144,0,16],
-"structdetray_1_1propagator_1_1state__base.html#aac874a6b1b62ff2e93c3c14ce17b2215":[8,0,3,157,0,16]
+"structdetray_1_1propagator_1_1state__base.html#aa7ec3d536844f2adfc74994c7fecdf93":[8,0,3,157,0,11]
 };

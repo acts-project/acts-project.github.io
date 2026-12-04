@@ -1,5 +1,9 @@
 var NAVTREEINDEX95 =
 {
+"structdetray_1_1material.html#abab1cbcb802a697d74de822239b897a9":[8,0,3,129,7],
+"structdetray_1_1material.html#abcff59fa5ee553018c7b8ae96826ff74":[6,0,4,116,8],
+"structdetray_1_1material.html#abcff59fa5ee553018c7b8ae96826ff74":[8,0,3,129,8],
+"structdetray_1_1material.html#ac2505d595925c82c434165b63f45aa35":[6,0,4,116,9],
 "structdetray_1_1material.html#ac2505d595925c82c434165b63f45aa35":[8,0,3,129,9],
 "structdetray_1_1material.html#acc7c8fff3a89692af0f530cb080f2a8e":[6,0,4,116,1],
 "structdetray_1_1material.html#acc7c8fff3a89692af0f530cb080f2a8e":[8,0,3,129,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX95 =
 "structdetray_1_1oxygen__gas.html":[8,0,3,144],
 "structdetray_1_1oxygen__gas.html#a6e1bc6f2f7e6c69e4fe1f50545cbd73c":[6,0,4,131,0],
 "structdetray_1_1oxygen__gas.html#a6e1bc6f2f7e6c69e4fe1f50545cbd73c":[8,0,3,144,0],
-"structdetray_1_1oxygen__liquid.html":[6,0,4,132],
-"structdetray_1_1oxygen__liquid.html":[8,0,3,145],
-"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[6,0,4,132,0],
-"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[8,0,3,145,0],
-"structdetray_1_1pdg__particle.html":[6,0,4,133]
+"structdetray_1_1oxygen__liquid.html":[6,0,4,132]
 };

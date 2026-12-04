@@ -1,5 +1,9 @@
 var NAVTREEINDEX104 =
 {
+"structdetray_1_1volume__graph_1_1edge__generator.html#a0d9a36d2c5451d25ce4e9f0a4f413404":[6,0,4,203,0,8],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a0d9a36d2c5451d25ce4e9f0a4f413404":[8,0,3,216,0,8],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a19c8edfacce8ad6e5477da66b48e2d7c":[6,0,4,203,0,3],
+"structdetray_1_1volume__graph_1_1edge__generator.html#a19c8edfacce8ad6e5477da66b48e2d7c":[8,0,3,216,0,3],
 "structdetray_1_1volume__graph_1_1edge__generator.html#a223efc57c22eb90a0164b9b1f1f191c2":[6,0,4,203,0,5],
 "structdetray_1_1volume__graph_1_1edge__generator.html#a223efc57c22eb90a0164b9b1f1f191c2":[8,0,3,216,0,5],
 "structdetray_1_1volume__graph_1_1edge__generator.html#a463dc7fbdce9371f1cdf8d56d430a58f":[6,0,4,203,0,2],

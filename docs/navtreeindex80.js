@@ -1,5 +1,9 @@
 var NAVTREEINDEX80 =
 {
+"struct_acts_1_1_track_at_vertex.html#a21f8f05190f8fbdacfdc6bc9cced2393":[6,0,0,407,4],
+"struct_acts_1_1_track_at_vertex.html#a21f8f05190f8fbdacfdc6bc9cced2393":[8,0,0,413,4],
+"struct_acts_1_1_track_at_vertex.html#a2b4848ae3bf813f05ecb1c8335e6e4d2":[6,0,0,407,0],
+"struct_acts_1_1_track_at_vertex.html#a2b4848ae3bf813f05ecb1c8335e6e4d2":[8,0,0,413,0],
 "struct_acts_1_1_track_at_vertex.html#a325c6512aae5535c3fbd79a8b51a7816":[6,0,0,407,9],
 "struct_acts_1_1_track_at_vertex.html#a325c6512aae5535c3fbd79a8b51a7816":[8,0,0,413,9],
 "struct_acts_1_1_track_at_vertex.html#a4eb33d5b8ea2a004c6ff30624099fe1e":[6,0,0,407,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX80 =
 "struct_acts_1_1_tracking_volume_array_creator_1_1_config.html":[6,0,0,418,0],
 "struct_acts_1_1_tracking_volume_array_creator_1_1_config.html":[8,0,0,424,0],
 "struct_acts_1_1_tracklet_joiner_1_1_config.html":[5,13,22,0],
-"struct_acts_1_1_tracklet_joiner_1_1_config.html#ab3c1957ea1f9640b18d902c52627684c":[5,13,22,0,1],
-"struct_acts_1_1_tracklet_joiner_1_1_config.html#ac76cb18749d2af886b4ad6658029c453":[5,13,22,0,2],
-"struct_acts_1_1_tracklet_joiner_1_1_config.html#ad525a6e9cb7d815fba2e6d3056b179f2":[5,13,22,0,0],
-"struct_acts_1_1_transform3_json_converter_1_1_options.html":[8,0,0,14,0],
-"struct_acts_1_1_transform3_json_converter_1_1_options.html#a27162806c46e1e6103e9d62f08aab398":[8,0,0,14,0,1]
+"struct_acts_1_1_tracklet_joiner_1_1_config.html#ab3c1957ea1f9640b18d902c52627684c":[5,13,22,0,1]
 };

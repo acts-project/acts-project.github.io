@@ -143,6 +143,9 @@ Collaboration diagram for Acts::Experimental::GraphBasedTrackSeeder::Config:</di
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
+<tr class="memitem:a93cbc90805eafed51898f929c9fb1f32" id="r_a93cbc90805eafed51898f929c9fb1f32"><td class="memItemLeft" align="right" valign="top"><a id="a93cbc90805eafed51898f929c9fb1f32" name="a93cbc90805eafed51898f929c9fb1f32"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>headsFromOutside</b> = true</td></tr>
+<tr class="memdesc:a93cbc90805eafed51898f929c9fb1f32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether these are the outermost edges of the chain, which keeps the seeds long, or the innermost ones that can make a seed, which is faster but leaves the outer hits of a long chain out. <br /></td></tr>
 <tr class="memitem:a3652caf4ad71c3e9453573f527cdad8a" id="r_a3652caf4ad71c3e9453573f527cdad8a"><td class="memItemLeft" align="right" valign="top"><a id="a3652caf4ad71c3e9453573f527cdad8a" name="a3652caf4ad71c3e9453573f527cdad8a"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>hitShareThreshold</b> = 0.49</td></tr>
 <tr class="memdesc:a3652caf4ad71c3e9453573f527cdad8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Threshold for hit sharing between seeds. <br /></td></tr>
@@ -151,6 +154,8 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>hitShareThreshold</b
 <tr class="memitem:a0395f4366d9e1ff096b14a04e0d6a61c" id="r_a0395f4366d9e1ff096b14a04e0d6a61c"><td class="memItemLeft" align="right" valign="top"><a id="a0395f4366d9e1ff096b14a04e0d6a61c" name="a0395f4366d9e1ff096b14a04e0d6a61c"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>maxEndcapClusterWidth</b> = 0.35f * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
 <tr class="memdesc:a0395f4366d9e1ff096b14a04e0d6a61c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum endcap cluster width. <br /></td></tr>
+<tr class="memitem:ad02100cebd3b39b10f281da8b3b0fdb2" id="r_ad02100cebd3b39b10f281da8b3b0fdb2"><td class="memItemLeft" align="right" valign="top">std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad02100cebd3b39b10f281da8b3b0fdb2">maxHeadsPerChain</a> = std::numeric_limits&lt;std::uint32_t&gt;::max()</td></tr>
+<tr class="memdesc:ad02100cebd3b39b10f281da8b3b0fdb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of edges of a chain a seed is searched from, inwards to the root of the chain.  <br /></td></tr>
 <tr class="memitem:a430d29ad9e8ead9feaadde7ff970b016" id="r_a430d29ad9e8ead9feaadde7ff970b016"><td class="memItemLeft" align="right" valign="top"><a id="a430d29ad9e8ead9feaadde7ff970b016" name="a430d29ad9e8ead9feaadde7ff970b016"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>moduleEdgeTolerance</b> = 0.3f * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
 <tr class="memdesc:a430d29ad9e8ead9feaadde7ff970b016"><td class="mdescLeft">&#160;</td><td class="mdescRight">Distance to the module edge below which a cluster may be shortened, which switches to the tau lookup table's near-edge bounds. <br /></td></tr>
@@ -192,6 +197,23 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useClusterWidthCuts</
 
 <p>Longest chain of edges taken into account. </p>
 <p>Edges in longer chains take no part in the seed extraction. </p>
+
+</div>
+</div>
+<a id="ad02100cebd3b39b10f281da8b3b0fdb2" name="ad02100cebd3b39b10f281da8b3b0fdb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad02100cebd3b39b10f281da8b3b0fdb2">&#9670;&#160;</a></span>maxHeadsPerChain</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t Acts::Experimental::GraphBasedTrackSeeder::Config::maxHeadsPerChain = std::numeric_limits&lt;std::uint32_t&gt;::max()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Number of edges of a chain a seed is searched from, inwards to the root of the chain. </p>
+<p>No limit by default. </p>
 
 </div>
 </div>
