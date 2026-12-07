@@ -1,5 +1,11 @@
 var NAVTREEINDEX25 =
 {
+"class_acts_1_1_magnetic_field_provider.html#a2273dd0876de816392e4502fd603c326":[5,11,0,4,2],
+"class_acts_1_1_magnetic_field_provider.html#a473334bdce90e0babf3e8580350ab38d":[5,3,1,4,3],
+"class_acts_1_1_magnetic_field_provider.html#a473334bdce90e0babf3e8580350ab38d":[5,11,0,4,3],
+"class_acts_1_1_magnetic_field_provider.html#abb7f95f21fb87e6cb2cbe723d98711b6":[5,3,1,4,4],
+"class_acts_1_1_magnetic_field_provider.html#abb7f95f21fb87e6cb2cbe723d98711b6":[5,11,0,4,4],
+"class_acts_1_1_magnetic_field_provider.html#af82788015e1c741b7afbf507a4713aab":[5,3,1,4,5],
 "class_acts_1_1_magnetic_field_provider.html#af82788015e1c741b7afbf507a4713aab":[5,11,0,4,5],
 "class_acts_1_1_magnetic_field_query.html":[6,0,0,264],
 "class_acts_1_1_magnetic_field_query.html":[8,0,0,270],
@@ -243,11 +249,5 @@ var NAVTREEINDEX25 =
 "class_acts_1_1_multi_axis_spec.html#a7d13d38ecc54f42a738ef0cab4d77f0c":[6,0,0,282,11],
 "class_acts_1_1_multi_axis_spec.html#a7d13d38ecc54f42a738ef0cab4d77f0c":[8,0,0,288,11],
 "class_acts_1_1_multi_axis_spec.html#a7dfb9f9b843430e9a02344ee0263f915":[6,0,0,282,10],
-"class_acts_1_1_multi_axis_spec.html#a7dfb9f9b843430e9a02344ee0263f915":[8,0,0,288,10],
-"class_acts_1_1_multi_axis_spec.html#a8748c1c41356e211d9ab3276e287a93c":[6,0,0,282,14],
-"class_acts_1_1_multi_axis_spec.html#a8748c1c41356e211d9ab3276e287a93c":[8,0,0,288,14],
-"class_acts_1_1_multi_axis_spec.html#a89aa62a9b2b0f87bd8becfe4717d3e59":[6,0,0,282,1],
-"class_acts_1_1_multi_axis_spec.html#a89aa62a9b2b0f87bd8becfe4717d3e59":[8,0,0,288,1],
-"class_acts_1_1_multi_axis_spec.html#ab6b3aa0b194c73da8b063ef40c8fe17b":[6,0,0,282,0],
-"class_acts_1_1_multi_axis_spec.html#ab6b3aa0b194c73da8b063ef40c8fe17b":[8,0,0,288,0]
+"class_acts_1_1_multi_axis_spec.html#a7dfb9f9b843430e9a02344ee0263f915":[8,0,0,288,10]
 };

@@ -168,8 +168,9 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>nMaxPhiSlice</b> = 5
 <tr class="memitem:a8c02fa2d7f2fd0bc4aa0aa9da62cddb3" id="r_a8c02fa2d7f2fd0bc4aa0aa9da62cddb3"><td class="memItemLeft" align="right" valign="top"><a id="a8c02fa2d7f2fd0bc4aa0aa9da62cddb3" name="a8c02fa2d7f2fd0bc4aa0aa9da62cddb3"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>phiIndexMargin</b> = 1.5f</td></tr>
 <tr class="memdesc:a8c02fa2d7f2fd0bc4aa0aa9da62cddb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiples of the phi slice width duplicated either side of the wrap-around, so a sliding window never has to wrap. <br /></td></tr>
-<tr class="memitem:a7c8b974857ffbc608dfe3f4652287ee2" id="r_a7c8b974857ffbc608dfe3f4652287ee2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c8b974857ffbc608dfe3f4652287ee2">postFitCurvatureFactor</a> = 0.0f</td></tr>
-<tr class="memdesc:a7c8b974857ffbc608dfe3f4652287ee2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reject a complete chain whose fitted |curvature| times this factor exceeds <span class="tt">GbtsTrackingFilter::Config::maxCurvature</span>: a tighter minimum pT once the whole chain has been fitted.  <br /></td></tr>
+<tr class="memitem:af2822cf29bba77131f3680886620c5bd" id="r_af2822cf29bba77131f3680886620c5bd"><td class="memItemLeft" align="right" valign="top"><a id="af2822cf29bba77131f3680886620c5bd" name="af2822cf29bba77131f3680886620c5bd"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>postFitQOverPtFactor</b> = 0.0f</td></tr>
+<tr class="memdesc:af2822cf29bba77131f3680886620c5bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tighter |q/pT| cut on the fitted chain, as a factor on the filter's largest |q/pT|; values below 1 do nothing. <br /></td></tr>
 <tr class="memitem:acd40b2abe79fc29ce80973d534c409f8" id="r_acd40b2abe79fc29ce80973d534c409f8"><td class="memItemLeft" align="right" valign="top"><a id="acd40b2abe79fc29ce80973d534c409f8" name="acd40b2abe79fc29ce80973d534c409f8"></a>
 <a class="el" href="namespace_acts_1_1_experimental.html#af10fe0d352edb71b632868aa9ceb52ba">GbtsTauLookupTable</a>&#160;</td><td class="memItemRight" valign="bottom"><b>tauLookupTable</b></td></tr>
 <tr class="memdesc:acd40b2abe79fc29ce80973d534c409f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accepted tau range per cluster width bin, needed by the cluster width cuts and ignored without them. <br /></td></tr>
@@ -214,23 +215,6 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useClusterWidthCuts</
 
 <p>Number of edges of a chain a seed is searched from, inwards to the root of the chain. </p>
 <p>No limit by default. </p>
-
-</div>
-</div>
-<a id="a7c8b974857ffbc608dfe3f4652287ee2" name="a7c8b974857ffbc608dfe3f4652287ee2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c8b974857ffbc608dfe3f4652287ee2">&#9670;&#160;</a></span>postFitCurvatureFactor</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float Acts::Experimental::GraphBasedTrackSeeder::Config::postFitCurvatureFactor = 0.0f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Reject a complete chain whose fitted |curvature| times this factor exceeds <span class="tt">GbtsTrackingFilter::Config::maxCurvature</span>: a tighter minimum pT once the whole chain has been fitted. </p>
-<p>Values below 1 does nothing. </p>
 
 </div>
 </div>

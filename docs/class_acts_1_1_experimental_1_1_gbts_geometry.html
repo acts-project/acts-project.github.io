@@ -133,12 +133,20 @@ $(function(){initNavTree('class_acts_1_1_experimental_1_1_gbts_geometry.html',''
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ae165084077bbc1a78a7bdfb84eec8e72" id="r_ae165084077bbc1a78a7bdfb84eec8e72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae165084077bbc1a78a7bdfb84eec8e72">GbtsGeometry</a> (std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &gt; layerDescriptions, std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt; binConnections, float etaBinWidth, const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_z0_range.html">GbtsZ0Range</a> &amp;<a class="el" href="#a78867ead836bec7a5958e22f1caa5bc0">z0Range</a>={}, const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &amp;logger=<a class="el" href="namespace_acts.html#ac3958b2d3af64792cac019893486c394">getDummyLogger</a>())</td></tr>
+<tr class="memitem:a6e86375605dc572b17ea0cabcc957374" id="r_a6e86375605dc572b17ea0cabcc957374"><td class="memItemLeft" align="right" valign="top"><a id="a6e86375605dc572b17ea0cabcc957374" name="a6e86375605dc572b17ea0cabcc957374"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>GbtsGeometry</b> (const GbtsGeometry &amp;)=delete</td></tr>
+<tr class="memitem:ae165084077bbc1a78a7bdfb84eec8e72" id="r_ae165084077bbc1a78a7bdfb84eec8e72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae165084077bbc1a78a7bdfb84eec8e72">GbtsGeometry</a> (std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &gt; layerDescriptions, std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt; <a class="el" href="#aa99ec9c914308d2728ac73f31f9eec5e">binConnections</a>, float etaBinWidth, const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_z0_range.html">GbtsZ0Range</a> &amp;<a class="el" href="#a78867ead836bec7a5958e22f1caa5bc0">z0Range</a>={}, const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &amp;logger=<a class="el" href="namespace_acts.html#ac3958b2d3af64792cac019893486c394">getDummyLogger</a>())</td></tr>
 <tr class="memdesc:ae165084077bbc1a78a7bdfb84eec8e72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="memitem:aa99ec9c914308d2728ac73f31f9eec5e" id="r_aa99ec9c914308d2728ac73f31f9eec5e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa99ec9c914308d2728ac73f31f9eec5e">binConnections</a> () const</td></tr>
+<tr class="memdesc:aa99ec9c914308d2728ac73f31f9eec5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get one bin connection per bin link, with the values the link carries.  <br /></td></tr>
 <tr class="memitem:a280466c1812bd87ead783b151b3fd4ba" id="r_a280466c1812bd87ead783b151b3fd4ba"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_group.html">GbtsBinGroup</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a280466c1812bd87ead783b151b3fd4ba">binGroups</a> () const</td></tr>
 <tr class="memdesc:a280466c1812bd87ead783b151b3fd4ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta bin pairs the graph is built over, in build order.  <br /></td></tr>
+<tr class="memitem:ab3540f11f5669d83e52c64561ceb46d0" id="r_ab3540f11f5669d83e52c64561ceb46d0"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_link.html">GbtsBinLink</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3540f11f5669d83e52c64561ceb46d0">binLink</a> (std::uint32_t index) const</td></tr>
+<tr class="memdesc:ab3540f11f5669d83e52c64561ceb46d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a bin link by its index, the group's <span class="tt">firstLink</span> plus its position.  <br /></td></tr>
 <tr class="memitem:a427a8b2dd5bb20ef09f5a425224f774e" id="r_a427a8b2dd5bb20ef09f5a425224f774e"><td class="memItemLeft" align="right" valign="top">std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a427a8b2dd5bb20ef09f5a425224f774e">etaBin</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx, float z, float r) const</td></tr>
 <tr class="memdesc:a427a8b2dd5bb20ef09f5a425224f774e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta bin a point on a layer falls into.  <br /></td></tr>
+<tr class="memitem:a65c11443e9f9b717d3b796eeee141951" id="r_a65c11443e9f9b717d3b796eeee141951"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65c11443e9f9b717d3b796eeee141951">fillLinkFieldAndMaterial</a> (const <a class="el" href="class_acts_1_1_magnetic_field_provider.html">MagneticFieldProvider</a> *field, const <a class="el" href="class_acts_1_1_magnetic_field_context.html">MagneticFieldContext</a> &amp;fieldContext, const std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_tracking_geometry.html">TrackingGeometry</a> &gt; &amp;trackingGeometry, const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;gctx)</td></tr>
+<tr class="memdesc:a65c11443e9f9b717d3b796eeee141951"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill the field (Bz, Br) and the radiation lengths of every bin link, for the tracking filter; call before the geometry is shared.  <br /></td></tr>
 <tr class="memitem:ad0909671a6e7261a5c9421ea0e0709ad" id="r_ad0909671a6e7261a5c9421ea0e0709ad"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_binning.html">GbtsLayerBinning</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0909671a6e7261a5c9421ea0e0709ad">layerBinning</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx) const</td></tr>
 <tr class="memdesc:ad0909671a6e7261a5c9421ea0e0709ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the eta binning the geometry gave a layer.  <br /></td></tr>
 <tr class="memitem:a73e5b254d151f7259dd453dda89b0c11" id="r_a73e5b254d151f7259dd453dda89b0c11"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_layer_description.html">GbtsLayerDescription</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73e5b254d151f7259dd453dda89b0c11">layerDescription</a> (<a class="el" href="namespace_acts_1_1_experimental.html#a8ba2d6d068d134ece0cc2869c41db190">GbtsLayerIndex</a> idx) const</td></tr>
@@ -149,6 +157,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a87557959acaf87b5343b9c80f6a7cc07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of eta bins across all layers.  <br /></td></tr>
 <tr class="memitem:a5f8cde139599e2b2037ae027c6c1f7b8" id="r_a5f8cde139599e2b2037ae027c6c1f7b8"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f8cde139599e2b2037ae027c6c1f7b8">numLayers</a> () const</td></tr>
 <tr class="memdesc:a5f8cde139599e2b2037ae027c6c1f7b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of layers the geometry was built from.  <br /></td></tr>
+<tr class="memitem:a7cdff217daac262d7e339105eb2729b3" id="r_a7cdff217daac262d7e339105eb2729b3"><td class="memItemLeft" align="right" valign="top"><a id="a7cdff217daac262d7e339105eb2729b3" name="a7cdff217daac262d7e339105eb2729b3"></a>
+<a class="el" href="#ae165084077bbc1a78a7bdfb84eec8e72">GbtsGeometry</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="#ae165084077bbc1a78a7bdfb84eec8e72">GbtsGeometry</a> &amp;)=delete</td></tr>
 <tr class="memitem:a78867ead836bec7a5958e22f1caa5bc0" id="r_a78867ead836bec7a5958e22f1caa5bc0"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_z0_range.html">GbtsZ0Range</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78867ead836bec7a5958e22f1caa5bc0">z0Range</a> () const</td></tr>
 <tr class="memdesc:a78867ead836bec7a5958e22f1caa5bc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The z0 window of the seeding.  <br /></td></tr>
 </table>
@@ -204,6 +214,26 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="aa99ec9c914308d2728ac73f31f9eec5e" name="aa99ec9c914308d2728ac73f31f9eec5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa99ec9c914308d2728ac73f31f9eec5e">&#9670;&#160;</a></span>binConnections()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_connection.html">GbtsBinConnection</a> &gt; Acts::Experimental::GbtsGeometry::binConnections </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get one bin connection per bin link, with the values the link carries. </p>
+<dl class="section return"><dt>Returns</dt><dd>The bin connections, in the order of the bin groups </dd></dl>
+
+</div>
+</div>
 <a id="a280466c1812bd87ead783b151b3fd4ba" name="a280466c1812bd87ead783b151b3fd4ba"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a280466c1812bd87ead783b151b3fd4ba">&#9670;&#160;</a></span>binGroups()</h2>
 
@@ -221,6 +251,32 @@ Public Member Functions</h2></td></tr>
 
 <p>Get the eta bin pairs the graph is built over, in build order. </p>
 <dl class="section return"><dt>Returns</dt><dd>The bin groups </dd></dl>
+
+</div>
+</div>
+<a id="ab3540f11f5669d83e52c64561ceb46d0" name="ab3540f11f5669d83e52c64561ceb46d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3540f11f5669d83e52c64561ceb46d0">&#9670;&#160;</a></span>binLink()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_bin_link.html">GbtsBinLink</a> &amp; Acts::Experimental::GbtsGeometry::binLink </td>
+          <td>(</td>
+          <td class="paramtype">std::uint32_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get a bin link by its index, the group's <span class="tt">firstLink</span> plus its position. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">index</td><td>Index of the link </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The link </dd></dl>
 
 </div>
 </div>
@@ -258,6 +314,48 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The index of the bin inside that layer </dd></dl>
+
+</div>
+</div>
+<a id="a65c11443e9f9b717d3b796eeee141951" name="a65c11443e9f9b717d3b796eeee141951"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65c11443e9f9b717d3b796eeee141951">&#9670;&#160;</a></span>fillLinkFieldAndMaterial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Acts::Experimental::GbtsGeometry::fillLinkFieldAndMaterial </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_magnetic_field_provider.html">MagneticFieldProvider</a> *</td>          <td class="paramname"><span class="paramname"><em>field</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_magnetic_field_context.html">MagneticFieldContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fieldContext</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_tracking_geometry.html">TrackingGeometry</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>trackingGeometry</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gctx</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fill the field (Bz, Br) and the radiation lengths of every bin link, for the tracking filter; call before the geometry is shared. </p>
+<p>A link keeps its values where the field or the material gives none. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">field</td><td>Magnetic field, none to keep the field of the links </td></tr>
+    <tr><td class="paramname">fieldContext</td><td>Magnetic field context </td></tr>
+    <tr><td class="paramname">trackingGeometry</td><td>Tracking geometry with the material, none to keep the radiation lengths of the links </td></tr>
+    <tr><td class="paramname">gctx</td><td>Geometry context </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

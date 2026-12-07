@@ -105,7 +105,7 @@ var namespace_acts_1_1_experimental =
     [ "exploreHoughParametersSpace", "namespace_acts_1_1_experimental.html#a1c5b0e1f38551d875b1a785d363f332b", null ],
     [ "extractBinEdges", "namespace_acts_1_1_experimental.html#a8588a307a3c69b3325b415cd65002297", null ],
     [ "fillGx2fSystem", "group__track__fitting.html#ga4429cc1ca8b22cab2de57f9ae250865a", null ],
-    [ "freeParametersFromGbtsSeedFit", "namespace_acts_1_1_experimental.html#ae953a441a17ac891611fc4d6598c80a4", null ],
+    [ "freeParametersFromGbtsSeedFit", "namespace_acts_1_1_experimental.html#aae866ee49c4bfceb75789f475de7c43c", null ],
     [ "from_json", "group__json__plugin.html#ga4c4a869f49ebc76cd6d89d01d3781afc", null ],
     [ "from_json", "group__json__plugin.html#gabe6eddf1f00e097db21bd4f116285742", null ],
     [ "from_json", "group__json__plugin.html#gadd1f94b5c7f884c6967c715432970204", null ],

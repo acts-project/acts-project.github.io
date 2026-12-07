@@ -126,7 +126,7 @@ $(function(){initNavTree('class_acts_1_1_experimental_1_1_gbts_tracking_filter.h
 </div><!--header-->
 <div class="contents">
 
-<p>Tracking filter operating on the GBTS edge graph.  
+<p>Kalman filter that follows a chain of the GBTS edge graph inwards, node by node.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_gbts_tracking_filter_8hpp_source.html">Acts/Seeding/GbtsTrackingFilter.hpp</a>&gt;</code></p>
@@ -138,13 +138,14 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a6afcd47a76c85be251232795c876fd05" id="r_a6afcd47a76c85be251232795c876fd05"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6afcd47a76c85be251232795c876fd05">GbtsTrackingFilter</a> (const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html">Config</a> &amp;config, const std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_geometry.html">GbtsGeometry</a> &gt; &amp;geometry, std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt; logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;GbtsTrackingFilter&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>))</td></tr>
+<tr class="memitem:acda0e620cf26b9d617eb22ddf3f9a5f8" id="r_acda0e620cf26b9d617eb22ddf3f9a5f8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acda0e620cf26b9d617eb22ddf3f9a5f8">GbtsTrackingFilter</a> (const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html">Config</a> &amp;config, const std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_geometry.html">GbtsGeometry</a> &gt; &amp;geometry, float minPt, std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt; logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;GbtsTrackingFilter&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>))</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Tracking filter operating on the GBTS edge graph. </p>
+<div class="textblock"><p>Kalman filter that follows a chain of the GBTS edge graph inwards, node by node. </p>
+<p>Transverse: a circle in a frame with its x axis along the chain's head edge, fitting the offset across that edge (edgeFrameY), the sine of the direction against it and q/pT. Longitudinal: z linear in the transverse arc length, fitting z and cot(theta). </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a6afcd47a76c85be251232795c876fd05" name="a6afcd47a76c85be251232795c876fd05"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6afcd47a76c85be251232795c876fd05">&#9670;&#160;</a></span>GbtsTrackingFilter()</h2>
+<a id="acda0e620cf26b9d617eb22ddf3f9a5f8" name="acda0e620cf26b9d617eb22ddf3f9a5f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acda0e620cf26b9d617eb22ddf3f9a5f8">&#9670;&#160;</a></span>GbtsTrackingFilter()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -162,6 +163,11 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>minPt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>logger</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;GbtsTrackingFilter&quot;,&#160;<a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>)</span>&#160;)</td>
         </tr>
       </table>
@@ -170,6 +176,7 @@ Public Member Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">config</td><td>Configuration for seed finder </td></tr>
     <tr><td class="paramname">geometry</td><td>GBTS geometry for layer information </td></tr>
+    <tr><td class="paramname">minPt</td><td><span class="tt">GbtsGraphBuilder::Config::minPt</span> of the graph builder </td></tr>
     <tr><td class="paramname">logger</td><td>Logging instance </td></tr>
   </table>
   </dd>

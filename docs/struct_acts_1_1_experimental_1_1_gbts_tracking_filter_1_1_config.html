@@ -133,7 +133,7 @@ $(function(){initNavTree('struct_acts_1_1_experimental_1_1_gbts_tracking_filter_
 <div class="dynheader">
 Collaboration diagram for Acts::Experimental::GbtsTrackingFilter::Config:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config__coll__graph.svg" width="359" height="274"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config__coll__graph.svg" width="447" height="274"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -141,59 +141,76 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ab089fc01f5866e0777abf303b0dbab47" id="r_ab089fc01f5866e0777abf303b0dbab47"><td class="memItemLeft" align="right" valign="top"><a id="ab089fc01f5866e0777abf303b0dbab47" name="ab089fc01f5866e0777abf303b0dbab47"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>addHit</b> = 14.0</td></tr>
 <tr class="memdesc:ab089fc01f5866e0777abf303b0dbab47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Score a hit adds to a path before its weighted chi2 is subtracted. <br /></td></tr>
-<tr class="memitem:afa9ddeefc78bac0e0c8bd3afd2048b64" id="r_afa9ddeefc78bac0e0c8bd3afd2048b64"><td class="memItemLeft" align="right" valign="top"><a id="afa9ddeefc78bac0e0c8bd3afd2048b64" name="afa9ddeefc78bac0e0c8bd3afd2048b64"></a>
-std::array&lt; float, 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>initialVarianceX</b> = {0.25f, 0.001f, 0.001f}</td></tr>
-<tr class="memdesc:afa9ddeefc78bac0e0c8bd3afd2048b64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial variance of the transverse state (y, dy/dx, d2y/dx2). <br /></td></tr>
-<tr class="memitem:afed2caeb52d1657fe8215d93794b526f" id="r_afed2caeb52d1657fe8215d93794b526f"><td class="memItemLeft" align="right" valign="top"><a id="afed2caeb52d1657fe8215d93794b526f" name="afed2caeb52d1657fe8215d93794b526f"></a>
-std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>initialVarianceY</b> = {1.5f, 0.001f}</td></tr>
-<tr class="memdesc:afed2caeb52d1657fe8215d93794b526f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial variance of the longitudinal state (z, dz/dr). <br /></td></tr>
-<tr class="memitem:ab3fb92ed6f172affea9bfe1ebb944ef3" id="r_ab3fb92ed6f172affea9bfe1ebb944ef3"><td class="memItemLeft" align="right" valign="top"><a id="ab3fb92ed6f172affea9bfe1ebb944ef3" name="ab3fb92ed6f172affea9bfe1ebb944ef3"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>maxCurvature</b> = 1e-3f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:ab3fb92ed6f172affea9bfe1ebb944ef3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum track curvature. <br /></td></tr>
-<tr class="memitem:ae2e6bc31a67f1154ddfde13c3ffcc9c7" id="r_ae2e6bc31a67f1154ddfde13c3ffcc9c7"><td class="memItemLeft" align="right" valign="top"><a id="ae2e6bc31a67f1154ddfde13c3ffcc9c7" name="ae2e6bc31a67f1154ddfde13c3ffcc9c7"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>maxDChi2X</b> = 5.0</td></tr>
-<tr class="memdesc:ae2e6bc31a67f1154ddfde13c3ffcc9c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum delta chi2 in x direction. <br /></td></tr>
-<tr class="memitem:af8e0ccd474270d2ab39ca6c5444532e3" id="r_af8e0ccd474270d2ab39ca6c5444532e3"><td class="memItemLeft" align="right" valign="top"><a id="af8e0ccd474270d2ab39ca6c5444532e3" name="af8e0ccd474270d2ab39ca6c5444532e3"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>maxDChi2Y</b> = 6.0</td></tr>
-<tr class="memdesc:af8e0ccd474270d2ab39ca6c5444532e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum delta chi2 in y direction. <br /></td></tr>
-<tr class="memitem:a616b3a3894bc5301b70dd40e3b6eb242" id="r_a616b3a3894bc5301b70dd40e3b6eb242"><td class="memItemLeft" align="right" valign="top"><a id="a616b3a3894bc5301b70dd40e3b6eb242" name="a616b3a3894bc5301b70dd40e3b6eb242"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>radLen</b> = 0.025</td></tr>
-<tr class="memdesc:a616b3a3894bc5301b70dd40e3b6eb242"><td class="mdescLeft">&#160;</td><td class="mdescRight">Radiation length fraction per layer (2.5% per layer). <br /></td></tr>
-<tr class="memitem:a9f35797611d41c1c088dc4fd81d45cb7" id="r_a9f35797611d41c1c088dc4fd81d45cb7"><td class="memItemLeft" align="right" valign="top"><a id="a9f35797611d41c1c088dc4fd81d45cb7" name="a9f35797611d41c1c088dc4fd81d45cb7"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaMS</b> = 0.016</td></tr>
-<tr class="memdesc:a9f35797611d41c1c088dc4fd81d45cb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiple scattering sigma (for 900 MeV track at eta=0). <br /></td></tr>
-<tr class="memitem:a586b5eef778e3ef52b69703439b8d1fa" id="r_a586b5eef778e3ef52b69703439b8d1fa"><td class="memItemLeft" align="right" valign="top"><a id="a586b5eef778e3ef52b69703439b8d1fa" name="a586b5eef778e3ef52b69703439b8d1fa"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaX</b> = 0.08 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:a586b5eef778e3ef52b69703439b8d1fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement uncertainty in x direction. <br /></td></tr>
-<tr class="memitem:a0438d7811043e4726873110b5f62c2a4" id="r_a0438d7811043e4726873110b5f62c2a4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0438d7811043e4726873110b5f62c2a4">sigmaXStrip</a> = 0.03 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:a0438d7811043e4726873110b5f62c2a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Across the strips only.  <br /></td></tr>
-<tr class="memitem:ad14af0c7a38f8682ae7eabb574ec7eb2" id="r_ad14af0c7a38f8682ae7eabb574ec7eb2"><td class="memItemLeft" align="right" valign="top"><a id="ad14af0c7a38f8682ae7eabb574ec7eb2" name="ad14af0c7a38f8682ae7eabb574ec7eb2"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaY</b> = 0.25 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:ad14af0c7a38f8682ae7eabb574ec7eb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement uncertainty in y direction. <br /></td></tr>
-<tr class="memitem:aa25611d4ef75540fc39e0552d95eb2d7" id="r_aa25611d4ef75540fc39e0552d95eb2d7"><td class="memItemLeft" align="right" valign="top"><a id="aa25611d4ef75540fc39e0552d95eb2d7" name="aa25611d4ef75540fc39e0552d95eb2d7"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>weightX</b> = 0.5</td></tr>
-<tr class="memdesc:aa25611d4ef75540fc39e0552d95eb2d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement weight in x direction. <br /></td></tr>
-<tr class="memitem:aabe2792458e1003483455f1fed009fa6" id="r_aabe2792458e1003483455f1fed009fa6"><td class="memItemLeft" align="right" valign="top"><a id="aabe2792458e1003483455f1fed009fa6" name="aabe2792458e1003483455f1fed009fa6"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>weightY</b> = 0.5</td></tr>
-<tr class="memdesc:aabe2792458e1003483455f1fed009fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement weight in y direction. <br /></td></tr>
+<tr class="memitem:a57989d1a0c0afb8485920dfadba42352" id="r_a57989d1a0c0afb8485920dfadba42352"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57989d1a0c0afb8485920dfadba42352">initialVarianceLongitudinal</a> = {1.5f, 0.001f}</td></tr>
+<tr class="memdesc:a57989d1a0c0afb8485920dfadba42352"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial variance of (z, cot(theta)):  <br /></td></tr>
+<tr class="memitem:a159883a82b8e3bfdb6305ce1bee076c8" id="r_a159883a82b8e3bfdb6305ce1bee076c8"><td class="memItemLeft" align="right" valign="top">std::array&lt; float, 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a159883a82b8e3bfdb6305ce1bee076c8">initialVarianceTransverse</a> = {0.25f, 0.001f, 55.6f}</td></tr>
+<tr class="memdesc:a159883a82b8e3bfdb6305ce1bee076c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial variance of (y' (edgeFrameY), sin(phi), q/pT):  <br /></td></tr>
+<tr class="memitem:a9268477a039f38e4ed39d3a7c4e22f1a" id="r_a9268477a039f38e4ed39d3a7c4e22f1a"><td class="memItemLeft" align="right" valign="top"><a id="a9268477a039f38e4ed39d3a7c4e22f1a" name="a9268477a039f38e4ed39d3a7c4e22f1a"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>maxDChi2Longitudinal</b> = 6.0</td></tr>
+<tr class="memdesc:a9268477a039f38e4ed39d3a7c4e22f1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum delta chi2 in z. <br /></td></tr>
+<tr class="memitem:a7337ccf79d3eaa32c0e85e0ca2aa3ee0" id="r_a7337ccf79d3eaa32c0e85e0ca2aa3ee0"><td class="memItemLeft" align="right" valign="top"><a id="a7337ccf79d3eaa32c0e85e0ca2aa3ee0" name="a7337ccf79d3eaa32c0e85e0ca2aa3ee0"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>maxDChi2Transverse</b> = 5.0</td></tr>
+<tr class="memdesc:a7337ccf79d3eaa32c0e85e0ca2aa3ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum delta chi2 in edgeFrameY. <br /></td></tr>
+<tr class="memitem:ae39dc3161a72d33d5c424761511dcbc9" id="r_ae39dc3161a72d33d5c424761511dcbc9"><td class="memItemLeft" align="right" valign="top"><a id="ae39dc3161a72d33d5c424761511dcbc9" name="ae39dc3161a72d33d5c424761511dcbc9"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>minPtFraction</b> = 0.5f</td></tr>
+<tr class="memdesc:ae39dc3161a72d33d5c424761511dcbc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Softest track kept, as a fraction of <span class="tt">GbtsGraphBuilder::Config::minPt</span>. <br /></td></tr>
+<tr class="memitem:a9b1d06294471a2e634095ef7b3be51f3" id="r_a9b1d06294471a2e634095ef7b3be51f3"><td class="memItemLeft" align="right" valign="top"><a id="a9b1d06294471a2e634095ef7b3be51f3" name="a9b1d06294471a2e634095ef7b3be51f3"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaLongitudinal</b> = 0.25 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:a9b1d06294471a2e634095ef7b3be51f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement uncertainty of a pixel node in z (barrel) or r (endcap). <br /></td></tr>
+<tr class="memitem:af09adf1342e1fd328b28c064f69e1819" id="r_af09adf1342e1fd328b28c064f69e1819"><td class="memItemLeft" align="right" valign="top"><a id="af09adf1342e1fd328b28c064f69e1819" name="af09adf1342e1fd328b28c064f69e1819"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaTransverse</b> = 0.08 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:af09adf1342e1fd328b28c064f69e1819"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measurement uncertainty of a pixel node in edgeFrameY. <br /></td></tr>
+<tr class="memitem:a56c7297562b98c6b02e009ddc6469812" id="r_a56c7297562b98c6b02e009ddc6469812"><td class="memItemLeft" align="right" valign="top"><a id="a56c7297562b98c6b02e009ddc6469812" name="a56c7297562b98c6b02e009ddc6469812"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>sigmaTransverseStrip</b> = 0.03 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:a56c7297562b98c6b02e009ddc6469812"><td class="mdescLeft">&#160;</td><td class="mdescRight">Across the strips; along them it follows from the node's strip. <br /></td></tr>
+<tr class="memitem:ac19b594d1e3f38c6fa7174f371145a4b" id="r_ac19b594d1e3f38c6fa7174f371145a4b"><td class="memItemLeft" align="right" valign="top"><a id="ac19b594d1e3f38c6fa7174f371145a4b" name="ac19b594d1e3f38c6fa7174f371145a4b"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>weightLongitudinal</b> = 0.5</td></tr>
+<tr class="memdesc:ac19b594d1e3f38c6fa7174f371145a4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Weight of the z chi2 in the score. <br /></td></tr>
+<tr class="memitem:a7e9bcbd65335720eff11b94f3d6d9e5c" id="r_a7e9bcbd65335720eff11b94f3d6d9e5c"><td class="memItemLeft" align="right" valign="top"><a id="a7e9bcbd65335720eff11b94f3d6d9e5c" name="a7e9bcbd65335720eff11b94f3d6d9e5c"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>weightTransverse</b> = 0.5</td></tr>
+<tr class="memdesc:a7e9bcbd65335720eff11b94f3d6d9e5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Weight of the edgeFrameY chi2 in the score. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Configuration for the tracking filter. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a0438d7811043e4726873110b5f62c2a4" name="a0438d7811043e4726873110b5f62c2a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0438d7811043e4726873110b5f62c2a4">&#9670;&#160;</a></span>sigmaXStrip</h2>
+<a id="a57989d1a0c0afb8485920dfadba42352" name="a57989d1a0c0afb8485920dfadba42352"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57989d1a0c0afb8485920dfadba42352">&#9670;&#160;</a></span>initialVarianceLongitudinal</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float Acts::Experimental::GbtsTrackingFilter::Config::sigmaXStrip = 0.03 * <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td>
+          <td class="memname">std::array&lt;float, 2&gt; Acts::Experimental::GbtsTrackingFilter::Config::initialVarianceLongitudinal = {1.5f, 0.001f}</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Across the strips only. </p>
-<p>The along-strip resolution is not configured: it is derived per node from the node's own strip. See <span class="tt">update</span>. </p>
+<p>Initial variance of (z, cot(theta)): </p>
+<ul>
+<li>z: 1.5 mm^2</li>
+<li>cot(theta): 0.001 </li>
+</ul>
+
+</div>
+</div>
+<a id="a159883a82b8e3bfdb6305ce1bee076c8" name="a159883a82b8e3bfdb6305ce1bee076c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a159883a82b8e3bfdb6305ce1bee076c8">&#9670;&#160;</a></span>initialVarianceTransverse</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;float, 3&gt; Acts::Experimental::GbtsTrackingFilter::Config::initialVarianceTransverse = {0.25f, 0.001f, 55.6f}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initial variance of (y' (edgeFrameY), sin(phi), q/pT): </p>
+<ul>
+<li>y' (edgeFrameY): 0.25 mm^2</li>
+<li>sin(phi): 0.001</li>
+<li>q/pT: 55.6 (e/GeV)^2 </li>
+</ul>
 
 </div>
 </div>

@@ -1,5 +1,11 @@
 var NAVTREEINDEX15 =
 {
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#afb11268f1fa71f589c55a661af320abd":[6,0,0,1,47,18],
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#afb11268f1fa71f589c55a661af320abd":[8,0,0,3,47,18],
+"class_acts_1_1_experimental_1_1_layer_blueprint_node.html":[6,0,0,1,49],
+"class_acts_1_1_experimental_1_1_layer_blueprint_node.html":[8,0,0,3,49],
+"class_acts_1_1_experimental_1_1_layer_blueprint_node.html#a18413d63d867729c94003cfc29c21b3a":[6,0,0,1,49,3],
+"class_acts_1_1_experimental_1_1_layer_blueprint_node.html#a18413d63d867729c94003cfc29c21b3a":[8,0,0,3,49,3],
 "class_acts_1_1_experimental_1_1_layer_blueprint_node.html#a350650d717fc2b06a4feff27013488ba":[6,0,0,1,49,4],
 "class_acts_1_1_experimental_1_1_layer_blueprint_node.html#a350650d717fc2b06a4feff27013488ba":[8,0,0,3,49,4],
 "class_acts_1_1_experimental_1_1_layer_blueprint_node.html#a3e901b8a99c1203819faf54671fc8629":[6,0,0,1,49,15],
@@ -243,11 +249,5 @@ var NAVTREEINDEX15 =
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c":[6,0,0,1,59,20],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c":[8,0,0,3,59,20],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#aa7fc3b0905d85b35d524d55b0acae304":[6,0,0,1,59,32],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa7fc3b0905d85b35d524d55b0acae304":[8,0,0,3,59,32],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa91fdfadde8f6258026d106c5fd99a00":[6,0,0,1,59,15],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa91fdfadde8f6258026d106c5fd99a00":[8,0,0,3,59,15],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa9f52915e9d6381ab032fa2a954ec1eb":[6,0,0,1,59,43],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa9f52915e9d6381ab032fa2a954ec1eb":[8,0,0,3,59,43],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aaca9c3f0ca05e86f59761f00d189fa6c":[6,0,0,1,59,38],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aaca9c3f0ca05e86f59761f00d189fa6c":[8,0,0,3,59,38]
+"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa7fc3b0905d85b35d524d55b0acae304":[8,0,0,3,59,32]
 };

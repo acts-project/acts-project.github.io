@@ -1,16 +1,14 @@
 var struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config =
 [
     [ "addHit", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ab089fc01f5866e0777abf303b0dbab47", null ],
-    [ "initialVarianceX", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#afa9ddeefc78bac0e0c8bd3afd2048b64", null ],
-    [ "initialVarianceY", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#afed2caeb52d1657fe8215d93794b526f", null ],
-    [ "maxCurvature", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ab3fb92ed6f172affea9bfe1ebb944ef3", null ],
-    [ "maxDChi2X", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ae2e6bc31a67f1154ddfde13c3ffcc9c7", null ],
-    [ "maxDChi2Y", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#af8e0ccd474270d2ab39ca6c5444532e3", null ],
-    [ "radLen", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a616b3a3894bc5301b70dd40e3b6eb242", null ],
-    [ "sigmaMS", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a9f35797611d41c1c088dc4fd81d45cb7", null ],
-    [ "sigmaX", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a586b5eef778e3ef52b69703439b8d1fa", null ],
-    [ "sigmaXStrip", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a0438d7811043e4726873110b5f62c2a4", null ],
-    [ "sigmaY", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ad14af0c7a38f8682ae7eabb574ec7eb2", null ],
-    [ "weightX", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#aa25611d4ef75540fc39e0552d95eb2d7", null ],
-    [ "weightY", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#aabe2792458e1003483455f1fed009fa6", null ]
+    [ "initialVarianceLongitudinal", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a57989d1a0c0afb8485920dfadba42352", null ],
+    [ "initialVarianceTransverse", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a159883a82b8e3bfdb6305ce1bee076c8", null ],
+    [ "maxDChi2Longitudinal", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a9268477a039f38e4ed39d3a7c4e22f1a", null ],
+    [ "maxDChi2Transverse", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a7337ccf79d3eaa32c0e85e0ca2aa3ee0", null ],
+    [ "minPtFraction", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ae39dc3161a72d33d5c424761511dcbc9", null ],
+    [ "sigmaLongitudinal", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a9b1d06294471a2e634095ef7b3be51f3", null ],
+    [ "sigmaTransverse", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#af09adf1342e1fd328b28c064f69e1819", null ],
+    [ "sigmaTransverseStrip", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a56c7297562b98c6b02e009ddc6469812", null ],
+    [ "weightLongitudinal", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#ac19b594d1e3f38c6fa7174f371145a4b", null ],
+    [ "weightTransverse", "struct_acts_1_1_experimental_1_1_gbts_tracking_filter_1_1_config.html#a7e9bcbd65335720eff11b94f3d6d9e5c", null ]
 ];

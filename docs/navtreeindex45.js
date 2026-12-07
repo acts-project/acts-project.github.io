@@ -1,5 +1,11 @@
 var NAVTREEINDEX45 =
 {
+"class_acts_plugins_1_1_cuda_track_building.html#aafea50a33f74058ff15e4aedff24c496":[5,10,6,1,1],
+"class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html":[8,0,2,0,0],
+"class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a0186e43a8a64fa9f927b168e62c9668b":[8,0,2,0,0,24],
+"class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a0193301c68b6b1810a7ebdfd44cef8b4":[8,0,2,0,0,4],
+"class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a08f329e53a7fe1f779b065939e4eb5a6":[8,0,2,0,0,7],
+"class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a124362f94a91ead669adecb1f2a65892":[8,0,2,0,0,13],
 "class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a13c3d05478af0620ef613b2738eb220b":[8,0,2,0,0,11],
 "class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a1833302965665fb63bf55dd710425da4":[8,0,2,0,0,22],
 "class_acts_plugins_1_1_d_d4hep_1_1_d_d4hep_backend.html#a406b4283c3a5e307b5c669375c84af48":[8,0,2,0,0,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX45 =
 "class_acts_plugins_1_1_mutable_podio_track_container.html#a8337ec2161fc1767cf6af457503bd9e5":[5,10,4,7,12],
 "class_acts_plugins_1_1_mutable_podio_track_container.html#a85c090fef7e85d64552bdcde80de425d":[5,10,4,7,23],
 "class_acts_plugins_1_1_mutable_podio_track_container.html#a8e69c64570f461d0d2e3572d519a04a1":[5,10,4,7,6],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#a90fa609d1338386ba939abff6afcf053":[5,10,4,7,27],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#a96b1e93ba150de80011a91e7fc032be4":[5,10,4,7,1],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#aa596f1dc11b79dceedac7c9834d3375c":[5,10,4,7,18],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#ab776a97e64e5beade0ec6d1c5c324749":[5,10,4,7,3],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#ac68298ccddb7bc57b6c61b527744451c":[5,10,4,7,26],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#ac6ae9797710d184193763cdee3c299bc":[5,10,4,7,0],
-"class_acts_plugins_1_1_mutable_podio_track_container.html#ae39ba199ae3267b7a7fa2f623a38534b":[5,10,4,7,25]
+"class_acts_plugins_1_1_mutable_podio_track_container.html#a90fa609d1338386ba939abff6afcf053":[5,10,4,7,27]
 };

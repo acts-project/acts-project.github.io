@@ -1,5 +1,11 @@
 var NAVTREEINDEX68 =
 {
+"struct_acts_1_1_default_actor_1_1_state.html":[8,0,0,120,0],
+"struct_acts_1_1_default_actor_1_1_state.html#a5cfc3d89418dde23dce67b039798c804":[6,0,0,114,0,0],
+"struct_acts_1_1_default_actor_1_1_state.html#a5cfc3d89418dde23dce67b039798c804":[8,0,0,120,0,0],
+"struct_acts_1_1_delegate_func_tag.html":[6,0,0,117],
+"struct_acts_1_1_delegate_func_tag.html":[8,0,0,123],
+"struct_acts_1_1_direct_navigator_1_1_config.html":[6,0,0,123,0],
 "struct_acts_1_1_direct_navigator_1_1_config.html":[8,0,0,129,0],
 "struct_acts_1_1_direct_navigator_1_1_options.html":[6,0,0,123,1],
 "struct_acts_1_1_direct_navigator_1_1_options.html":[8,0,0,129,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX68 =
 "struct_acts_1_1_exp_safe_limit.html":[8,0,0,147],
 "struct_acts_1_1_exp_safe_limit_3_01double_01_4.html":[6,0,0,142],
 "struct_acts_1_1_exp_safe_limit_3_01double_01_4.html":[8,0,0,148],
-"struct_acts_1_1_exp_safe_limit_3_01double_01_4.html#a31f4dc9583ab91c1abbd63d5573a178e":[6,0,0,142,0],
-"struct_acts_1_1_exp_safe_limit_3_01double_01_4.html#a31f4dc9583ab91c1abbd63d5573a178e":[8,0,0,148,0],
-"struct_acts_1_1_exp_safe_limit_3_01float_01_4.html":[6,0,0,143],
-"struct_acts_1_1_exp_safe_limit_3_01float_01_4.html":[8,0,0,149],
-"struct_acts_1_1_exp_safe_limit_3_01float_01_4.html#a7cf9570697f4fa9b7fed00c54a75d387":[6,0,0,143,0],
-"struct_acts_1_1_exp_safe_limit_3_01float_01_4.html#a7cf9570697f4fa9b7fed00c54a75d387":[8,0,0,149,0],
-"struct_acts_1_1_experimental_1_1_blueprint_1_1_config.html":[6,0,0,1,1,0]
+"struct_acts_1_1_exp_safe_limit_3_01double_01_4.html#a31f4dc9583ab91c1abbd63d5573a178e":[6,0,0,142,0]
 };

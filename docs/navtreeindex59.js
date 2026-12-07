@@ -1,5 +1,11 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1material__params.html":[7,1,0,48],
+"conceptdetray_1_1concepts_1_1material__rod.html":[6,0,4,1,49],
+"conceptdetray_1_1concepts_1_1material__rod.html":[7,1,0,49],
+"conceptdetray_1_1concepts_1_1material__slab.html":[6,0,4,1,50],
+"conceptdetray_1_1concepts_1_1material__slab.html":[7,1,0,50],
+"conceptdetray_1_1concepts_1_1matrix.html":[6,0,4,1,51],
 "conceptdetray_1_1concepts_1_1matrix.html":[7,1,0,51],
 "conceptdetray_1_1concepts_1_1matrix__compatible.html":[6,0,4,1,52],
 "conceptdetray_1_1concepts_1_1matrix__compatible.html":[7,1,0,52],
@@ -243,11 +249,5 @@ var NAVTREEINDEX59 =
 "group__algebra__types.html#gac9f6a028bde4d2d18b7ab554471df6c2":[5,0,13],
 "group__algebra__types.html#gacf45a96b60fa44322913e6e18323ee95":[5,0,8],
 "group__algebra__types.html#gad51b61e2bb0e1f7a1a6216925133f0e2":[5,0,1],
-"group__algebra__types.html#gaedd227e590be3a9c43c10d6654022b77":[5,0,7],
-"group__clustering.html":[5,2,0],
-"group__context.html":[5,1],
-"group__covfie__plugin.html":[5,10,1],
-"group__covfie__plugin.html#ga068d6e5620fd6883ba7fec7d192a069d":[5,10,1,4],
-"group__covfie__plugin.html#gaacb71f1b14342e9d934e0e47d9898d4e":[5,10,1,2],
-"group__covfie__plugin.html#gaad17e47fcefc1e54f25983aba157bca8":[5,10,1,5]
+"group__algebra__types.html#gaedd227e590be3a9c43c10d6654022b77":[5,0,7]
 };

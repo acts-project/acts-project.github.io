@@ -1,5 +1,9 @@
 <map id="Acts::Experimental::GbtsBinConnection" name="Acts::Experimental::GbtsBinConnection">
-<area shape="rect" id="Node000001" title="A pair of eta bins the seeder may build a graph edge between." alt="" coords="5,145,159,190"/>
-<area shape="rect" id="Node000002" href="$struct_acts_1_1_experimental_1_1_gbts_layer_bin.html" title="One eta bin of a GBTS layer." alt="" coords="10,5,154,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,64,85,146,79,145,80,67"/>
+<area shape="rect" id="Node000001" title="A pair of eta bins the seeder may build a graph edge between." alt="" coords="30,246,184,291"/>
+<area shape="rect" id="Node000002" href="$struct_acts_1_1_experimental_1_1_gbts_layer_bin.html" title="One eta bin of a GBTS layer." alt="" coords="5,106,150,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,164,105,246,100,246,83,168"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="174,114,333,142"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="232,153,132,247,128,243,226,152"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="193,5,314,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="255,46,256,115,251,113,252,51"/>
 </map>

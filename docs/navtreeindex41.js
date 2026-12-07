@@ -1,5 +1,11 @@
 var NAVTREEINDEX41 =
 {
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a01220143b39642efae6dbb67a0059ffb":[6,0,0,418,5],
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a01220143b39642efae6dbb67a0059ffb":[8,0,0,424,5],
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a0a9c5616e88d9c3bf3a49642d21b8f0d":[6,0,0,418,1],
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a0a9c5616e88d9c3bf3a49642d21b8f0d":[8,0,0,424,1],
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a16e2b4b7fda31c0e4e63365cc5df7c1e":[6,0,0,418,4],
+"class_acts_1_1_tracking_geometry_mutable_visitor.html#a16e2b4b7fda31c0e4e63365cc5df7c1e":[8,0,0,424,4],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html#a23abd9540954aafa7590b9b6abf8f935":[6,0,0,418,2],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html#a23abd9540954aafa7590b9b6abf8f935":[8,0,0,424,2],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html#aa3a00c17d801cb926ab48fab39193cf4":[6,0,0,418,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX41 =
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a836494cbc616bfee978d729f82c3e760":[8,0,0,442,0,6],
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a9e48364d3ec9e64848928c0dbe62fd94":[6,0,0,436,0,1],
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a9e48364d3ec9e64848928c0dbe62fd94":[8,0,0,442,0,1],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2acf3843a4edc1576d9903afc503fadddb":[6,0,0,436,0,4],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2acf3843a4edc1576d9903afc503fadddb":[8,0,0,442,0,4],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2af0f7f73234f52cef724af7b47ecd5e91":[6,0,0,436,0,2],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2af0f7f73234f52cef724af7b47ecd5e91":[8,0,0,442,0,2],
-"class_acts_1_1_trapezoid_volume_bounds.html#ace7de65924372e6a62730bb22e08e3c3":[6,0,0,436,11],
-"class_acts_1_1_trapezoid_volume_bounds.html#ace7de65924372e6a62730bb22e08e3c3":[8,0,0,442,11],
-"class_acts_1_1_triplet_seed_finder.html":[6,0,0,438]
+"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2acf3843a4edc1576d9903afc503fadddb":[6,0,0,436,0,4]
 };
