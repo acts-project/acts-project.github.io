@@ -6,6 +6,42 @@ var group__track__finding =
       [ "mergeMethod", "struct_acts_1_1_brem_combinatorial_kalman_filter_options.html#a8170000de416e7f179cf1357ca68e341", null ],
       [ "weightCutoff", "struct_acts_1_1_brem_combinatorial_kalman_filter_options.html#a62f9eb29a76c5404b5c2dda49ef31fc8", null ]
     ] ],
+    [ "Acts::CkfTrackStateCreatorBase&lt; track_container_t &gt;", "class_acts_1_1_ckf_track_state_creator_base.html", [
+      [ "Candidate", "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html", [
+        [ "chi2", "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#ad2e79dfc0155336fc5f1ac13434036fe", null ],
+        [ "isOutlier", "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#ad3a87d80e7bee144642a1164abf667f0", null ],
+        [ "measurement", "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#a66be0151225347792f2ff278e12f8da7", null ]
+      ] ],
+      [ "Cuts", "struct_acts_1_1_ckf_track_state_creator_base_1_1_cuts.html", [
+        [ "chi2Measurement", "struct_acts_1_1_ckf_track_state_creator_base_1_1_cuts.html#a769abcb180556459f9ed2712b9b54b6b", null ],
+        [ "chi2Outlier", "struct_acts_1_1_ckf_track_state_creator_base_1_1_cuts.html#a808619254a538d700b4ea3b5f4515a97", null ],
+        [ "maxBranches", "struct_acts_1_1_ckf_track_state_creator_base_1_1_cuts.html#a43f1ae1a051be16d16b6a79842c9ca3c", null ]
+      ] ],
+      [ "State", "struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html", [
+        [ "boundParameters", "struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html#a608880294737f4e49052b015a977962a", null ],
+        [ "surface", "struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html#a93c91f8d0ee5788996ac50fd90e853e6", null ],
+        [ "arguments", "struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html#a56123c0a1936f09d8bc9be78bed4e7c3", null ],
+        [ "logger", "struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html#acf937c1127f1476fe7e3ceaae051852c", null ]
+      ] ],
+      [ "Arguments", "class_acts_1_1_ckf_track_state_creator_base.html#ae501de692779e113d19654901e10ba7c", null ],
+      [ "Candidates", "class_acts_1_1_ckf_track_state_creator_base.html#a6024bdd2b7036e3130df36f42fed1cc7", null ],
+      [ "Config", "class_acts_1_1_ckf_track_state_creator_base.html#a78ad2111954ea9bb506d7d4c548a3735", null ],
+      [ "CkfTrackStateCreatorBase", "class_acts_1_1_ckf_track_state_creator_base.html#a1505b355b0e06fac8b1ddd58718bfe9d", null ],
+      [ "calculatePredictedChi2", "class_acts_1_1_ckf_track_state_creator_base.html#ac4d9aafdabd1c60cea81146bd8d17f47", null ],
+      [ "connect", "class_acts_1_1_ckf_track_state_creator_base.html#a22b86f51b109a673b5cc19f6be18ca62", null ],
+      [ "createTrackStates", "class_acts_1_1_ckf_track_state_creator_base.html#aab93a81c4593f96351a689cfdda47bde", null ],
+      [ "createTrackStatesFromRange", "class_acts_1_1_ckf_track_state_creator_base.html#a7f3d6522445ff99e055a0760388c905f", null ],
+      [ "isMeasurementExpected", "class_acts_1_1_ckf_track_state_creator_base.html#a70e0d648ac5565245ae055ee68b5fa18", null ],
+      [ "postCalibrate", "class_acts_1_1_ckf_track_state_creator_base.html#a20f8b024b826f3255961e3e43b4c24b4", null ],
+      [ "selectionCuts", "class_acts_1_1_ckf_track_state_creator_base.html#aef54c30e07dbd8aa048b1e4fbcdd6112", null ],
+      [ "selectMeasurements", "class_acts_1_1_ckf_track_state_creator_base.html#a651b18e6cac0a7422821e8a4a3ecf46b", null ]
+    ] ],
+    [ "Acts::CkfTrackStateCreatorConfig", "struct_acts_1_1_ckf_track_state_creator_config.html", [
+      [ "chi2CutOffMeasurement", "struct_acts_1_1_ckf_track_state_creator_config.html#a1f8e23d69fa8ada6af38b404766bb1ae", null ],
+      [ "chi2CutOffOutlier", "struct_acts_1_1_ckf_track_state_creator_config.html#aa91d23b6629dd1d98ce6e36ba21f0162", null ],
+      [ "chi2CutPerDimension", "struct_acts_1_1_ckf_track_state_creator_config.html#aa86a954e5fc527b8c9f3767dc215e2f2", null ],
+      [ "maxBranchesPerSurface", "struct_acts_1_1_ckf_track_state_creator_config.html#a564e32f2286b89df5799e5919817145b", null ]
+    ] ],
     [ "Acts::CombinatorialKalmanFilter&lt; propagator_t, track_container_t &gt;", "class_acts_1_1_combinatorial_kalman_filter.html", [
       [ "Options", "class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d", null ],
       [ "CombinatorialKalmanFilter", "class_acts_1_1_combinatorial_kalman_filter.html#a73babed6b5e06588d567cfa23fd7b0cf", null ],

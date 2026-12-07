@@ -138,6 +138,8 @@ var namespace_acts =
     [ "CartesianSpacePointGrid", "class_acts_1_1_cartesian_space_point_grid.html", "class_acts_1_1_cartesian_space_point_grid" ],
     [ "CenterReferenceGenerator", "struct_acts_1_1_center_reference_generator.html", "struct_acts_1_1_center_reference_generator" ],
     [ "ChargeHypothesis", "class_acts_1_1_charge_hypothesis.html", "class_acts_1_1_charge_hypothesis" ],
+    [ "CkfTrackStateCreatorBase", "class_acts_1_1_ckf_track_state_creator_base.html", "class_acts_1_1_ckf_track_state_creator_base" ],
+    [ "CkfTrackStateCreatorConfig", "struct_acts_1_1_ckf_track_state_creator_config.html", "struct_acts_1_1_ckf_track_state_creator_config" ],
     [ "CloneablePtr", "class_acts_1_1_cloneable_ptr.html", "class_acts_1_1_cloneable_ptr" ],
     [ "Color", "struct_acts_1_1_color.html", "struct_acts_1_1_color" ],
     [ "CombinatorialKalmanFilter", "class_acts_1_1_combinatorial_kalman_filter.html", "class_acts_1_1_combinatorial_kalman_filter" ],
