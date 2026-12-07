@@ -1,5 +1,10 @@
 var group__errors =
 [
+    [ "Acts::BoundParametrizationError", "group__errors.html#ga939b221fc36cb257017d0c461ac7022a", [
+      [ "Acts::BoundParametrizationError::SingularDirection", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e", null ],
+      [ "Acts::BoundParametrizationError::UndefinedCanonicalization", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57", null ],
+      [ "Acts::BoundParametrizationError::InvalidDirection", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1", null ]
+    ] ],
     [ "Acts::CombinatorialKalmanFilterError", "group__errors.html#ga5708898bc604b9dfedc12319218b8c1b", [
       [ "Acts::CombinatorialKalmanFilterError::UpdateFailed", "group__errors.html#gga5708898bc604b9dfedc12319218b8c1bab1699d129532c7c6294a1f26fd4032d9", null ],
       [ "Acts::CombinatorialKalmanFilterError::SmoothFailed", "group__errors.html#gga5708898bc604b9dfedc12319218b8c1bab91834cc99e0c4508dfebaadb2980b7c", null ],

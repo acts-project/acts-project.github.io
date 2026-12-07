@@ -15,13 +15,14 @@ var searchData=
   ['detection_12',['Charged particle detection',['../tracking.html#charged-particle-detection',1,'']]],
   ['detector_20geometry_20from_20json_13',['Loading detector geometry from JSON',['../group__python__data__io.html#autotoc_md64',1,'']]],
   ['detector_20with_20ddsim_14',['Recording a DD4hep detector with ddsim',['../material_mapping_howto.html#autotoc_md159',1,'']]],
-  ['do_20i_20investigate_20a_20physmon_20failure_15',['How do I investigate a physmon failure?',['../physmon.html#autotoc_md117',1,'']]],
-  ['do_20i_20update_20the_20reference_20files_16',['How do I update the reference files?',['../physmon.html#autotoc_md119',1,'']]],
-  ['document_20and_20assignments_17',['Document and assignments',['../material_map_json_schema.html#autotoc_md175',1,'']]],
-  ['document_20layout_18',['Document layout',['../material_map_json_format.html#autotoc_md167',1,'']]],
-  ['documentation_19',['Building the documentation',['../building_acts.html#autotoc_md113',1,'']]],
-  ['documenting_20a_20code_20generator_20',['Documenting a code generator',['../building_acts.html#codegen-notebooks',1,'']]],
-  ['downstream_20code_21',['Using ACTS in downstream code',['../building_acts.html#autotoc_md115',1,'']]],
-  ['dump_20the_20geometry_20to_20json_22',['1a. Dump the geometry to JSON',['../material_mapping_howto.html#autotoc_md151',1,'']]],
-  ['dynamic_20columns_23',['Dynamic columns',['../group__eventdata__tracks.html#track_edm_dynamic_columns',1,'']]]
+  ['direction_20jacobians_15',['Canonical direction Jacobians',['../bound_track_parametrization.html#canonical-direction-jacobians',1,'']]],
+  ['do_20i_20investigate_20a_20physmon_20failure_16',['How do I investigate a physmon failure?',['../physmon.html#autotoc_md117',1,'']]],
+  ['do_20i_20update_20the_20reference_20files_17',['How do I update the reference files?',['../physmon.html#autotoc_md119',1,'']]],
+  ['document_20and_20assignments_18',['Document and assignments',['../material_map_json_schema.html#autotoc_md175',1,'']]],
+  ['document_20layout_19',['Document layout',['../material_map_json_format.html#autotoc_md167',1,'']]],
+  ['documentation_20',['Building the documentation',['../building_acts.html#autotoc_md113',1,'']]],
+  ['documenting_20a_20code_20generator_21',['Documenting a code generator',['../building_acts.html#codegen-notebooks',1,'']]],
+  ['downstream_20code_22',['Using ACTS in downstream code',['../building_acts.html#autotoc_md115',1,'']]],
+  ['dump_20the_20geometry_20to_20json_23',['1a. Dump the geometry to JSON',['../material_mapping_howto.html#autotoc_md151',1,'']]],
+  ['dynamic_20columns_24',['Dynamic columns',['../group__eventdata__tracks.html#track_edm_dynamic_columns',1,'']]]
 ];

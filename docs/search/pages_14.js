@@ -4,7 +4,7 @@ var searchData=
   ['parameter_20convention_1',['ACTS alignment parameter convention',['../alignment_composite_jacobians.html#autotoc_md95',1,'']]],
   ['parameter_20conventions_2',['Parameter conventions',['../codegen_sympy_jac.html#autotoc_md84',1,'']]],
   ['parameters_3',['parameters',['../alignment_composite_jacobians.html#autotoc_md97',1,'Local-frame parameters'],['../alignment_structure_frames.html#autotoc_md108',1,'Selecting alignables and numbering parameters']]],
-  ['parametrization_4',['Track parametrization',['../tracking.html#track-parametrization',1,'']]],
+  ['parametrization_4',['parametrization',['../bound_track_parametrization.html',1,'Bound track parametrization'],['../tracking.html#track-parametrization',1,'Track parametrization']]],
   ['parquet_20and_20arrow_20tables_5',['Parquet and Arrow tables',['../group__python__data__io.html#autotoc_md61',1,'']]],
   ['particle_20detection_6',['Charged particle detection',['../tracking.html#charged-particle-detection',1,'']]],
   ['particle_20propagation_7',['Particle propagation',['../tracking.html#particle-propagation',1,'']]],

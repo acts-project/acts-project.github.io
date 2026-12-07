@@ -227,6 +227,7 @@ var annotated_dup =
       [ "BoundaryTolerance", "class_acts_1_1_boundary_tolerance.html", "class_acts_1_1_boundary_tolerance" ],
       [ "BoundFactory", "class_acts_1_1_bound_factory.html", "class_acts_1_1_bound_factory" ],
       [ "BoundParameterRecorder", "struct_acts_1_1_bound_parameter_recorder.html", "struct_acts_1_1_bound_parameter_recorder" ],
+      [ "BoundParametrization", "class_acts_1_1_bound_parametrization.html", "class_acts_1_1_bound_parametrization" ],
       [ "BoundTrackParameters", "class_acts_1_1_bound_track_parameters.html", "class_acts_1_1_bound_track_parameters" ],
       [ "BremCombinatorialKalmanFilterOptions", "struct_acts_1_1_brem_combinatorial_kalman_filter_options.html", "struct_acts_1_1_brem_combinatorial_kalman_filter_options" ],
       [ "BroadTripletSeedFilter", "class_acts_1_1_broad_triplet_seed_filter.html", "class_acts_1_1_broad_triplet_seed_filter" ],

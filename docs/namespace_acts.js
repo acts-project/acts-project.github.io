@@ -129,6 +129,7 @@ var namespace_acts =
     [ "BoundaryTolerance", "class_acts_1_1_boundary_tolerance.html", "class_acts_1_1_boundary_tolerance" ],
     [ "BoundFactory", "class_acts_1_1_bound_factory.html", "class_acts_1_1_bound_factory" ],
     [ "BoundParameterRecorder", "struct_acts_1_1_bound_parameter_recorder.html", "struct_acts_1_1_bound_parameter_recorder" ],
+    [ "BoundParametrization", "class_acts_1_1_bound_parametrization.html", "class_acts_1_1_bound_parametrization" ],
     [ "BoundTrackParameters", "class_acts_1_1_bound_track_parameters.html", "class_acts_1_1_bound_track_parameters" ],
     [ "BremCombinatorialKalmanFilterOptions", "struct_acts_1_1_brem_combinatorial_kalman_filter_options.html", "struct_acts_1_1_brem_combinatorial_kalman_filter_options" ],
     [ "BroadTripletSeedFilter", "class_acts_1_1_broad_triplet_seed_filter.html", "class_acts_1_1_broad_triplet_seed_filter" ],
@@ -731,6 +732,11 @@ var namespace_acts =
       [ "eBoundPhi", "namespace_acts.html#ad2b38e86cfd40fa19fe61c74e8ca9fc7a66c6483e3948c3bf8284289300e30375", null ],
       [ "eBoundTheta", "namespace_acts.html#ad2b38e86cfd40fa19fe61c74e8ca9fc7a9ca150ef5e671d4463771fb250fffdb7", null ]
     ] ],
+    [ "BoundParametrizationError", "group__errors.html#ga939b221fc36cb257017d0c461ac7022a", [
+      [ "SingularDirection", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e", null ],
+      [ "UndefinedCanonicalization", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57", null ],
+      [ "InvalidDirection", "group__errors.html#gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1", null ]
+    ] ],
     [ "CombinatorialKalmanFilterBranchStopperResult", "group__track__finding.html#gaeebbf038ee135dbf867fe05d0f61d09b", null ],
     [ "CombinatorialKalmanFilterError", "group__errors.html#ga5708898bc604b9dfedc12319218b8c1b", [
       [ "UpdateFailed", "group__errors.html#gga5708898bc604b9dfedc12319218b8c1bab1699d129532c7c6294a1f26fd4032d9", null ],
@@ -1057,6 +1063,7 @@ var namespace_acts =
     [ "make_error_code", "namespace_acts.html#a4b8e2b066fa956db4b2b5ff5d3bb49cb", null ],
     [ "make_error_code", "namespace_acts.html#a5494cea28f89c0ab65fe0ee9b90d7ef3", null ],
     [ "make_error_code", "namespace_acts.html#aa38979d17928758be33bb3b9bbe7471c", null ],
+    [ "make_error_code", "namespace_acts.html#aa5e94d314a0a0759695fea3000b3da74", null ],
     [ "make_error_code", "namespace_acts.html#aa056d6844123e85684dfa0a1b8e54ddd", null ],
     [ "make_error_code", "namespace_acts.html#a4a880fdaf6088e3efa05b6c61fab3874", null ],
     [ "make_error_code", "namespace_acts.html#a011628b4fe22e244f04ee152403c6d5f", null ],

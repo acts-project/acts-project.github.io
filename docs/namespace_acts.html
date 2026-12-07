@@ -252,6 +252,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory helper class to construct volume or surface bounds where the constructed bounds are cached inside the factory and if the same bound parameters are requested at a later stage the factory automatically returns the cached bounds.  <a href="class_acts_1_1_bound_factory.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BoundParameterRecorder" id="r_BoundParameterRecorder"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_bound_parameter_recorder.html">BoundParameterRecorder</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collector of the bound track parameters.  <a href="struct_acts_1_1_bound_parameter_recorder.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BoundParametrization" id="r_BoundParametrization"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_bound_parametrization.html">BoundParametrization</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpretation of the coordinates of a bound state.  <a href="class_acts_1_1_bound_parametrization.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BoundTrackParameters" id="r_BoundTrackParameters"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track parameters bound to a reference surface for a single track.  <a href="class_acts_1_1_bound_track_parameters.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BremCombinatorialKalmanFilterOptions" id="r_BremCombinatorialKalmanFilterOptions"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">BremCombinatorialKalmanFilterOptions</a></td></tr>
@@ -1546,6 +1548,11 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="memdesc:ad2b38e86cfd40fa19fe61c74e8ca9fc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Components of a bound track parameters vector.  <a href="#ad2b38e86cfd40fa19fe61c74e8ca9fc7">More...</a><br /></td></tr>
+<tr class="memitem:ga939b221fc36cb257017d0c461ac7022a" id="r_ga939b221fc36cb257017d0c461ac7022a"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__errors.html#ga939b221fc36cb257017d0c461ac7022a">BoundParametrizationError</a> { <a class="el" href="group__errors.html#gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e">BoundParametrizationError::SingularDirection</a> = 1
+, <a class="el" href="group__errors.html#gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57">BoundParametrizationError::UndefinedCanonicalization</a>
+, <a class="el" href="group__errors.html#gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1">BoundParametrizationError::InvalidDirection</a>
+ }</td></tr>
+<tr class="memdesc:ga939b221fc36cb257017d0c461ac7022a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recoverable errors in bound-coordinate interpretation.  <a href="group__errors.html#ga939b221fc36cb257017d0c461ac7022a">More...</a><br /></td></tr>
 <tr class="memitem:gaeebbf038ee135dbf867fe05d0f61d09b" id="r_gaeebbf038ee135dbf867fe05d0f61d09b"><td class="memItemLeft" align="right" valign="top"><a id="gaeebbf038ee135dbf867fe05d0f61d09b" name="gaeebbf038ee135dbf867fe05d0f61d09b"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__track__finding.html#gaeebbf038ee135dbf867fe05d0f61d09b">CombinatorialKalmanFilterBranchStopperResult</a> { <b>Continue</b>
 , <b>StopAndDrop</b>
 , <b>StopAndKeep</b>
@@ -1923,7 +1930,7 @@ Functions</h2></td></tr>
 &#160;</td><td class="memItemRight" valign="bottom"><b>ACTS_DEFINE_ENUM_BITWISE_OPERATORS</b> (<a class="el" href="#a7a6813a649567fb613b8214ad5e7399c">SpacePointColumns</a>)</td></tr>
 <tr class="memdesc:a07cc9c5a52b7ad024117cee0d1dd664f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enable bitwise operators for SpacePointColumns enum. <br /></td></tr>
 <tr class="memitem:a7e485245a070df5a95f113e9ada82f40" id="r_a7e485245a070df5a95f113e9ada82f40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e485245a070df5a95f113e9ada82f40">addBoundParameters</a> (const <a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;lhs, const <a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;rhs)</td></tr>
-<tr class="memdesc:a7e485245a070df5a95f113e9ada82f40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add bound parameters and take care of angle periodicity for phi and theta.  <br /></td></tr>
+<tr class="memdesc:a7e485245a070df5a95f113e9ada82f40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add canonical global-spherical bound parameters, respecting angle periodicity.  <br /></td></tr>
 <tr class="memitem:ac693aa8941b4cbb04d9fda037650199a" id="r_ac693aa8941b4cbb04d9fda037650199a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_bin_utility.html">BinUtility</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac693aa8941b4cbb04d9fda037650199a">adjustBinUtility</a> (const <a class="el" href="class_acts_1_1_bin_utility.html">BinUtility</a> &amp;bu, const <a class="el" href="class_acts_1_1_cuboid_volume_bounds.html">CuboidVolumeBounds</a> &amp;cBounds, const <a class="el" href="group__algebra__types.html#gab6e508c2d10f1fd653dc4f05c26f9151">Transform3</a> &amp;transform)</td></tr>
 <tr class="memdesc:ac693aa8941b4cbb04d9fda037650199a"><td class="mdescLeft">&#160;</td><td class="mdescRight">adjust the BinUtility bu to the dimensions of cuboid volume bounds  <br /></td></tr>
 <tr class="memitem:a29c8e88a9e25c5f72ee73239695a6e66" id="r_a29c8e88a9e25c5f72ee73239695a6e66"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_bin_utility.html">BinUtility</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29c8e88a9e25c5f72ee73239695a6e66">adjustBinUtility</a> (const <a class="el" href="class_acts_1_1_bin_utility.html">BinUtility</a> &amp;bu, const <a class="el" href="class_acts_1_1_cutout_cylinder_volume_bounds.html">CutoutCylinderVolumeBounds</a> &amp;cBounds, const <a class="el" href="group__algebra__types.html#gab6e508c2d10f1fd653dc4f05c26f9151">Transform3</a> &amp;transform)</td></tr>
@@ -2269,6 +2276,8 @@ requires detail::formattable&lt;std::ranges::range_value_t&lt;R&gt;, char&gt;</t
 <tr class="memdesc:a5494cea28f89c0ab65fe0ee9b90d7ef3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create error code from <a class="el" href="group__errors.html#ga52148d84844c7850d7239a8e76d18514">TrackParamsEstimationError</a>.  <br /></td></tr>
 <tr class="memitem:aa38979d17928758be33bb3b9bbe7471c" id="r_aa38979d17928758be33bb3b9bbe7471c"><td class="memItemLeft" align="right" valign="top">std::error_code&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa38979d17928758be33bb3b9bbe7471c">make_error_code</a> (<a class="el" href="group__errors.html#ga1f61f3856fa7ffded6d06723801cf8e6">Acts::VertexingError</a> e)</td></tr>
 <tr class="memdesc:aa38979d17928758be33bb3b9bbe7471c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create error code from VertexingError.  <br /></td></tr>
+<tr class="memitem:aa5e94d314a0a0759695fea3000b3da74" id="r_aa5e94d314a0a0759695fea3000b3da74"><td class="memItemLeft" align="right" valign="top">std::error_code&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5e94d314a0a0759695fea3000b3da74">make_error_code</a> (<a class="el" href="group__errors.html#ga939b221fc36cb257017d0c461ac7022a">BoundParametrizationError</a> error)</td></tr>
+<tr class="memdesc:aa5e94d314a0a0759695fea3000b3da74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a bound-parametrization error to a standard error code.  <br /></td></tr>
 <tr class="memitem:aa056d6844123e85684dfa0a1b8e54ddd" id="r_aa056d6844123e85684dfa0a1b8e54ddd"><td class="memItemLeft" align="right" valign="top">std::error_code&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa056d6844123e85684dfa0a1b8e54ddd">make_error_code</a> (<a class="el" href="group__errors.html#ga21cb0f3d4dc02db3af0291385e70d4e0">EigenStepperError</a> e)</td></tr>
 <tr class="memdesc:aa056d6844123e85684dfa0a1b8e54ddd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create error code from EigenStepperError.  <br /></td></tr>
 <tr class="memitem:a4a880fdaf6088e3efa05b6c61fab3874" id="r_a4a880fdaf6088e3efa05b6c61fab3874"><td class="memItemLeft" align="right" valign="top">std::error_code&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a880fdaf6088e3efa05b6c61fab3874">make_error_code</a> (<a class="el" href="group__errors.html#ga83f8b59ffc557631bb7fdd01c18431ca">GsfError</a> e)</td></tr>
@@ -2322,7 +2331,7 @@ requires detail::formattable&lt;std::ranges::range_value_t&lt;R&gt;, char&gt;</t
 <tr class="memitem:a3dcc6435e936f830c8ce3e2c67122fd5 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dcc6435e936f830c8ce3e2c67122fd5">matrixToBitset</a> (const Eigen::PlainObjectBase&lt; Derived &gt; &amp;m)</td></tr>
 <tr class="memdesc:a3dcc6435e936f830c8ce3e2c67122fd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert an integer matrix to a bitset.  <br /></td></tr>
 <tr class="memitem:a52e4174147933a017fd8663abf8ae740" id="r_a52e4174147933a017fd8663abf8ae740"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52e4174147933a017fd8663abf8ae740">normalizeBoundParameters</a> (const <a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;boundParams)</td></tr>
-<tr class="memdesc:a52e4174147933a017fd8663abf8ae740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalize the bound parameter angles.  <br /></td></tr>
+<tr class="memdesc:a52e4174147933a017fd8663abf8ae740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalize the canonical global-spherical bound parameter angles.  <br /></td></tr>
 <tr class="memitem:a297fc9345930e9e61a5771aad5dc17c5" id="r_a297fc9345930e9e61a5771aad5dc17c5"><td class="memItemLeft" align="right" valign="top">constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a297fc9345930e9e61a5771aad5dc17c5">numAxisDirections</a> ()</td></tr>
 <tr class="memdesc:a297fc9345930e9e61a5771aad5dc17c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total number of axis directions.  <br /></td></tr>
 <tr class="memitem:a8c289cbcb6bb87a3a4e60b4e968eb225" id="r_a8c289cbcb6bb87a3a4e60b4e968eb225"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c289cbcb6bb87a3a4e60b4e968eb225">operator&lt;&lt;</a> (std::ostream &amp;os, <a class="el" href="#a8cacb654fb3407f6911cfcf424f69ba7">AxisBoundaryType</a> bdt)</td></tr>
@@ -2478,7 +2487,7 @@ requires (FullSize &lt;= 8)</td></tr>
 <tr class="memitem:a838abb77213dd8944857456b1e506b02 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a838abb77213dd8944857456b1e506b02">square</a> (T x)</td></tr>
 <tr class="memdesc:a838abb77213dd8944857456b1e506b02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the square of the passed number.  <br /></td></tr>
 <tr class="memitem:a263c06f4eb074079421fd6fefe19a873" id="r_a263c06f4eb074079421fd6fefe19a873"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a263c06f4eb074079421fd6fefe19a873">subtractBoundParameters</a> (const <a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;lhs, const <a class="el" href="#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;rhs)</td></tr>
-<tr class="memdesc:a263c06f4eb074079421fd6fefe19a873"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtract bound parameters and take care of angle periodicity for phi and theta.  <br /></td></tr>
+<tr class="memdesc:a263c06f4eb074079421fd6fefe19a873"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtract canonical global-spherical bound parameters, respecting angle periodicity.  <br /></td></tr>
 <tr class="memitem:ad66d0dd0baa4fbbc5e1bdbe45a311bd6" id="r_ad66d0dd0baa4fbbc5e1bdbe45a311bd6"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; </td></tr>
 <tr class="memitem:ad66d0dd0baa4fbbc5e1bdbe45a311bd6 template"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad66d0dd0baa4fbbc5e1bdbe45a311bd6">sumUpToN</a> (const T N)</td></tr>
 <tr class="memdesc:ad66d0dd0baa4fbbc5e1bdbe45a311bd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the sum of 1 + 2 + 3+ ... + N using the Gaussian sum formula.  <br /></td></tr>
@@ -4283,7 +4292,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Add bound parameters and take care of angle periodicity for phi and theta. </p>
+<p>Add canonical global-spherical bound parameters, respecting angle periodicity. </p>
 <p>This is intended for small differences only i.e. KF updates.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -4293,6 +4302,8 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The sum of the bound parameters </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>Inputs and arithmetic results are finite (asserted). </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000005">Deprecated</a></b></dt><dd>Use BoundParametrization::update instead. </dd></dl>
 
 </div>
 </div>
@@ -5523,7 +5534,7 @@ template&lt;TrackStateProxyConcept track_state_proxy_t&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>a pair of the unbiased parameters and their covariance </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000094">Deprecated</a></b></dt><dd>Instantiating this template is very expensive in compiler memory (it expands the Eigen expression templates over all measurement dimensions) and it does so in every calling translation unit. Prefer the non-template overload taking a type-erased <code>AnyConstTrackStateProxy</code>, which is compiled once in the Acts core library: </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000098">Deprecated</a></b></dt><dd>Instantiating this template is very expensive in compiler memory (it expands the Eigen expression templates over all measurement dimensions) and it does so in every calling translation unit. Prefer the non-template overload taking a type-erased <code>AnyConstTrackStateProxy</code>, which is compiled once in the Acts core library: </dd></dl>
 <div class="fragment"><div class="line"><a class="code hl_function" href="#afded89f5410ca396ea21fee04cf8d1e2">calculateUnbiasedParametersCovariance</a>(<a class="code hl_typedef" href="#a58d7c5f9e29f5f51ece398952f4a2a6a">Acts::AnyConstTrackStateProxy</a>{state});</div>
 </div><!-- fragment --> 
 </div>
@@ -7936,19 +7947,20 @@ template&lt;typename T&gt; </div>
 <p>Check if a bound vector is valid. </p>
 <p>This checks the following:</p><ul>
 <li>All values are finite</li>
-<li>(optionally) The phi value is in the range [-pi, pi)</li>
-<li>(optionally) The theta value is in the range [0, pi]</li>
+<li>(optionally) \(\phi \in [-\pi,\pi)\)</li>
+<li>(optionally) \(\theta \in [0,\pi]\)</li>
 </ul>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">v</td><td>The bound vector to check </td></tr>
-    <tr><td class="paramname">validateAngleRange</td><td>If true, the phi and theta values are range checked </td></tr>
+    <tr><td class="paramname">validateAngleRange</td><td>If true, the ranges of \(\phi\) and \(\theta\) are checked </td></tr>
     <tr><td class="paramname">epsilon</td><td>The epsilon to use for the checks </td></tr>
-    <tr><td class="paramname">maxAbsEta</td><td>The maximum allowed eta value</td></tr>
+    <tr><td class="paramname">maxAbsEta</td><td>Maximum allowed \(|\eta|\)</td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if the bound vector is valid </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000003">Deprecated</a></b></dt><dd>Use BoundParametrization::isValid instead. </dd></dl>
 
 </div>
 </div>
@@ -8246,7 +8258,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a76fa69095a6c107291628ba01d426ddb" name="a76fa69095a6c107291628ba01d426ddb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a76fa69095a6c107291628ba01d426ddb">&#9670;&#160;</a></span>make_error_code() <span class="overload">[1/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a76fa69095a6c107291628ba01d426ddb">&#9670;&#160;</a></span>make_error_code() <span class="overload">[1/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8272,7 +8284,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a190c3b5e3ff20dbd35833e207d4f62c1" name="a190c3b5e3ff20dbd35833e207d4f62c1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a190c3b5e3ff20dbd35833e207d4f62c1">&#9670;&#160;</a></span>make_error_code() <span class="overload">[2/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a190c3b5e3ff20dbd35833e207d4f62c1">&#9670;&#160;</a></span>make_error_code() <span class="overload">[2/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8298,7 +8310,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a25f5d4485b7a41d484c83c920e320f12" name="a25f5d4485b7a41d484c83c920e320f12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25f5d4485b7a41d484c83c920e320f12">&#9670;&#160;</a></span>make_error_code() <span class="overload">[3/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a25f5d4485b7a41d484c83c920e320f12">&#9670;&#160;</a></span>make_error_code() <span class="overload">[3/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8324,7 +8336,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="ace837699dafcfe04fb90daf56bc45e0c" name="ace837699dafcfe04fb90daf56bc45e0c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace837699dafcfe04fb90daf56bc45e0c">&#9670;&#160;</a></span>make_error_code() <span class="overload">[4/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ace837699dafcfe04fb90daf56bc45e0c">&#9670;&#160;</a></span>make_error_code() <span class="overload">[4/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8350,7 +8362,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a3326d9e357aef12edb2f49a4ea8bae95" name="a3326d9e357aef12edb2f49a4ea8bae95"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3326d9e357aef12edb2f49a4ea8bae95">&#9670;&#160;</a></span>make_error_code() <span class="overload">[5/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3326d9e357aef12edb2f49a4ea8bae95">&#9670;&#160;</a></span>make_error_code() <span class="overload">[5/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8376,7 +8388,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a59c48d818496d25601d010382d0a0949" name="a59c48d818496d25601d010382d0a0949"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a59c48d818496d25601d010382d0a0949">&#9670;&#160;</a></span>make_error_code() <span class="overload">[6/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a59c48d818496d25601d010382d0a0949">&#9670;&#160;</a></span>make_error_code() <span class="overload">[6/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8402,7 +8414,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a4b8e2b066fa956db4b2b5ff5d3bb49cb" name="a4b8e2b066fa956db4b2b5ff5d3bb49cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4b8e2b066fa956db4b2b5ff5d3bb49cb">&#9670;&#160;</a></span>make_error_code() <span class="overload">[7/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8e2b066fa956db4b2b5ff5d3bb49cb">&#9670;&#160;</a></span>make_error_code() <span class="overload">[7/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8428,7 +8440,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a5494cea28f89c0ab65fe0ee9b90d7ef3" name="a5494cea28f89c0ab65fe0ee9b90d7ef3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5494cea28f89c0ab65fe0ee9b90d7ef3">&#9670;&#160;</a></span>make_error_code() <span class="overload">[8/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5494cea28f89c0ab65fe0ee9b90d7ef3">&#9670;&#160;</a></span>make_error_code() <span class="overload">[8/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8454,7 +8466,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="aa38979d17928758be33bb3b9bbe7471c" name="aa38979d17928758be33bb3b9bbe7471c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa38979d17928758be33bb3b9bbe7471c">&#9670;&#160;</a></span>make_error_code() <span class="overload">[9/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa38979d17928758be33bb3b9bbe7471c">&#9670;&#160;</a></span>make_error_code() <span class="overload">[9/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8479,8 +8491,34 @@ template&lt;typename grid_type&gt; </div>
 
 </div>
 </div>
+<a id="aa5e94d314a0a0759695fea3000b3da74" name="aa5e94d314a0a0759695fea3000b3da74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5e94d314a0a0759695fea3000b3da74">&#9670;&#160;</a></span>make_error_code() <span class="overload">[10/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::error_code Acts::make_error_code </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__errors.html#ga939b221fc36cb257017d0c461ac7022a">BoundParametrizationError</a></td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Convert a bound-parametrization error to a standard error code. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>Error enum value </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Standard error code </dd></dl>
+
+</div>
+</div>
 <a id="aa056d6844123e85684dfa0a1b8e54ddd" name="aa056d6844123e85684dfa0a1b8e54ddd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa056d6844123e85684dfa0a1b8e54ddd">&#9670;&#160;</a></span>make_error_code() <span class="overload">[10/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa056d6844123e85684dfa0a1b8e54ddd">&#9670;&#160;</a></span>make_error_code() <span class="overload">[11/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8506,7 +8544,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a4a880fdaf6088e3efa05b6c61fab3874" name="a4a880fdaf6088e3efa05b6c61fab3874"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a880fdaf6088e3efa05b6c61fab3874">&#9670;&#160;</a></span>make_error_code() <span class="overload">[11/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a880fdaf6088e3efa05b6c61fab3874">&#9670;&#160;</a></span>make_error_code() <span class="overload">[12/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8532,7 +8570,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="a011628b4fe22e244f04ee152403c6d5f" name="a011628b4fe22e244f04ee152403c6d5f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a011628b4fe22e244f04ee152403c6d5f">&#9670;&#160;</a></span>make_error_code() <span class="overload">[12/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a011628b4fe22e244f04ee152403c6d5f">&#9670;&#160;</a></span>make_error_code() <span class="overload">[13/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8558,7 +8596,7 @@ template&lt;typename grid_type&gt; </div>
 </div>
 </div>
 <a id="aa5667ec3badff6cf983c82c9c9ba533e" name="aa5667ec3badff6cf983c82c9c9ba533e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa5667ec3badff6cf983c82c9c9ba533e">&#9670;&#160;</a></span>make_error_code() <span class="overload">[13/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5667ec3badff6cf983c82c9c9ba533e">&#9670;&#160;</a></span>make_error_code() <span class="overload">[14/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8631,7 +8669,7 @@ template&lt;typename box_t&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to the topmost bounding box, containing the entire octree. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000054">Deprecated</a></b></dt><dd>Use Acts::BoundingBoxHierarchy::makeOctree instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000058">Deprecated</a></b></dt><dd>Use Acts::BoundingBoxHierarchy::makeOctree instead. </dd></dl>
 
 </div>
 </div>
@@ -8874,7 +8912,7 @@ template&lt;typename payload_t&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>an IGrid unique ptr and hence transfers ownership </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000078">Deprecated</a></b></dt><dd>Use makeGrid(const IAxis&amp;) instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000082">Deprecated</a></b></dt><dd>Use makeGrid(const IAxis&amp;) instead </dd></dl>
 
 </div>
 </div>
@@ -8914,7 +8952,7 @@ template&lt;typename payload_t&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>an IGrid unique ptr and hence transfers ownership </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000079">Deprecated</a></b></dt><dd>Use makeGrid(const IAxis&amp;, const IAxis&amp;) instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000083">Deprecated</a></b></dt><dd>Use makeGrid(const IAxis&amp;, const IAxis&amp;) instead </dd></dl>
 
 </div>
 </div>
@@ -9094,7 +9132,7 @@ template&lt;typename Derived&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Normalize the bound parameter angles. </p>
+<p>Normalize the canonical global-spherical bound parameter angles. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">boundParams</td><td>The bound parameters to normalize</td></tr>
@@ -9102,6 +9140,8 @@ template&lt;typename Derived&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized bound parameters </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>Inputs and arithmetic results are finite (asserted). </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000004">Deprecated</a></b></dt><dd>Use BoundParametrization::canonicalize instead. </dd></dl>
 
 </div>
 </div>
@@ -9514,7 +9554,7 @@ template&lt;typename T, std::size_t D&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Reference to output stream </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000082">Deprecated</a></b></dt><dd>Use AxisSpec with an AxisDirection instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000086">Deprecated</a></b></dt><dd>Use AxisSpec with an AxisDirection instead </dd></dl>
 
 </div>
 </div>
@@ -9546,7 +9586,7 @@ template&lt;typename T, std::size_t D&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Reference to output stream </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000081">Deprecated</a></b></dt><dd>Use AxisSpec instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000085">Deprecated</a></b></dt><dd>Use AxisSpec instead </dd></dl>
 
 </div>
 </div>
@@ -11240,7 +11280,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Subtract bound parameters and take care of angle periodicity for phi and theta. </p>
+<p>Subtract canonical global-spherical bound parameters, respecting angle periodicity. </p>
 <p>This is intended for small differences only i.e. KF updates.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -11250,6 +11290,8 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The difference of the bound parameters </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>Inputs and arithmetic results are finite (asserted). </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000006">Deprecated</a></b></dt><dd>Use BoundParametrization::difference instead. </dd></dl>
 
 </div>
 </div>

@@ -147,7 +147,7 @@ Error Enum Pattern</h2>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line"><span class="comment">// Factory function to create std::error_code</span></div>
-<div class="line">std::error_code <a class="code hl_function" href="namespace_acts.html#a3326d9e357aef12edb2f49a4ea8bae95">make_error_code</a>(MyComponentError e);</div>
+<div class="line">std::error_code <a class="code hl_function" href="namespace_acts.html#aa5e94d314a0a0759695fea3000b3da74">make_error_code</a>(MyComponentError e);</div>
 </div><!-- fragment --><p>The enums are registered with STL by specializing <span class="tt">std::is_error_code_enum&lt;T&gt;</span> to enable implicit conversion to <span class="tt">std::error_code</span>.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 Usage with Result Type</h2>
@@ -186,6 +186,11 @@ Benefits</h2>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
+<tr class="memitem:ga939b221fc36cb257017d0c461ac7022a" id="r_ga939b221fc36cb257017d0c461ac7022a"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga939b221fc36cb257017d0c461ac7022a">Acts::BoundParametrizationError</a> { <a class="el" href="#gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e">Acts::BoundParametrizationError::SingularDirection</a> = 1
+, <a class="el" href="#gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57">Acts::BoundParametrizationError::UndefinedCanonicalization</a>
+, <a class="el" href="#gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1">Acts::BoundParametrizationError::InvalidDirection</a>
+ }</td></tr>
+<tr class="memdesc:ga939b221fc36cb257017d0c461ac7022a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recoverable errors in bound-coordinate interpretation.  <a href="#ga939b221fc36cb257017d0c461ac7022a">More...</a><br /></td></tr>
 <tr class="memitem:ga5708898bc604b9dfedc12319218b8c1b" id="r_ga5708898bc604b9dfedc12319218b8c1b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5708898bc604b9dfedc12319218b8c1b">Acts::CombinatorialKalmanFilterError</a> { <br />
 &#160;&#160;<a class="el" href="#gga5708898bc604b9dfedc12319218b8c1bab1699d129532c7c6294a1f26fd4032d9">Acts::CombinatorialKalmanFilterError::UpdateFailed</a> = 1
 , <a class="el" href="#gga5708898bc604b9dfedc12319218b8c1bab91834cc99e0c4508dfebaadb2980b7c">Acts::CombinatorialKalmanFilterError::SmoothFailed</a>
@@ -316,6 +321,38 @@ Enumerations</h2></td></tr>
 <tr class="memdesc:ga1f61f3856fa7ffded6d06723801cf8e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Error codes for vertexing operations.  <a href="#ga1f61f3856fa7ffded6d06723801cf8e6">More...</a><br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="ga939b221fc36cb257017d0c461ac7022a" name="ga939b221fc36cb257017d0c461ac7022a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga939b221fc36cb257017d0c461ac7022a">&#9670;&#160;</a></span>BoundParametrizationError</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga939b221fc36cb257017d0c461ac7022a">Acts::BoundParametrizationError</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Recoverable errors in bound-coordinate interpretation. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e" name="gga939b221fc36cb257017d0c461ac7022aa775e3ea396b053204210a553a4a6786e"></a>SingularDirection&#160;</td><td class="fielddoc"><p>Inverse direction derivative is singular or insufficiently conditioned. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57" name="gga939b221fc36cb257017d0c461ac7022aa841a27fafac1f41d755d637f98815e57"></a>UndefinedCanonicalization&#160;</td><td class="fielddoc"><p>Canonicalization has no unique local derivative at a pole. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1" name="gga939b221fc36cb257017d0c461ac7022aad79212f164f41945bbe90badc64312c1"></a>InvalidDirection&#160;</td><td class="fielddoc"><p>Global direction cannot be encoded as bound coordinates. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a id="ga5708898bc604b9dfedc12319218b8c1b" name="ga5708898bc604b9dfedc12319218b8c1b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga5708898bc604b9dfedc12319218b8c1b">&#9670;&#160;</a></span>CombinatorialKalmanFilterError</h2>
 
