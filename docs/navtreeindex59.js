@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1material__map.html":[7,1,0,47],
+"conceptdetray_1_1concepts_1_1material__params.html":[6,0,4,1,48],
 "conceptdetray_1_1concepts_1_1material__params.html":[7,1,0,48],
 "conceptdetray_1_1concepts_1_1material__rod.html":[6,0,4,1,49],
 "conceptdetray_1_1concepts_1_1material__rod.html":[7,1,0,49],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "group__algebra__types.html#gaa3f7405c2f5c3ee11fec4797a91acf99":[5,0,10],
 "group__algebra__types.html#gab6e508c2d10f1fd653dc4f05c26f9151":[5,0,12],
 "group__algebra__types.html#gac9f6a028bde4d2d18b7ab554471df6c2":[5,0,13],
-"group__algebra__types.html#gacf45a96b60fa44322913e6e18323ee95":[5,0,8],
-"group__algebra__types.html#gad51b61e2bb0e1f7a1a6216925133f0e2":[5,0,1],
-"group__algebra__types.html#gaedd227e590be3a9c43c10d6654022b77":[5,0,7]
+"group__algebra__types.html#gacf45a96b60fa44322913e6e18323ee95":[5,0,8]
 };

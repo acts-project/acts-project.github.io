@@ -1,5 +1,11 @@
 var NAVTREEINDEX99 =
 {
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a35687b086f966eb2a9af8c0265b8f794":[8,0,3,169,16],
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a38fe47a55d23f05cd4ee7fd851aa478f":[6,0,4,156,12],
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a38fe47a55d23f05cd4ee7fd851aa478f":[8,0,3,169,12],
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a3dfd078b66d617bf34b82c615b86b7cc":[6,0,4,156,13],
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a3dfd078b66d617bf34b82c615b86b7cc":[8,0,3,169,13],
+"structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a5068f394686c78f02c8565e6b3b45190":[6,0,4,156,6],
 "structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a5068f394686c78f02c8565e6b3b45190":[8,0,3,169,6],
 "structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a5c84737826e02185a703d16c5473f336":[6,0,4,156,2],
 "structdetray_1_1ray__intersector__impl_3_01line2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#a5c84737826e02185a703d16c5473f336":[8,0,3,169,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX99 =
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1information__section.html#a35556ae2a770746a2448131a86b22507":[8,0,3,14,1,0,1,0],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1information__section.html#a8dec38f2c614a364ba85c0ecb77096e9":[8,0,3,14,1,0,1,2],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1information__section.html#a980c8d3662f7d8af7caa601f3d7d01a6":[8,0,3,14,1,0,1,3],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1information__section.html#aeacaa73f71f714f838db8f4d4d2265df":[8,0,3,14,1,0,1,1],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html":[8,0,3,14,1,0,2],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#a03fd3c0112db78da01baead786208c26":[8,0,3,14,1,0,2,1],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#a41cd88d8ce3cb493dc3c55d325b847f6":[8,0,3,14,1,0,2,0],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#ac9bcb36a9f3061890be721816e81dfe0":[8,0,3,14,1,0,2,2],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html":[8,0,3,14,1,0,3],
-"structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html#a512cab60e67ab7d80b7e1c83ad5e4799":[8,0,3,14,1,0,3,0]
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1information__section.html#aeacaa73f71f714f838db8f4d4d2265df":[8,0,3,14,1,0,1,1]
 };

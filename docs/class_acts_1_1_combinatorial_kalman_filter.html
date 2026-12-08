@@ -140,10 +140,14 @@ Public Types</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a73babed6b5e06588d567cfa23fd7b0cf" id="r_a73babed6b5e06588d567cfa23fd7b0cf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73babed6b5e06588d567cfa23fd7b0cf">CombinatorialKalmanFilter</a> (propagator_t pPropagator, std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt; _logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;CKF&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::INFO</a>))</td></tr>
 <tr class="memdesc:a73babed6b5e06588d567cfa23fd7b0cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with propagator and logging level.  <br /></td></tr>
+<tr class="memitem:a0d0417536059b3bd1aaff62674a1b25b" id="r_a0d0417536059b3bd1aaff62674a1b25b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; Path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d0417536059b3bd1aaff62674a1b25b">continueBranch</a> (TrackProxy branch, const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;tfOptions) const</td></tr>
+<tr class="memdesc:a0d0417536059b3bd1aaff62674a1b25b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Continue one of the unexplored branches of an earlier path.  <br /></td></tr>
+<tr class="memitem:afe315846aed5ce4a2ec943e7561cfc37" id="r_afe315846aed5ce4a2ec943e7561cfc37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; Path &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe315846aed5ce4a2ec943e7561cfc37">findTrack</a> (const <a class="el" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a> &amp;initialParameters, const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</td></tr>
+<tr class="memdesc:afe315846aed5ce4a2ec943e7561cfc37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Follow the best branch on every surface and leave the others unexplored.  <br /></td></tr>
 <tr class="memitem:a91092d254a814da035af8b78dbd93458" id="r_a91092d254a814da035af8b78dbd93458"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; std::vector&lt; TrackProxy &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91092d254a814da035af8b78dbd93458">findTracks</a> (const <a class="el" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a> &amp;initialParameters, const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;tfOptions, track_container_t &amp;trackContainer) const</td></tr>
 <tr class="memdesc:a91092d254a814da035af8b78dbd93458"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combinatorial Kalman Filter implementation, calls the Kalman filter.  <br /></td></tr>
 <tr class="memitem:aa3125c8796ba302ab7b375e4a30d1904" id="r_aa3125c8796ba302ab7b375e4a30d1904"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; std::vector&lt; TrackProxy &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3125c8796ba302ab7b375e4a30d1904">findTracks</a> (const <a class="el" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a> &amp;initialParameters, const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</td></tr>
-<tr class="memdesc:aa3125c8796ba302ab7b375e4a30d1904"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combinatorial Kalman Filter implementation, calls the Kalman filter.  <br /></td></tr>
+<tr class="memdesc:aa3125c8796ba302ab7b375e4a30d1904"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find all tracks by following all branches, depth first.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename propagator_t, typename track_container_t&gt;<br />
@@ -177,8 +181,8 @@ template&lt;typename propagator_t, typename track_container_t&gt; </div>
 <b>Initial value:</b><div class="fragment"><div class="line"> std::conditional_t&lt;</div>
 <div class="line">      IsMultiStepper, <a class="code hl_struct" href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">BremCombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>,</div>
 <div class="line">      <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_options.html">CombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>&gt;</div>
-<div class="ttc" id="astruct_acts_1_1_brem_combinatorial_kalman_filter_options_html"><div class="ttname"><a href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">Acts::BremCombinatorialKalmanFilterOptions</a></div><div class="ttdoc">Options for the combinatorial Kalman filter with bremsstrahlung recovery.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:130</div></div>
-<div class="ttc" id="astruct_acts_1_1_combinatorial_kalman_filter_options_html"><div class="ttname"><a href="struct_acts_1_1_combinatorial_kalman_filter_options.html">Acts::CombinatorialKalmanFilterOptions</a></div><div class="ttdoc">Combined options for the combinatorial Kalman filter.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:52</div></div>
+<div class="ttc" id="astruct_acts_1_1_brem_combinatorial_kalman_filter_options_html"><div class="ttname"><a href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">Acts::BremCombinatorialKalmanFilterOptions</a></div><div class="ttdoc">Options for the combinatorial Kalman filter with bremsstrahlung recovery.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:132</div></div>
+<div class="ttc" id="astruct_acts_1_1_combinatorial_kalman_filter_options_html"><div class="ttname"><a href="struct_acts_1_1_combinatorial_kalman_filter_options.html">Acts::CombinatorialKalmanFilterOptions</a></div><div class="ttdoc">Combined options for the combinatorial Kalman filter.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:53</div></div>
 </div><!-- fragment -->
 <p>Options for this filter instantiation, selected by the stepper: the plain <a class="el" href="struct_acts_1_1_combinatorial_kalman_filter_options.html">CombinatorialKalmanFilterOptions</a> for a single-component stepper, and <a class="el" href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">BremCombinatorialKalmanFilterOptions</a> (bremsstrahlung recovery) for a multi-component stepper. </p>
 
@@ -226,6 +230,88 @@ template&lt;typename propagator_t, typename track_container_t&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a0d0417536059b3bd1aaff62674a1b25b" name="a0d0417536059b3bd1aaff62674a1b25b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d0417536059b3bd1aaff62674a1b25b">&#9670;&#160;</a></span>continueBranch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename propagator_t, typename track_container_t&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; Path &gt; <a class="el" href="class_acts_1_1_combinatorial_kalman_filter.html">Acts::CombinatorialKalmanFilter</a>&lt; propagator_t, track_container_t &gt;::continueBranch </td>
+          <td>(</td>
+          <td class="paramtype">TrackProxy</td>          <td class="paramname"><span class="paramname"><em>branch</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tfOptions</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Continue one of the unexplored branches of an earlier path. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">branch</td><td>The branch to continue, which is extended in place </td></tr>
+    <tr><td class="paramname">tfOptions</td><td>The options the branch was found with</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>Continue a branch only once </dd>
+<dd>
+The maximum number of propagation steps limits this call only</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The found track and the new unexplored branches </dd></dl>
+
+</div>
+</div>
+<a id="afe315846aed5ce4a2ec943e7561cfc37" name="afe315846aed5ce4a2ec943e7561cfc37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe315846aed5ce4a2ec943e7561cfc37">&#9670;&#160;</a></span>findTrack()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename propagator_t, typename track_container_t&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_result.html">Result</a>&lt; Path &gt; <a class="el" href="class_acts_1_1_combinatorial_kalman_filter.html">Acts::CombinatorialKalmanFilter</a>&lt; propagator_t, track_container_t &gt;::findTrack </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>initialParameters</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tfOptions</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">track_container_t &amp;</td>          <td class="paramname"><span class="paramname"><em>trackContainer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TrackProxy</td>          <td class="paramname"><span class="paramname"><em>rootBranch</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Follow the best branch on every surface and leave the others unexplored. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">initialParameters</td><td>The initial track parameters </td></tr>
+    <tr><td class="paramname">tfOptions</td><td>CombinatorialKalmanFilterOptions steering the track finding </td></tr>
+    <tr><td class="paramname">trackContainer</td><td>Track container in which to store the results </td></tr>
+    <tr><td class="paramname">rootBranch</td><td>The track to be used as the root branch</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>The maximum number of propagation steps limits this call only</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The found track and the unexplored branches </dd></dl>
+
+</div>
+</div>
 <a id="a91092d254a814da035af8b78dbd93458" name="a91092d254a814da035af8b78dbd93458"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a91092d254a814da035af8b78dbd93458">&#9670;&#160;</a></span>findTracks() <span class="overload">[1/2]</span></h2>
 
@@ -297,7 +383,7 @@ template&lt;typename propagator_t, typename track_container_t&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Combinatorial Kalman Filter implementation, calls the Kalman filter. </p>
+<p>Find all tracks by following all branches, depth first. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">initialParameters</td><td>The initial track parameters </td></tr>
@@ -307,7 +393,9 @@ template&lt;typename propagator_t, typename track_container_t&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>The input measurements are given in the form of <code>SourceLinks</code>. It's <code>calibrator_t's</code> job to turn them into calibrated measurements used in the track finding.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>The input measurements are given in the form of <code>SourceLinks</code>. It's <code>calibrator_t's</code> job to turn them into calibrated measurements used in the track finding. </dd>
+<dd>
+The maximum number of propagation steps limits all branches together</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>a container of track finding result for all the initial track parameters </dd></dl>
 
 </div>

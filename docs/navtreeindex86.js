@@ -1,5 +1,11 @@
 var NAVTREEINDEX86 =
 {
+"struct_acts_plugins_1_1_tensor_r_t_edge_classifier_1_1_config.html#aae9b014f8ad181a601abb27151d5c057":[5,10,6,17,0,0],
+"struct_acts_plugins_1_1_tensor_r_t_edge_classifier_1_1_config.html#af6f0a4eab073abfdd57b07c74055ae7b":[5,10,6,17,0,2],
+"struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html":[5,10,6,18,0],
+"struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#a114898bafa10b3bf933613e461e76ce5":[5,10,6,18,0,2],
+"struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#a3df0886d247535a7ac9fb14f01861ba9":[5,10,6,18,0,7],
+"struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#a5451dcdde489ab1aa40cf7ec156d02f0":[5,10,6,18,0,1],
 "struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#a84ec37190a62db43149c818a30cedd9c":[5,10,6,18,0,4],
 "struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#a89e72e8d6940944281de3dff5a1d7691":[5,10,6,18,0,3],
 "struct_acts_plugins_1_1_torch_edge_classifier_1_1_config.html#ab563c4912bb580f369ccd3c24972f480":[5,10,6,18,0,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX86 =
 "structdetray_1_1algebra_1_1eigen_1_1storage_1_1element__getter.html#a2d898998f4506e7a7e223317a0668503":[8,0,3,1,2,1,1,0],
 "structdetray_1_1algebra_1_1eigen_1_1storage_1_1element__getter.html#a83d5727a639bb3dfd101c367f0248b1d":[8,0,3,1,2,1,1,3],
 "structdetray_1_1algebra_1_1eigen_1_1storage_1_1element__getter.html#a96f0964cd5362c69de1998c28746e0a9":[8,0,3,1,2,1,1,1],
-"structdetray_1_1algebra_1_1eigen_1_1storage_1_1element__getter.html#ae6e695b43c37f8e3712f1cc4e29457af":[8,0,3,1,2,1,1,2],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html":[8,0,3,1,3,0,0],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html#a0752511a82b02c5a353e6f5c6a3f1642":[8,0,3,1,3,0,0,29],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html#a07e190c59cd17118320e122266336b80":[8,0,3,1,3,0,0,24],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html#a092c65fe1da4753fa2c386b3c8a29268":[8,0,3,1,3,0,0,31],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html#a0a57c12ccfcfe51d7e92d683171bf648":[8,0,3,1,3,0,0,8],
-"structdetray_1_1algebra_1_1fastor_1_1math_1_1transform3.html#a0ebd596e9423365d20d95f7f0afce91a":[8,0,3,1,3,0,0,26]
+"structdetray_1_1algebra_1_1eigen_1_1storage_1_1element__getter.html#ae6e695b43c37f8e3712f1cc4e29457af":[8,0,3,1,2,1,1,2]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"group__algebra__types.html#gad51b61e2bb0e1f7a1a6216925133f0e2":[5,0,1],
+"group__algebra__types.html#gaedd227e590be3a9c43c10d6654022b77":[5,0,7],
 "group__clustering.html":[5,2,0],
 "group__context.html":[5,1],
 "group__covfie__plugin.html":[5,10,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "group__json__plugin.html#ga5bc6b21c50a50bccbf49a947f663e269":[5,10,10,107],
 "group__json__plugin.html#ga5f0d646d5e653b566152c0a6b86b88b4":[5,10,10,45],
 "group__json__plugin.html#ga5f9f033a309a8090b64293b8e90a641c":[5,10,10,18],
-"group__json__plugin.html#ga647ad5af1e3dffc5af39b6801389b63d":[5,10,10,89],
-"group__json__plugin.html#ga65b122cdc25531330743a0393d149a3d":[5,10,10,109],
-"group__json__plugin.html#ga6aa02daa239b9da9ab61a7d5a330bfc1":[5,10,10,35]
+"group__json__plugin.html#ga647ad5af1e3dffc5af39b6801389b63d":[5,10,10,89]
 };

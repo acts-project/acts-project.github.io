@@ -1,5 +1,11 @@
 var NAVTREEINDEX101 =
 {
+"structdetray_1_1telescope__metadata.html#ab1d6498c786cfb3702749a8116e21ef7":[6,0,4,178,15],
+"structdetray_1_1telescope__metadata.html#ab1d6498c786cfb3702749a8116e21ef7":[8,0,3,191,15],
+"structdetray_1_1telescope__metadata.html#ac66114a56cdabd9e556f7ebc9fd8c360":[6,0,4,178,6],
+"structdetray_1_1telescope__metadata.html#ac66114a56cdabd9e556f7ebc9fd8c360":[8,0,3,191,6],
+"structdetray_1_1telescope__metadata.html#acaffae0cb9e4d9387d5f2e17fae0ef1c":[6,0,4,178,16],
+"structdetray_1_1telescope__metadata.html#acaffae0cb9e4d9387d5f2e17fae0ef1c":[8,0,3,191,16],
 "structdetray_1_1telescope__metadata.html#acdbaf9b742bfea96cb0bd33b567e78c4":[6,0,4,178,2],
 "structdetray_1_1telescope__metadata.html#acdbaf9b742bfea96cb0bd33b567e78c4":[8,0,3,191,2],
 "structdetray_1_1telescope__metadata.html#aebc0bd3e3c578d8b27e9b9c124a642a0":[6,0,4,178,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX101 =
 "structdetray_1_1toy__det__config.html#aeafd7e4cf720f07d09e0b3c4213f26d5":[6,0,4,179,17],
 "structdetray_1_1toy__det__config.html#aeafd7e4cf720f07d09e0b3c4213f26d5":[8,0,3,192,17],
 "structdetray_1_1toy__det__config.html#aecd531d7dfa934bf812d26979574fb1e":[6,0,4,179,66],
-"structdetray_1_1toy__det__config.html#aecd531d7dfa934bf812d26979574fb1e":[8,0,3,192,66],
-"structdetray_1_1toy__det__config.html#af2df0f24adcf5220e267bfa6c3b4289b":[6,0,4,179,46],
-"structdetray_1_1toy__det__config.html#af2df0f24adcf5220e267bfa6c3b4289b":[8,0,3,192,46],
-"structdetray_1_1toy__det__config.html#af6887d5d07b6c7794d28c156a2f118c0":[6,0,4,179,18],
-"structdetray_1_1toy__det__config.html#af6887d5d07b6c7794d28c156a2f118c0":[8,0,3,192,18],
-"structdetray_1_1toy__det__config.html#afbb75bfa89dee04e2d6fab73eab99aab":[6,0,4,179,4],
-"structdetray_1_1toy__det__config.html#afbb75bfa89dee04e2d6fab73eab99aab":[8,0,3,192,4]
+"structdetray_1_1toy__det__config.html#aecd531d7dfa934bf812d26979574fb1e":[8,0,3,192,66]
 };

@@ -145,6 +145,7 @@ var namespace_acts =
     [ "CombinatorialKalmanFilter", "class_acts_1_1_combinatorial_kalman_filter.html", "class_acts_1_1_combinatorial_kalman_filter" ],
     [ "CombinatorialKalmanFilterExtensions", "struct_acts_1_1_combinatorial_kalman_filter_extensions.html", "struct_acts_1_1_combinatorial_kalman_filter_extensions" ],
     [ "CombinatorialKalmanFilterOptions", "struct_acts_1_1_combinatorial_kalman_filter_options.html", "struct_acts_1_1_combinatorial_kalman_filter_options" ],
+    [ "CombinatorialKalmanFilterPath", "struct_acts_1_1_combinatorial_kalman_filter_path.html", "struct_acts_1_1_combinatorial_kalman_filter_path" ],
     [ "CombinatorialKalmanFilterResult", "struct_acts_1_1_combinatorial_kalman_filter_result.html", "struct_acts_1_1_combinatorial_kalman_filter_result" ],
     [ "CompositePortalLink", "class_acts_1_1_composite_portal_link.html", "class_acts_1_1_composite_portal_link" ],
     [ "ConeBounds", "class_acts_1_1_cone_bounds.html", "class_acts_1_1_cone_bounds" ],

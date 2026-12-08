@@ -1,5 +1,7 @@
 var NAVTREEINDEX14 =
 {
+"class_acts_1_1_experimental_1_1_element_layer_assembler.html#a5a615f84ae3bde900935aa12ef682a40":[8,0,0,3,16,3],
+"class_acts_1_1_experimental_1_1_element_layer_assembler.html#a5eb775e7ba1c029c61ef8ade35953c62":[6,0,0,1,16,10],
 "class_acts_1_1_experimental_1_1_element_layer_assembler.html#a5eb775e7ba1c029c61ef8ade35953c62":[8,0,0,3,16,10],
 "class_acts_1_1_experimental_1_1_element_layer_assembler.html#a74e27e1e54bf18f4a35d52731ab3666b":[6,0,0,1,16,11],
 "class_acts_1_1_experimental_1_1_element_layer_assembler.html#a74e27e1e54bf18f4a35d52731ab3666b":[8,0,0,3,16,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX14 =
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#ae3270ba1368cedcbf0b92f3d6f143e57":[6,0,0,1,47,2],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#ae3270ba1368cedcbf0b92f3d6f143e57":[8,0,0,3,47,2],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#aeb8c59800cc2eb0656b6a0d6defa0421":[6,0,0,1,47,1],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#aeb8c59800cc2eb0656b6a0d6defa0421":[8,0,0,3,47,1],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#af15feb0ee4fe800f70657c105adda544":[6,0,0,1,47,7],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#af15feb0ee4fe800f70657c105adda544":[8,0,0,3,47,7]
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#aeb8c59800cc2eb0656b6a0d6defa0421":[8,0,0,3,47,1]
 };

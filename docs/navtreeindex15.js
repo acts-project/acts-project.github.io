@@ -1,5 +1,7 @@
 var NAVTREEINDEX15 =
 {
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#af15feb0ee4fe800f70657c105adda544":[6,0,0,1,47,7],
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#af15feb0ee4fe800f70657c105adda544":[8,0,0,3,47,7],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#afb11268f1fa71f589c55a661af320abd":[6,0,0,1,47,18],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#afb11268f1fa71f589c55a661af320abd":[8,0,0,3,47,18],
 "class_acts_1_1_experimental_1_1_layer_blueprint_node.html":[6,0,0,1,49],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a99af4f245eb42e9f6269e6e41a1b01f7":[6,0,0,1,59,8],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a99af4f245eb42e9f6269e6e41a1b01f7":[8,0,0,3,59,8],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c":[6,0,0,1,59,20],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c":[8,0,0,3,59,20],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa7fc3b0905d85b35d524d55b0acae304":[6,0,0,1,59,32],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#aa7fc3b0905d85b35d524d55b0acae304":[8,0,0,3,59,32]
+"class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c":[8,0,0,3,59,20]
 };

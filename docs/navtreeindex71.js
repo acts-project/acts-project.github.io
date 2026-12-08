@@ -1,5 +1,11 @@
 var NAVTREEINDEX71 =
 {
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a275c67c735e8fcf09101b809ff37f4b5":[8,0,0,3,35,3],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a5bef8e9fc1d7c68fcbdf2e0373e01966":[6,0,0,1,35,1],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a5bef8e9fc1d7c68fcbdf2e0373e01966":[8,0,0,3,35,1],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#adb81df7918625ba475a3c2991fe52c20":[6,0,0,1,35,2],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#adb81df7918625ba475a3c2991fe52c20":[8,0,0,3,35,2],
+"struct_acts_1_1_experimental_1_1_gbts_tau_bounds.html":[6,0,0,1,36],
 "struct_acts_1_1_experimental_1_1_gbts_tau_bounds.html":[8,0,0,3,36],
 "struct_acts_1_1_experimental_1_1_gbts_tau_bounds.html#a247d67503d289dbc1807b579118fde64":[6,0,0,1,36,2],
 "struct_acts_1_1_experimental_1_1_gbts_tau_bounds.html#a247d67503d289dbc1807b579118fde64":[8,0,0,3,36,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX71 =
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html":[8,0,0,3,63,0],
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[6,0,0,1,63,0,15],
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[8,0,0,3,63,0,15],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[6,0,0,1,63,0,4],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[8,0,0,3,63,0,4],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a3afd521b4d1559675950b7cac149e395":[6,0,0,1,63,0,11],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a3afd521b4d1559675950b7cac149e395":[8,0,0,3,63,0,11],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a8ba5beaaee49a85b0f9a60152c8fbd5f":[6,0,0,1,63,0,7],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a8ba5beaaee49a85b0f9a60152c8fbd5f":[8,0,0,3,63,0,7],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a8e3f88d57d76cfa102dc6b63e7128045":[6,0,0,1,63,0,13]
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[6,0,0,1,63,0,4]
 };

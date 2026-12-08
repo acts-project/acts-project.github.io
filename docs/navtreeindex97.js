@@ -1,5 +1,11 @@
 var NAVTREEINDEX97 =
 {
+"structdetray_1_1propagator.html#a4d6238e22396886c0c0ba6662d09fd23":[6,0,4,144,16],
+"structdetray_1_1propagator.html#a4d6238e22396886c0c0ba6662d09fd23":[8,0,3,157,16],
+"structdetray_1_1propagator.html#a53f1edf1c4af0fc9eb1d4d71425f49d6":[6,0,4,144,21],
+"structdetray_1_1propagator.html#a53f1edf1c4af0fc9eb1d4d71425f49d6":[8,0,3,157,21],
+"structdetray_1_1propagator.html#a6262ff964989fd06494f2aa159f8670c":[6,0,4,144,20],
+"structdetray_1_1propagator.html#a6262ff964989fd06494f2aa159f8670c":[8,0,3,157,20],
 "structdetray_1_1propagator.html#a6290b7aa4fb66ef5432f5bac9a480918":[6,0,4,144,3],
 "structdetray_1_1propagator.html#a6290b7aa4fb66ef5432f5bac9a480918":[8,0,3,157,3],
 "structdetray_1_1propagator.html#a672ca3c7ad2f9842d76312ed995d851b":[6,0,4,144,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX97 =
 "structdetray_1_1ranges_1_1detail_1_1join__iterator.html#ae3ced71330ede219c38903dfa107493a":[8,0,3,12,0,1,12],
 "structdetray_1_1ranges_1_1detail_1_1join__iterator.html#af7ed81291d50f9ae780a70dd837cd5ca":[8,0,3,12,0,1,11],
 "structdetray_1_1ranges_1_1detail_1_1join__iterator.html#afcf66c8b82268dc12b348ef2e64b02c2":[8,0,3,12,0,1,2],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html":[8,0,3,12,0,2],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a0bd97c04810183a976e1e3d40394fdc6":[8,0,3,12,0,2,8],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a10201f3078d387dc4e12395f416f1b67":[8,0,3,12,0,2,15],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a111a05b27bd172f37d0d92eab9d98728":[8,0,3,12,0,2,12],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a19b199e33ca73f01077a2871818e54f5":[8,0,3,12,0,2,22],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a1eeced3adc49f58c43c84671da42243d":[8,0,3,12,0,2,21],
-"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html#a28012346514c234e9ea4ed746a5e0b5c":[8,0,3,12,0,2,10]
+"structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html":[8,0,3,12,0,2]
 };

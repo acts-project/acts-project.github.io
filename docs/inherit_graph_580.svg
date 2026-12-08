@@ -11,9 +11,9 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="struct_acts_1_1_types_1_1get_front_3_01_type_list_3_01_t_00_01_ts_8_8_8_01_4_01_4.html" target="_top" xlink:title="Get the first type from a type list.">
+<g id="a_Node000000"><a xlink:href="struct_acts_1_1_types_1_1get_back_3_01_type_list_3_01_t_00_01_ts_8_8_8_01_4_01_4.html" target="_top" xlink:title="Get the last type from a type list.">
 <polygon fill="white" stroke="#666666" points="131.5,-33.5 0,-33.5 0,0 131.5,0 131.5,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">Acts::Types::getFront</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">Acts::Types::getBack</text>
 <text xml:space="preserve" text-anchor="middle" x="65.75" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; TypeList&lt; T, Ts... &gt; &gt;</text>
 </a>
 </g>

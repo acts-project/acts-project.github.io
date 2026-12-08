@@ -1,5 +1,11 @@
 var NAVTREEINDEX94 =
 {
+"structdetray_1_1io_1_1detector__reader__config.html#a248de2e5536d68423ad88644cdd74314":[8,0,3,7,8,12],
+"structdetray_1_1io_1_1detector__reader__config.html#a294209ab12e09a2c90238582e67b8a99":[6,0,4,3,6,8],
+"structdetray_1_1io_1_1detector__reader__config.html#a294209ab12e09a2c90238582e67b8a99":[8,0,3,7,8,8],
+"structdetray_1_1io_1_1detector__reader__config.html#a33245727a4e4a22312a68fa8cb9c7ad6":[6,0,4,3,6,9],
+"structdetray_1_1io_1_1detector__reader__config.html#a33245727a4e4a22312a68fa8cb9c7ad6":[8,0,3,7,8,9],
+"structdetray_1_1io_1_1detector__reader__config.html#a5b6e76a4ff84bdfebad27f2387222249":[6,0,4,3,6,0],
 "structdetray_1_1io_1_1detector__reader__config.html#a5b6e76a4ff84bdfebad27f2387222249":[8,0,3,7,8,0],
 "structdetray_1_1io_1_1detector__reader__config.html#a5d68df83b4b3c115964172a9807da42e":[6,0,4,3,6,13],
 "structdetray_1_1io_1_1detector__reader__config.html#a5d68df83b4b3c115964172a9807da42e":[8,0,3,7,8,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX94 =
 "structdetray_1_1isobutane.html":[8,0,3,123],
 "structdetray_1_1isobutane.html#a72fc06e5a4414d72ddf40a78bbffa56b":[6,0,4,110,0],
 "structdetray_1_1isobutane.html#a72fc06e5a4414d72ddf40a78bbffa56b":[8,0,3,123,0],
-"structdetray_1_1line2_d.html":[6,0,4,113],
-"structdetray_1_1line2_d.html":[8,0,3,126],
-"structdetray_1_1line2_d.html#a0d8f1d40eff1aa36f62cf82563ee8eff":[6,0,4,113,3],
-"structdetray_1_1line2_d.html#a0d8f1d40eff1aa36f62cf82563ee8eff":[8,0,3,126,3],
-"structdetray_1_1line2_d.html#a208f4a9ef5aefb9ee1f2e8ad8b0af62d":[6,0,4,113,4],
-"structdetray_1_1line2_d.html#a208f4a9ef5aefb9ee1f2e8ad8b0af62d":[8,0,3,126,4],
-"structdetray_1_1line2_d.html#a282fa1054c32c056d061642b74b8528a":[6,0,4,113,12]
+"structdetray_1_1line2_d.html":[6,0,4,113]
 };

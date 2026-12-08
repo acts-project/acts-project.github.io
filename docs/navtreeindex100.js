@@ -1,5 +1,11 @@
 var NAVTREEINDEX100 =
 {
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html":[8,0,3,14,1,0,2],
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#a03fd3c0112db78da01baead786208c26":[8,0,3,14,1,0,2,1],
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#a41cd88d8ce3cb493dc3c55d325b847f6":[8,0,3,14,1,0,2,0],
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1intersection.html#ac9bcb36a9f3061890be721816e81dfe0":[8,0,3,14,1,0,2,2],
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html":[8,0,3,14,1,0,3],
+"structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html#a512cab60e67ab7d80b7e1c83ad5e4799":[8,0,3,14,1,0,3,0],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html#aa2f5e04214a315d7d80a8ad652bc7e5f":[8,0,3,14,1,0,3,2],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1landmark.html#aea5cf4ef67671acbbb05036284c67ab2":[8,0,3,14,1,0,3,1],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1trajectory.html":[8,0,3,14,1,0,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX100 =
 "structdetray_1_1telescope__metadata.html#aa9f2df6bd4e8a8175730bb56e0c42198":[6,0,4,178,17],
 "structdetray_1_1telescope__metadata.html#aa9f2df6bd4e8a8175730bb56e0c42198":[8,0,3,191,17],
 "structdetray_1_1telescope__metadata.html#aaf55ea0e955bd216a392e3971f3323b5":[6,0,4,178,0],
-"structdetray_1_1telescope__metadata.html#aaf55ea0e955bd216a392e3971f3323b5":[8,0,3,191,0],
-"structdetray_1_1telescope__metadata.html#ab1d6498c786cfb3702749a8116e21ef7":[6,0,4,178,15],
-"structdetray_1_1telescope__metadata.html#ab1d6498c786cfb3702749a8116e21ef7":[8,0,3,191,15],
-"structdetray_1_1telescope__metadata.html#ac66114a56cdabd9e556f7ebc9fd8c360":[6,0,4,178,6],
-"structdetray_1_1telescope__metadata.html#ac66114a56cdabd9e556f7ebc9fd8c360":[8,0,3,191,6],
-"structdetray_1_1telescope__metadata.html#acaffae0cb9e4d9387d5f2e17fae0ef1c":[6,0,4,178,16],
-"structdetray_1_1telescope__metadata.html#acaffae0cb9e4d9387d5f2e17fae0ef1c":[8,0,3,191,16]
+"structdetray_1_1telescope__metadata.html#aaf55ea0e955bd216a392e3971f3323b5":[8,0,3,191,0]
 };

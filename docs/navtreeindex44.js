@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"class_acts_fatras_1_1_hit.html#a3a5633bf580a33776a65b3f3a09b4398":[8,0,1,17,12],
+"class_acts_fatras_1_1_hit.html#a3f55ca00426083cad99a70f5571f2790":[6,0,2,16,8],
 "class_acts_fatras_1_1_hit.html#a3f55ca00426083cad99a70f5571f2790":[8,0,1,17,8],
 "class_acts_fatras_1_1_hit.html#a4ec177ebc6818e5dacccdc2f97daa7cc":[6,0,2,16,14],
 "class_acts_fatras_1_1_hit.html#a4ec177ebc6818e5dacccdc2f97daa7cc":[8,0,1,17,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "class_acts_plugins_1_1_const_podio_track_state_container.html#ae80ac2cba657866b18f6e24b77df33c6":[5,10,4,5,14],
 "class_acts_plugins_1_1_const_podio_track_state_container.html#aec0c3ec3ac0245c491f621a9a742bffc":[5,10,4,5,8],
 "class_acts_plugins_1_1_const_podio_track_state_container.html#afbd1387df42ae5cfbdececbd3c2f713a":[5,10,4,5,9],
-"class_acts_plugins_1_1_cuda_track_building.html":[5,10,6,1],
-"class_acts_plugins_1_1_cuda_track_building.html#a1a673249a12e3d22b9c8861ee387af74":[5,10,6,1,3],
-"class_acts_plugins_1_1_cuda_track_building.html#aa540db0e4d6bf782f291d1faa3af3697":[5,10,6,1,2]
+"class_acts_plugins_1_1_cuda_track_building.html":[5,10,6,1]
 };

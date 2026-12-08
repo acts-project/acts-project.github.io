@@ -1,5 +1,7 @@
 var NAVTREEINDEX51 =
 {
+"classdetray_1_1grid__factory.html#aa57760b333a4c1e16bd85c8f784f6c57":[8,0,3,92,15],
+"classdetray_1_1grid__factory.html#aac2c87e1774689d6ab64e2cb643dfc98":[6,0,4,79,0],
 "classdetray_1_1grid__factory.html#aac2c87e1774689d6ab64e2cb643dfc98":[8,0,3,92,0],
 "classdetray_1_1grid__factory.html#aad9015c32f84755c4e911c1e5a58a04f":[6,0,4,79,7],
 "classdetray_1_1grid__factory.html#aad9015c32f84755c4e911c1e5a58a04f":[8,0,3,92,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX51 =
 "classdetray_1_1intersection2_d.html#a7b17d19722bd33192506be9161333eb5":[8,0,3,111,26],
 "classdetray_1_1intersection2_d.html#a8a56b5b6073e64e8556a07507848d2d8":[6,0,4,98,18],
 "classdetray_1_1intersection2_d.html#a8a56b5b6073e64e8556a07507848d2d8":[8,0,3,111,18],
-"classdetray_1_1intersection2_d.html#a8d172735f97c57455456d77f5f76e0e6":[6,0,4,98,30],
-"classdetray_1_1intersection2_d.html#a8d172735f97c57455456d77f5f76e0e6":[8,0,3,111,30],
-"classdetray_1_1intersection2_d.html#a8f30081c2c68210f6b769d442ba0d217":[6,0,4,98,6]
+"classdetray_1_1intersection2_d.html#a8d172735f97c57455456d77f5f76e0e6":[6,0,4,98,30]
 };

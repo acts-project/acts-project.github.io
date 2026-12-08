@@ -45,6 +45,8 @@ var group__track__finding =
     [ "Acts::CombinatorialKalmanFilter&lt; propagator_t, track_container_t &gt;", "class_acts_1_1_combinatorial_kalman_filter.html", [
       [ "Options", "class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d", null ],
       [ "CombinatorialKalmanFilter", "class_acts_1_1_combinatorial_kalman_filter.html#a73babed6b5e06588d567cfa23fd7b0cf", null ],
+      [ "continueBranch", "class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b", null ],
+      [ "findTrack", "class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37", null ],
       [ "findTracks", "class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458", null ],
       [ "findTracks", "class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904", null ]
     ] ],
@@ -77,6 +79,11 @@ var group__track__finding =
       [ "recordMaterialStates", "struct_acts_1_1_combinatorial_kalman_filter_options.html#a8f1d96a67f55619a9432c8c0a0d7c9f4", null ],
       [ "skipPrePropagationUpdate", "struct_acts_1_1_combinatorial_kalman_filter_options.html#a1c9da15dfab6949f7693dd9d767e8043", null ],
       [ "targetSurface", "struct_acts_1_1_combinatorial_kalman_filter_options.html#ab133235c9ffb5d24455750421afeb502", null ]
+    ] ],
+    [ "Acts::CombinatorialKalmanFilterPath&lt; track_container_t &gt;", "struct_acts_1_1_combinatorial_kalman_filter_path.html", [
+      [ "TrackProxy", "struct_acts_1_1_combinatorial_kalman_filter_path.html#a69d6d23a60c119c47a641338b588fa3d", null ],
+      [ "pendingBranches", "struct_acts_1_1_combinatorial_kalman_filter_path.html#a62ffd78537f32c348160776a9907eac9", null ],
+      [ "track", "struct_acts_1_1_combinatorial_kalman_filter_path.html#a32ec0c0b80527d5b1e65bdc0b9c83b7c", null ]
     ] ],
     [ "Acts::CombinatorialKalmanFilterResult&lt; track_container_t &gt;", "struct_acts_1_1_combinatorial_kalman_filter_result.html", [
       [ "TrackProxy", "struct_acts_1_1_combinatorial_kalman_filter_result.html#aee765c2e0fc9de1426e4c26bdb9d5974", null ],
