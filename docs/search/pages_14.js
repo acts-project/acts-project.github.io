@@ -40,7 +40,7 @@ var searchData=
   ['product_37',['The generic product',['../codegen_sympy_jac.html#autotoc_md88',1,'']]],
   ['profile_38',['Profile',['../howto_profiling.html#autotoc_md139',1,'Produce a CPU Profile'],['../howto_profiling.html#autotoc_md140',1,'Produce a Memory Profile']]],
   ['profile_20as_20a_20graph_39',['View Profile as a Graph',['../howto_profiling.html#autotoc_md143',1,'']]],
-  ['profiling_40',['Performance Profiling',['../howto_profiling.html',1,'']]],
+  ['profiling_40',['Profiling',['../howto_profiling.html',1,'Performance Profiling'],['../group__gbts.html#gbts-profiling',1,'Profiling']]],
   ['propagation_41',['Particle propagation',['../tracking.html#particle-propagation',1,'']]],
   ['proto_20and_20proto_20grid_42',['&lt;span class=&quot;tt&quot;&gt;proto&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;proto-grid&lt;/span&gt;',['../material_map_json_format.html#autotoc_md183',1,'']]],
   ['proto_20grid_43',['&lt;span class=&quot;tt&quot;&gt;proto&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;proto-grid&lt;/span&gt;',['../material_map_json_format.html#autotoc_md183',1,'']]],

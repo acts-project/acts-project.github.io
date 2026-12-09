@@ -336,6 +336,10 @@ Configuration</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">minPtFraction</span>  </td><td class="markdownTableBodyNone">softest track kept, as a fraction of the graph builder's <span class="tt">minPt</span>: a state with larger \(\lvert q/p_T\rvert\) is dropped after each update, with \(z_0\) against the geometry's <span class="tt">GbtsZ0Range</span>  </td></tr>
 </table>
+<h2 class="doxsection"><a class="anchor" id="gbts-profiling"></a>
+Profiling</h2>
+<p>To study where seeds are lost, hand <span class="tt">createSeeds</span> a <span class="tt">detail::GbtsProfiler::Record</span>. It is filled with the doublets, links and paths the cuts accept, and those they reject with the first cut that failed, the value and the threshold, all by the caller's space point indices, so that they can be matched to truth. The names of the cuts are in <span class="tt">Acts/Seeding/detail/GbtsProfiler.hpp</span>. The seeds are the same with and without it, but recording costs time and memory, on the order of ten million rejections in a busy event.</p>
+<p>Not recorded are pairs never formed, i.e. outside the phi window or the bin connections, and space points the node storage rejects, for which <span class="tt">GbtsNodeStorage::insert</span> returns no value.</p>
 <h2 class="doxsection"><a class="anchor" id="gbts-implementation"></a>
 Implementation pointers</h2>
 <ul>
