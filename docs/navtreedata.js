@@ -62,6 +62,7 @@ var NAVTREE =
         [ "Related Symbols", "functions_rela.html", null ]
       ] ]
     ] ],
+    [ "White papers", "white_papers.html", null ],
     [ "Bibliography", "citelist.html", null ],
     [ "Deprecated", "deprecated.html", null ],
     [ "Todos", "todo.html", null ],

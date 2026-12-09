@@ -175,6 +175,7 @@ var menudata={children:[
 {text:"Related Symbols",url:"functions_rela.html",children:[
 {text:"o",url:"functions_rela.html#index_o"},
 {text:"s",url:"functions_rela.html#index_s"}]}]}]},
+{text:"White papers",url:"white_papers.html"},
 {text:"Bibliography",url:"citelist.html"},
 {text:"Deprecated",url:"deprecated.html"},
 {text:"Todos",url:"todo.html"},

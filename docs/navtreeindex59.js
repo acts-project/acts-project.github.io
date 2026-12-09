@@ -110,7 +110,7 @@ var NAVTREEINDEX59 =
 "conceptdetray_1_1ranges_1_1range__of.html":[7,1,1,6],
 "concepts.html":[7],
 "contribution_clang_tidy.html":[3,0],
-"deprecated.html":[10],
+"deprecated.html":[11],
 "formatting.html":[3,3],
 "functions.html":[8,2,0],
 "functions.html":[8,2,0,0],
