@@ -1,5 +1,7 @@
 var NAVTREEINDEX86 =
 {
+"struct_acts_plugins_1_1_t_geo_primitives_helper.html":[5,10,12,13],
+"struct_acts_plugins_1_1_t_geo_primitives_helper.html#a4e8df73443c5b84be52516f9d5b61abd":[5,10,12,13,2],
 "struct_acts_plugins_1_1_t_geo_primitives_helper.html#a8848f3a0bc68bd2d1692df9039ad50ee":[5,10,12,13,1],
 "struct_acts_plugins_1_1_t_geo_primitives_helper.html#aa58482d04f57fc1be86ee0693714139e":[5,10,12,13,0],
 "struct_acts_plugins_1_1_t_geo_surface_converter.html":[5,10,12,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX86 =
 "structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#acc6fc2ffb8f44c0f1886a8ea1817ae7c":[8,0,3,1,2,0,0,30],
 "structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#accea7d7b0f8d63615090836bc339237c":[8,0,3,1,2,0,0,25],
 "structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#ad2b0e255934272e247c3ce1de0cfbb12":[8,0,3,1,2,0,0,19],
-"structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#adcf7028c990095d0490fb08934aca666":[8,0,3,1,2,0,0,1],
-"structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#ae1c4f43748dcd07f6a964d5c26d94958":[8,0,3,1,2,0,0,32],
-"structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#aec26cf38a083762c6d62de390fabbe24":[8,0,3,1,2,0,0,21]
+"structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html#adcf7028c990095d0490fb08934aca666":[8,0,3,1,2,0,0,1]
 };

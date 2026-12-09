@@ -1,7 +1,27 @@
 var searchData=
 [
-  ['y_20j_20z_20k_20b_20x_20y_20z_20m_0',['y j z k B x y z M',['../group__magnetic__field.html#autotoc_md196',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||'],['../group__root__plugin.html#autotoc_md202',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||']]],
-  ['y_20z_20m_1',['y z M',['../group__magnetic__field.html#autotoc_md196',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||'],['../group__root__plugin.html#autotoc_md202',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||']]],
-  ['you_20should_20know_20about_2',['Limitations you should know about',['../material_mapping_howto.html#autotoc_md176',1,'']]],
-  ['your_20local_20machine_3',['On your local machine',['../building_acts.html#autotoc_md124',1,'']]]
+  ['ubuntu_0',['Ubuntu',['../howto_profiling.html#autotoc_md157',1,'']]],
+  ['units_1',['Values and units',['../material_map_json_schema.html#autotoc_md212',1,'']]],
+  ['up_2',['How the build wires it up',['../group__sympy__codegen.html#autotoc_md86',1,'']]],
+  ['update_3',['Covariance update',['../group__kf__material__effects.html#kf-material-covariance',1,'']]],
+  ['update_20is_20applied_4',['Where the update is applied',['../group__kf__material__effects.html#autotoc_md43',1,'']]],
+  ['update_20the_20reference_20files_5',['How do I update the reference files?',['../physmon.html#autotoc_md155',1,'']]],
+  ['update_20the_20reference_20hashes_6',['Running the hash checks locally and how to update the reference hashes',['../group__python__testing.html#autotoc_md84',1,'']]],
+  ['update_20the_20release_20branch_7',['Step 1: Update the release branch',['../howto_release.html#autotoc_md169',1,'']]],
+  ['update_20the_20white_20paper_20overview_8',['Update the white paper overview',['../white_paper_how_to_add.html#whitepaper_index_update',1,'']]],
+  ['uproot_9',['Reading ACTS ROOT files with Uproot',['../group__python__data__io.html#autotoc_md74',1,'']]],
+  ['usage_20with_20result_20type_10',['Usage with Result Type',['../group__errors.html#autotoc_md27',1,'']]],
+  ['use_20acts_5fall_5fupper_5fcase_11',['N.8: Macros use ACTS_ALL_UPPER_CASE',['../codeguide.html#autotoc_md149',1,'']]],
+  ['use_20camelcase_12',['use CamelCase',['../codeguide.html#autotoc_md142',1,'N.1: Namespaces use CamelCase'],['../codeguide.html#autotoc_md143',1,'N.2: Concrete types use CamelCase'],['../codeguide.html#autotoc_md150',1,'N.9: Files use CamelCase']]],
+  ['use_20cases_13',['Common Use Cases',['../group__logging.html#autotoc_md53',1,'']]],
+  ['use_20ecamelcase_14',['N.6: Enum values use eCamelCase',['../codeguide.html#autotoc_md147',1,'']]],
+  ['use_20enum_20values_20to_20access_20vector_20matrix_20components_15',['A.indices: Always use enum values to access vector/matrix components',['../codeguide.html#autotoc_md140',1,'']]],
+  ['use_20kcamelcase_16',['N.5: Constant values use kCamelCase',['../codeguide.html#autotoc_md146',1,'']]],
+  ['use_20mixedcase_17',['N.3: Functions and methods use mixedCase',['../codeguide.html#autotoc_md144',1,'']]],
+  ['use_20mixedcase_20with_20appropriate_20prefix_18',['N.4: Variables use mixedCase with appropriate prefix',['../codeguide.html#autotoc_md145',1,'']]],
+  ['use_20snake_5fcase_5ft_19',['N.7: Template parameter types use snake_case_t',['../codeguide.html#autotoc_md148',1,'']]],
+  ['use_20the_20map_20',['Step 4: use the map',['../material_mapping_howto.html#autotoc_md197',1,'']]],
+  ['using_20acts_20in_20downstream_20code_21',['Using ACTS in downstream code',['../building_acts.html#autotoc_md138',1,'']]],
+  ['using_20logging_20macros_22',['Using Logging Macros',['../group__logging.html#autotoc_md45',1,'']]],
+  ['using_20pprof_23',['Using pprof',['../howto_profiling.html#autotoc_md166',1,'']]]
 ];

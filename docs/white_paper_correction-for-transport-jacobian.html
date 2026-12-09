@@ -129,12 +129,12 @@ $(function(){initNavTree('white_paper_correction-for-transport-jacobian.html',''
 <div class="image">
 <img src="correction-for-transport-jacobian.png" alt="" width="200px"/>
 </div>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md97"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md108"></a>
 Authors</h2>
 <ul>
 <li>Beomki Yeo</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md98"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md109"></a>
 Abstract</h2>
 <p>In the track extension model of ACTS, the covariance of a track is updated for every surface intersection by applying a jacobian matrix, the composition of the coordinate transformation and free space transport. In the derivation of the transport jacobian, it is necessary to consider the path difference coming from the track displacement, which appears as a direction variation term with respect to the path length.</p>
 <p>The motivation of this white paper is that the author failed in finding any reference explaining this clearly. (Please let the author know if anyone finds it) There are bunch of references which calculate this term with an ideal helix model, but it is not very useful with the runge-kutta based track extension model. Therefore, in this note, we are deriving the term thoroughly and demonstrate how it is implemented in the source code. </p>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"group__json__plugin.html#ga597f24ebfad3f6ec84f18609ed46d977":[5,10,10,92],
 "group__json__plugin.html#ga59cce586dc4783924d42ab22a11ecce9":[5,10,10,74],
 "group__json__plugin.html#ga5af5a5026fb849391b1b09925ede21e0":[5,10,10,88],
 "group__json__plugin.html#ga5bc6b21c50a50bccbf49a947f663e269":[5,10,10,107],
@@ -67,6 +68,7 @@ var NAVTREEINDEX61 =
 "group__json__plugin.html#gaf82572e503169d94a3cbe03a3a0af6cf":[5,10,10,27],
 "group__json__plugin.html#gaff0df14303d2adb60dca99b6afe08cc0":[5,10,10,63],
 "group__kf__material__effects.html":[5,13,0],
+"group__legacy__geometry__building.html":[5,3,0,0],
 "group__logging.html":[5,8],
 "group__logging.html#ga42694c188af7dbca451df72ec90478a4":[5,8,13],
 "group__logging.html#ga9b12dd924a4bd3aed921a33779ece95b":[5,8,12],
@@ -121,9 +123,9 @@ var NAVTREEINDEX61 =
 "group__python__custom__algorithms.html":[5,12,0],
 "group__python__data__io.html":[5,12,1],
 "group__python__performance__plotting.html":[5,12,2],
-"group__python__testing.html":[3,7],
+"group__python__testing.html":[3,8],
 "group__python__testing.html":[5,12,3],
-"group__python__testing.html#root_file_hashes":[3,8],
+"group__python__testing.html#root_file_hashes":[3,9],
 "group__root__plugin.html":[5,10,12],
 "group__root__plugin.html#ga17ad41fa38da45d72a3b6020632207a2":[5,10,12,22],
 "group__root__plugin.html#ga1d6552cacc19e90697dfbb5617e52cc2":[5,10,12,21],
@@ -137,7 +139,7 @@ var NAVTREEINDEX61 =
 "group__root__plugin.html#gad128c3436a3d02ecf8481fc60d7ff6b5":[5,10,12,17],
 "group__seeding.html":[5,9,0],
 "group__sp__formation.html":[5,2,1],
-"group__surface__array.html":[5,3,0,1],
+"group__surface__array.html":[5,3,0,2],
 "group__sympy__codegen.html":[5,11,1],
 "group__track__finding.html":[5,9,1],
 "group__track__finding.html#gaeebbf038ee135dbf867fe05d0f61d09b":[5,9,1,8],
@@ -159,9 +161,9 @@ var NAVTREEINDEX61 =
 "group__utilities.html#gaaa8cfe1575a746b3f8bb992ef3cd442f":[5,14,2],
 "group__vertexing.html":[5,15],
 "hierarchy.html":[8,1],
-"howto_profiling.html":[3,1],
-"howto_release.html":[3,2],
-"howto_spack.html":[3,5],
+"howto_profiling.html":[3,2],
+"howto_release.html":[3,3],
+"howto_spack.html":[3,6],
 "index.html":[],
 "index.html":[0],
 "material_map_json_format.html":[2,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX61 =
 "namespace_acts.html#a26795186fae91337f5ed8b8efd8982c8":[6,0,0,770],
 "namespace_acts.html#a26ed6ffd83366a80eb98a79799a707e2":[6,0,0,893],
 "namespace_acts.html#a27d200860531f17827d06e26264b903d":[6,0,0,872],
-"namespace_acts.html#a281bb3932c0b5a0fb38fdab58f043848":[6,0,0,683],
-"namespace_acts.html#a281bb3932c0b5a0fb38fdab58f043848a466b98ca0f38bd8bf2260246c91f6882":[6,0,0,683,3],
-"namespace_acts.html#a281bb3932c0b5a0fb38fdab58f043848a7f56c02b34d312867e3f63c9f21fe5c8":[6,0,0,683,2]
+"namespace_acts.html#a281bb3932c0b5a0fb38fdab58f043848":[6,0,0,683]
 };

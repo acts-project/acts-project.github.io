@@ -1,5 +1,7 @@
 var NAVTREEINDEX76 =
 {
+"struct_acts_1_1_material_interactor.html#acf57d274c33d976f9a6b65afc0e26e24":[8,0,0,276,5],
+"struct_acts_1_1_material_interactor.html#ae1abe931d5e0037c3cbb3c45c5817648":[6,0,0,270,0],
 "struct_acts_1_1_material_interactor.html#ae1abe931d5e0037c3cbb3c45c5817648":[8,0,0,276,0],
 "struct_acts_1_1_material_interactor.html#ae271ff25d664f9ca8dc38504943de9cc":[6,0,0,270,1],
 "struct_acts_1_1_material_interactor.html#ae271ff25d664f9ca8dc38504943de9cc":[8,0,0,276,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX76 =
 "struct_acts_1_1_navigator_1_1_state.html#afa35182d48b22be50c74e5bc18d4b6aa":[8,0,0,309,2,5],
 "struct_acts_1_1_navigator_1_1_state.html#aff2ba4d340bf00989a86e0d82354cdfd":[6,0,0,303,2,21],
 "struct_acts_1_1_navigator_1_1_state.html#aff2ba4d340bf00989a86e0d82354cdfd":[8,0,0,309,2,21],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html":[6,0,0,303,2,0],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html":[8,0,0,309,2,0],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a37bf69558cd74902bad4a94241728b69":[6,0,0,303,2,0,1]
+"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html":[6,0,0,303,2,0]
 };

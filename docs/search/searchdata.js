@@ -1,6 +1,6 @@
 var indexSectionsWithContent =
 {
-  0: "12345_abcdefghijklmnopqrstuvwxyz~—",
+  0: "123456789_abcdefghijklmnopqrstuvwxyz~—",
   1: "abcdefghijklmnopqrstuvwz",
   2: "ad",
   3: "abcdefghijklmnopqrstuvwxyz~",
@@ -10,7 +10,7 @@ var indexSectionsWithContent =
   7: "abcdefghilmnopqrstuvwxyz",
   8: "os",
   9: "abcdefghijklmoprstuvw",
-  10: "12345abcdefghijklmnopqrstuvwxyz—",
+  10: "123456789abcdefghijklmnopqrstuvwxyz—",
   11: "abcdefghilmnoprstv"
 };
 

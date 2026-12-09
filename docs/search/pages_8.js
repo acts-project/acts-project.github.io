@@ -1,30 +1,4 @@
 var searchData=
 [
-  ['data_20input_20and_20output_0',['Event data input and output',['../group__python__data__io.html#autotoc_md60',1,'']]],
-  ['data_20model_1',['High-level Track Event Data Model',['../group__eventdata__tracks.html#edm_Tracks',1,'']]],
-  ['dd4hep_20detector_20with_20ddsim_2',['Recording a DD4hep detector with ddsim',['../material_mapping_howto.html#autotoc_md171',1,'']]],
-  ['dd4hep_20module_3',['DD4hep module',['../group__geometry__module__loading.html#autotoc_md6',1,'DD4hep module'],['../group__geometry__module__loading.html#autotoc_md9',1,'DD4hep module']]],
-  ['dd4hep_20not_20finding_20factories_4',['DD4hep not finding factories',['../howto_spack.html#autotoc_md155',1,'']]],
-  ['ddsim_5',['Recording a DD4hep detector with ddsim',['../material_mapping_howto.html#autotoc_md171',1,'']]],
-  ['densities_6',['Gaussian Track Densities',['../white_paper_gaussian-track-densities.html',1,'white_papers']]],
-  ['dependencies_7',['dependencies',['../howto_spack.html#autotoc_md151',1,'Installing dependencies'],['../howto_spack.html#spack_running_with_dependencies',1,'Running with dependencies']]],
-  ['deprecated_8',['Deprecated',['../deprecated.html',1,'']]],
-  ['derivation_9',['Derivation',['../alignment_composite_jacobians.html#autotoc_md108',1,'']]],
-  ['derivatives_10',['Structure derivatives',['../alignment_structure_frames.html#autotoc_md119',1,'']]],
-  ['designate_20which_20surfaces_20carry_20material_11',['Step 1: designate which surfaces carry material',['../material_mapping_howto.html#autotoc_md162',1,'']]],
-  ['designating_20material_20in_20gen3_12',['Designating material in Gen3',['../material_mapping_howto.html#autotoc_md167',1,'']]],
-  ['detection_13',['Charged particle detection',['../tracking.html#charged-particle-detection',1,'']]],
-  ['detector_20geometry_20from_20json_14',['Loading detector geometry from JSON',['../group__python__data__io.html#autotoc_md64',1,'']]],
-  ['detector_20with_20ddsim_15',['Recording a DD4hep detector with ddsim',['../material_mapping_howto.html#autotoc_md171',1,'']]],
-  ['direction_20jacobians_16',['Canonical direction Jacobians',['../bound_track_parametrization.html#canonical-direction-jacobians',1,'']]],
-  ['direction_20variation_17',['A Correction Term for Transport Jacobian from the Direction Variation',['../white_paper_correction-for-transport-jacobian.html',1,'white_papers']]],
-  ['do_20i_20investigate_20a_20physmon_20failure_18',['How do I investigate a physmon failure?',['../physmon.html#autotoc_md129',1,'']]],
-  ['do_20i_20update_20the_20reference_20files_19',['How do I update the reference files?',['../physmon.html#autotoc_md131',1,'']]],
-  ['document_20and_20assignments_20',['Document and assignments',['../material_map_json_schema.html#autotoc_md187',1,'']]],
-  ['document_20layout_21',['Document layout',['../material_map_json_format.html#autotoc_md179',1,'']]],
-  ['documentation_22',['Building the documentation',['../building_acts.html#autotoc_md125',1,'']]],
-  ['documenting_20a_20code_20generator_23',['Documenting a code generator',['../building_acts.html#codegen-notebooks',1,'']]],
-  ['downstream_20code_24',['Using ACTS in downstream code',['../building_acts.html#autotoc_md127',1,'']]],
-  ['dump_20the_20geometry_20to_20json_25',['1a. Dump the geometry to JSON',['../material_mapping_howto.html#autotoc_md163',1,'']]],
-  ['dynamic_20columns_26',['Dynamic columns',['../group__eventdata__tracks.html#track_edm_dynamic_columns',1,'']]]
+  ['9_3a_20files_20use_20camelcase_0',['N.9: Files use CamelCase',['../codeguide.html#autotoc_md150',1,'']]]
 ];

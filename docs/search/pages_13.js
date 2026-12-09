@@ -1,20 +1,10 @@
 var searchData=
 [
-  ['of_20gaussians_0',['Why a mixture of Gaussians?',['../group__gsf.html#autotoc_md38',1,'']]],
-  ['of_20motion_1',['The equations of motion',['../group__sympy__codegen.html#autotoc_md76',1,'']]],
-  ['on_20a_20surface_2',['The algorithm on a surface',['../group__gsf.html#gsf-algorithm',1,'']]],
-  ['on_20cvmfs_3',['With a LCG release on CVMFS',['../building_acts.html#autotoc_md122',1,'']]],
-  ['on_20your_20local_20machine_4',['On your local machine',['../building_acts.html#autotoc_md124',1,'']]],
-  ['only_20structures_20and_20python_5',['Metadata-only structures and Python',['../alignment_structure_frames.html#autotoc_md118',1,'']]],
-  ['open_20items_6',['Limitations and open items',['../alignment_composite_jacobians.html#autotoc_md114',1,'']]],
-  ['opendatadetector_7',['The OpenDataDetector',['../building_acts.html#autotoc_md126',1,'']]],
-  ['optional_8',['Install Go pprof (Optional)',['../howto_profiling.html#autotoc_md136',1,'']]],
-  ['optional_20quantization_9',['Optional quantization',['../material_map_json_schema.html#autotoc_md189',1,'']]],
-  ['options_10',['Build options',['../building_acts.html#build-options',1,'']]],
-  ['other_20systems_11',['Other Systems',['../howto_profiling.html#autotoc_md134',1,'']]],
-  ['output_12',['output',['../group__python__data__io.html#autotoc_md60',1,'Event data input and output'],['../group__gsf.html#gsf-passes',1,'Forward/backward passes and output']]],
-  ['output_20streams_13',['Custom Output Streams',['../group__logging.html#autotoc_md47',1,'']]],
-  ['overleaf_14',['Integrate with Overleaf',['../white_paper_how_to_add.html#autotoc_md103',1,'']]],
-  ['overview_15',['Overview',['../group__geometry__module__loading.html#autotoc_md1',1,'Overview'],['../group__surface__array.html#autotoc_md12',1,'Overview'],['../group__errors.html#autotoc_md21',1,'std::error_code Overview']]],
-  ['overview_16',['Update the white paper overview',['../white_paper_how_to_add.html#whitepaper_index_update',1,'']]]
+  ['k_20b_20x_20y_20z_20m_0',['k B x y z M',['../group__magnetic__field.html#autotoc_md220',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||'],['../group__root__plugin.html#autotoc_md226',1,'|| x | i || y | j || z | k || |B(x,y,z)| || M ||']]],
+  ['kalman_20filter_1',['Combinatorial Kalman Filter',['../tracking.html#combinatorial-kalman-filter',1,'']]],
+  ['kalman_20formalism_20and_20kalman_20track_20fitter_2',['Kalman formalism and Kalman track fitter',['../tracking.html#kalman-formalism',1,'']]],
+  ['kalman_20track_20fitter_3',['Kalman formalism and Kalman track fitter',['../tracking.html#kalman-formalism',1,'']]],
+  ['kcamelcase_4',['N.5: Constant values use kCamelCase',['../codeguide.html#autotoc_md146',1,'']]],
+  ['keys_5',['keys',['../material_mapping_howto.html#autotoc_md193',1,'Stable surface assignment keys'],['../material_map_json_format.html#autotoc_md210',1,'Stable surface assignment keys']]],
+  ['know_20about_6',['Limitations you should know about',['../material_mapping_howto.html#autotoc_md200',1,'']]]
 ];

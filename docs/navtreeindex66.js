@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html":[8,0,0,0,2],
+"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html#a24b7bb8a5c95a83020733541e0ccc1a0":[8,0,0,0,2,2],
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html#a408800bbe915db1bd2d7b33433ffa48a":[8,0,0,0,2,1],
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html#a4ac43aa7a5da9285f2e81ab2db653c4c":[8,0,0,0,2,3],
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html#acc0a59fe9a10912ab81c4237d33fd22b":[8,0,0,0,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "struct_acts_1_1_center_reference_generator.html#a6d472c0eb32115bb12a6fc268f62d45c":[8,0,0,75,0],
 "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html":[5,9,1,1,0],
 "struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#a66be0151225347792f2ff278e12f8da7":[5,9,1,1,0,2],
-"struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#ad2e79dfc0155336fc5f1ac13434036fe":[5,9,1,1,0,0],
-"struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#ad3a87d80e7bee144642a1164abf667f0":[5,9,1,1,0,1],
-"struct_acts_1_1_ckf_track_state_creator_base_1_1_cuts.html":[5,9,1,1,1]
+"struct_acts_1_1_ckf_track_state_creator_base_1_1_candidate.html#ad2e79dfc0155336fc5f1ac13434036fe":[5,9,1,1,0,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1line__object.html":[6,0,4,1,44],
 "conceptdetray_1_1concepts_1_1line__object.html":[7,1,0,44],
 "conceptdetray_1_1concepts_1_1line__shape.html":[6,0,4,1,45],
 "conceptdetray_1_1concepts_1_1line__shape.html":[7,1,0,45],
@@ -115,9 +116,9 @@ var NAVTREEINDEX59 =
 "conceptdetray_1_1ranges_1_1range.html":[7,1,1,5],
 "conceptdetray_1_1ranges_1_1range__of.html":[7,1,1,6],
 "concepts.html":[7],
-"contribution_clang_tidy.html":[3,0],
+"contribution_clang_tidy.html":[3,1],
 "deprecated.html":[11],
-"formatting.html":[3,3],
+"formatting.html":[3,4],
 "functions.html":[8,2,0],
 "functions.html":[8,2,0,0],
 "functions_a.html":[8,2,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5":[5,0,17],
 "group__algebra__types.html#ga531fe33218d5453c0f8952e826ced3ed":[5,0,16],
 "group__algebra__types.html#ga5fb69f475a7d72c8214332057c3135d5":[5,0,15],
-"group__algebra__types.html#ga62fe975cbacb8a857c515a8eaa5dca93":[5,0,2],
-"group__algebra__types.html#ga6601cf34fab9264b809ec0bc9364048d":[5,0,4]
+"group__algebra__types.html#ga62fe975cbacb8a857c515a8eaa5dca93":[5,0,2]
 };

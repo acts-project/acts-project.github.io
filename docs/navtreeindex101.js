@@ -1,5 +1,7 @@
 var NAVTREEINDEX101 =
 {
+"structdetray_1_1telescope__metadata.html#a6f6590b86927d5cac849bdec823cbd09":[6,0,4,178,18],
+"structdetray_1_1telescope__metadata.html#a6f6590b86927d5cac849bdec823cbd09":[8,0,3,191,18],
 "structdetray_1_1telescope__metadata.html#a755dd458b28a289adb986b54c80872e9":[6,0,4,178,7],
 "structdetray_1_1telescope__metadata.html#a755dd458b28a289adb986b54c80872e9":[8,0,3,191,7],
 "structdetray_1_1telescope__metadata.html#a7b28411e5f397c7f11d03ef801c5135c":[6,0,4,178,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX101 =
 "structdetray_1_1toy__det__config.html#ac6ac46ec585d0792434f6bc202a71b27":[6,0,4,179,5],
 "structdetray_1_1toy__det__config.html#ac6ac46ec585d0792434f6bc202a71b27":[8,0,3,192,5],
 "structdetray_1_1toy__det__config.html#acadab4e3dded64dc28b797357b1f7eae":[6,0,4,179,41],
-"structdetray_1_1toy__det__config.html#acadab4e3dded64dc28b797357b1f7eae":[8,0,3,192,41],
-"structdetray_1_1toy__det__config.html#acb7d4d948bd5c34fb0b6243d912e110e":[6,0,4,179,3],
-"structdetray_1_1toy__det__config.html#acb7d4d948bd5c34fb0b6243d912e110e":[8,0,3,192,3]
+"structdetray_1_1toy__det__config.html#acadab4e3dded64dc28b797357b1f7eae":[8,0,3,192,41]
 };

@@ -128,7 +128,7 @@ $(function(){initNavTree('group__surface__array.html','',''); });
 <p>Binned lookup from a position on a layer to the sensitive surfaces near it. </p>
 <p><a class="el" href="class_acts_1_1_surface_array.html">Acts::SurfaceArray</a> answers one question: given where a track crosses a layer, which sensitive surfaces could it hit. It holds the surfaces of one layer in a two-dimensional grid drawn on a representative surface and returns, for a position and a direction, the surfaces registered in the bins around the crossing point.</p>
 <p>The figures for the two things that decide whether that works - which bins hold a surface, and how far from the crossing bin the module it hits can be - are on a separate, interactive page: <a href="surface_array_figures.html">filling and lookup, in figures</a>. Everything below is the written description; the page carries the pictures and the measurements.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
 Overview</h2>
 <p>A layer holds its sensitive surfaces in a <span class="tt">SurfaceArray</span>, and navigation asks the array instead of testing every module:</p>
 <ul>
@@ -138,7 +138,7 @@ Overview</h2>
 </ul>
 <p>Both consumers call <a class="el" href="class_acts_1_1_surface_array.html#a70145ac264f1cebc5fd441073b6ce8da">Acts::SurfaceArray::neighbors</a> with the geometry context, the position and the direction, and receive a <span class="tt">std::span</span> of surface pointers. The array does not intersect the surfaces it returns. It narrows the candidates; the caller intersects them.</p>
 <p>The single-surface constructor builds an array without a grid. Every lookup returns that one surface.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 The grid</h2>
 <p>The grid is drawn on a representative <a class="el" href="class_acts_1_1_regular_surface.html">Acts::RegularSurface</a> that the creator derives from the extent of the surfaces:</p>
 <table class="markdownTable">
@@ -153,10 +153,10 @@ The grid</h2>
 </table>
 <p>The axes are <a class="el" href="class_acts_1_1_i_axis.html">Acts::IAxis</a> objects, equidistant or variable, and every lookup implementation is templated on both axis types behind the <span class="tt">ISurfaceGridLookup</span> interface. The boundary type (<a class="el" href="namespace_acts.html#a8cacb654fb3407f6911cfcf424f69ba7">Acts::AxisBoundaryType</a>) fixes what happens at the edge. A <span class="tt">Closed</span> axis wraps: the bin after the last phi bin is the first, and a neighborhood of an edge bin continues on the other side. A <span class="tt">Bound</span> axis clamps: a position past the edge lands in the edge bin and a neighborhood stops there. Each axis also carries an underflow and an overflow bin, so <a class="el" href="class_acts_1_1_surface_array.html#a5c07c529e847512ccd3d1dd309bd8e74">Acts::SurfaceArray::size</a> returns <span class="tt">(n0 + 2) * (n1 + 2)</span>.</p>
 <p>Bin edges are expressed in the local frame of the representative surface. On a cylinder and a disc the creator rotates that frame so that the phi seam at +-pi falls between modules, never on a module center.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
 Surface local versus grid local</h3>
 <p>The grid is binned in the quantities the axes name. The bound-local coordinates of the representative surface are not always those: a <a class="el" href="class_acts_1_1_cylinder_surface.html">Acts::CylinderSurface</a> measures arc length <span class="tt">R * phi</span> along its first local coordinate while the grid bins <span class="tt">phi</span>. <span class="tt">surfaceToGridLocal</span> and <span class="tt">gridToSurfaceLocal</span> divide and multiply by the cylinder radius; on a disc and a plane they are the identity. Both maps are linear, so they carry a displacement the same way as a position.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 Filling</h2>
 <p>The array registers every surface in every bin its projection onto the representative surface overlaps. <span class="tt">fillSurfaceFootprint</span> does this once per surface at construction:</p>
 <ol type="1">
@@ -173,7 +173,7 @@ Filling</h2>
 <div class="line">                   <span class="comment">/*overfill=*/</span>2);</div>
 </div><!-- fragment --><p><a href="surface_array_figures.html#fill">A module projected onto a disc grid</a>, the two point tests the footprint fill replaced, and what each of them costs in bins are in the figures.</p>
 <p>After all surfaces are filled the bin contents are sorted and deduplicated, <span class="tt">checkGrid</span> verifies that every input surface landed in at least one bin, and the neighbor cache is built. The filling grid is scratch; its contents survive as the zero-distance packs of the cache.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 Lookup</h2>
 <p><a class="el" href="class_acts_1_1_surface_array.html#a70145ac264f1cebc5fd441073b6ce8da">neighbors(gctx, position, direction)</a> is the navigation entry point:</p>
 <ol type="1">
@@ -183,7 +183,7 @@ Lookup</h2>
 <li>Return the cached pack for that bin and distance.</li>
 </ol>
 <p><a class="el" href="class_acts_1_1_surface_array.html#a0989ba36ee311d3928343c1a9b140f2a">at(gctx, position, direction)</a> skips step 3 and returns the content of the crossing bin alone.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 Why a window</h3>
 <p>The lookup happens where the track crosses the representative surface; a module is registered where it projects onto that surface. Between the two the track moves along the layer, the further the shallower the crossing, and the window around the crossing bin spans that movement.</p>
 <p><span class="tt">crossingNeighborDistance</span> derives the slide from the crossing geometry:</p>
@@ -196,7 +196,7 @@ Why a window</h3>
 <p>The derivative supplies the local metric. This is a first-order estimate on curved surfaces, bounded by the configured window. At a coordinate singularity, an undefined displacement opens the affected axis to its configured bound.</p>
 <p><a href="surface_array_figures.html#window">The same crossing, in r-z and on the bin grid</a>, and the miss rate each window policy carries across the barrel, are in the figures.</p>
 <p>Below an incidence <span class="tt">|n . d|</span> of <span class="tt">1e-4</span> the track runs along the layer and the window opens to its bound.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 The neighbor window</h2>
 <p><a class="el" href="struct_acts_1_1_surface_array_1_1_neighbor_window.html">Acts::SurfaceArray::NeighborWindow</a> bounds the distance per axis:</p>
 <div class="fragment"><div class="line"><span class="keyword">struct </span>NeighborWindow {</div>
@@ -216,7 +216,7 @@ The neighbor window</h2>
 </table>
 <p><span class="tt">min</span> is <span class="tt">{0, 0}</span> everywhere. The floor exists for lookups under a geometry context the fill did not see. The fill runs once, in the construction context; a lookup under an alignment context sees moved surfaces, and a floor of one bin keeps them reachable. <span class="tt">{1, 1}</span> for both <span class="tt">min</span> and <span class="tt">max</span> reproduces the fixed 3x3 lookup the array used before the window was sized by the crossing angle. When <span class="tt">min</span> equals <span class="tt">max</span> the angle is not evaluated.</p>
 <p>Constructing a <span class="tt">NeighborWindow</span> from a single <span class="tt">std::uint8_t</span> is deprecated; it sets <span class="tt">max</span> to that value on both axes and <span class="tt">min</span> to one, or to zero if the bound is zero. <a class="el" href="class_acts_1_1_surface_array.html#aa37d9e65ef078b639e52aa15f2367243">Acts::SurfaceArray::maxNeighborDistance</a> is deprecated in favor of <a class="el" href="class_acts_1_1_surface_array.html#a5df019287939eed716ff6bc9133701d8">Acts::SurfaceArray::neighborWindow</a>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 The neighbor cache</h2>
 <p>The set of surfaces reachable from a bin at a given distance is fixed once the array is filled. <span class="tt">populateNeighborCache</span> precomputes it for every valid bin and every <span class="tt">(distance0, distance1)</span> up to <span class="tt">max</span>. Each result is a sorted, deduplicated pack of surface pointers. Identical packs are stored once, found through a hash table that reads packs back through their offsets, and the index array holds <span class="tt">(offset, count)</span> pairs of 32-bit integers.</p>
 <p>A lookup is therefore one index computation, <span class="tt">bin * stridePerBin + distance0 * stride1 + distance1</span>, and a span into the pack storage. No gather over neighboring bins happens at lookup time.</p>

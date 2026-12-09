@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a319c9918b6fb8b032b1861b7b20d00e9":[8,0,0,3,32,1],
+"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[6,0,0,1,32,0],
 "struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[8,0,0,3,32,0],
 "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[6,0,0,1,35],
 "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[8,0,0,3,35],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "struct_acts_1_1_experimental_1_1_ridders_stepper_1_1_state.html#aeb91c284538f332c7a034e20f76cdb9b":[8,0,0,3,59,1,0],
 "struct_acts_1_1_experimental_1_1_scattering_properties.html":[5,13,10],
 "struct_acts_1_1_experimental_1_1_scattering_properties.html#a274350757314c6773ae659910e767239":[5,13,10,3],
-"struct_acts_1_1_experimental_1_1_scattering_properties.html#a2bebe68bd02a62f7689ebd477c511a74":[5,13,10,0],
-"struct_acts_1_1_experimental_1_1_scattering_properties.html#a7d14107e03a8a5f6441eb8a1e7f9db3d":[5,13,10,4],
-"struct_acts_1_1_experimental_1_1_scattering_properties.html#aae5250d2a8772a2cf2f4a37bb2a8b415":[5,13,10,1]
+"struct_acts_1_1_experimental_1_1_scattering_properties.html#a2bebe68bd02a62f7689ebd477c511a74":[5,13,10,0]
 };

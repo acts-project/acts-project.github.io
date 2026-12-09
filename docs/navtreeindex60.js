@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"group__algebra__types.html#ga6601cf34fab9264b809ec0bc9364048d":[5,0,4],
 "group__algebra__types.html#ga7665a674b2136aff2843e51b3f337cba":[5,0,3],
 "group__algebra__types.html#ga864d7f61366a0ea1436890803b2f3469":[5,0,9],
 "group__algebra__types.html#gaa3f7405c2f5c3ee11fec4797a91acf99":[5,0,10],
@@ -186,7 +187,7 @@ var NAVTREEINDEX60 =
 "group__gbts.html":[5,9,0,0],
 "group__geant4__plugin.html":[5,10,7],
 "group__geometry.html":[5,3,0],
-"group__geometry__module__loading.html":[5,3,0,0],
+"group__geometry__module__loading.html":[5,3,0,1],
 "group__geomodel__plugin.html":[5,10,8],
 "group__geomodel__plugin.html#ga150adda7e099d80ccd1990b15a729760":[5,10,8,11],
 "group__geomodel__plugin.html#ga278502cd85bb58829748fb12f0e866b8":[5,10,8,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "group__json__plugin.html#ga5468da799422d3b617d84b3b7731b1cf":[5,10,10,52],
 "group__json__plugin.html#ga57728137fa3416e897404690a30de302":[5,10,10,17],
 "group__json__plugin.html#ga58a6de4073cc0d6ff6bf6e770b2dd639":[5,10,10,47],
-"group__json__plugin.html#ga592058495eb3359d62691f7d2cdd2404":[5,10,10,42],
-"group__json__plugin.html#ga597f24ebfad3f6ec84f18609ed46d977":[5,10,10,92]
+"group__json__plugin.html#ga592058495eb3359d62691f7d2cdd2404":[5,10,10,42]
 };

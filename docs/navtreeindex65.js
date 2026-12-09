@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"namespacedetray_1_1io.html#a6b1a4b80b44a224de9510ceb77cda463":[6,0,4,3,48],
+"namespacedetray_1_1io.html#a7cab95af23a4d41aa51c30e45e1f3072":[6,0,4,3,58],
 "namespacedetray_1_1io.html#a95bd56def2c1091534f9bd327c2d39cb":[6,0,4,3,72],
 "namespacedetray_1_1io.html#a973c8432b9dc0ab03b159db7c18feee4":[6,0,4,3,47],
 "namespacedetray_1_1io.html#a9e01b250f37dcea14d7f43aed58251ff":[6,0,4,3,45],
@@ -43,7 +45,7 @@ var NAVTREEINDEX65 =
 "namespacedetray_1_1types_1_1detail.html#aca92fa1774ef4040847fbff46cf1ad3c":[6,0,4,5,0,2],
 "namespaces.html":[6,0],
 "pages.html":[],
-"physmon.html":[3,6],
+"physmon.html":[3,7],
 "struct_acts_1_1_actor_has_state_struct.html":[6,0,0,12],
 "struct_acts_1_1_actor_has_state_struct.html":[8,0,0,18],
 "struct_acts_1_1_actor_has_state_struct.html#ad70ce1e4281675505e7bdf35af2c7ae6":[6,0,0,12,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01double_01_4.html#a91aa4023693927c606e2e32d9db6fb02":[8,0,0,0,1,3],
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01double_01_4.html#aa68ca334da4d21acb793476d0eacd899":[8,0,0,0,1,1],
 "struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01double_01_4.html#aad8518725b7dc151fa3b8b4e868e8d3b":[8,0,0,0,1,0],
-"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01double_01_4.html#ad21261e4d7c7f937a4e459e194327576":[8,0,0,0,1,2],
-"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html":[8,0,0,0,2],
-"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01float_01_4.html#a24b7bb8a5c95a83020733541e0ccc1a0":[8,0,0,0,2,2]
+"struct_acts_1_1_angle_helpers_1_1_eta_theta_conversion_traits_3_01double_01_4.html#ad21261e4d7c7f937a4e459e194327576":[8,0,0,0,1,2]
 };

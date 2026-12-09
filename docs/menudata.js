@@ -30,6 +30,7 @@ var menudata={children:[
 {text:"Components and design",url:"group__material__mapping.html"},
 {text:"Material map JSON format",url:"material_map_json_format.html"}]},
 {text:"Contribution",url:"",children:[
+{text:"Code guidelines",url:"codeguide.html"},
 {text:"Clang Tidy",url:"contribution_clang_tidy.html"},
 {text:"Profiling",url:"howto_profiling.html"},
 {text:"How to make a release",url:"howto_release.html"},

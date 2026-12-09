@@ -1,5 +1,7 @@
 var NAVTREEINDEX105 =
 {
+"structdetray_1_1wire__chamber__config.html#ad66236e9afeaf0d24533c1f2a8d74f91":[6,0,4,204,31],
+"structdetray_1_1wire__chamber__config.html#ad66236e9afeaf0d24533c1f2a8d74f91":[8,0,3,217,31],
 "structdetray_1_1wire__chamber__config.html#ad6f977bb00434584cc9ab7fa46e68986":[6,0,4,204,20],
 "structdetray_1_1wire__chamber__config.html#ad6f977bb00434584cc9ab7fa46e68986":[8,0,3,217,20],
 "structdetray_1_1wire__chamber__config.html#ad7833231825c202b143da1044dd2796c":[6,0,4,204,16],

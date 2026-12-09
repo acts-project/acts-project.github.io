@@ -1,5 +1,7 @@
 var NAVTREEINDEX81 =
 {
+"struct_acts_1_1_track_state_traits.html#a69c1b4dda6f50162722441d089a51a39":[6,0,0,431,1],
+"struct_acts_1_1_track_state_traits.html#a69c1b4dda6f50162722441d089a51a39":[8,0,0,437,1],
 "struct_acts_1_1_track_state_traits.html#a891c2f8a165650f2032d3e38a7b815e4":[6,0,0,431,2],
 "struct_acts_1_1_track_state_traits.html#a891c2f8a165650f2032d3e38a7b815e4":[8,0,0,437,2],
 "struct_acts_1_1_track_state_traits.html#ab8a875b8aa96b3a6024a5e50c5e816d0":[6,0,0,431,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX81 =
 "struct_acts_1_1_vertex_fit_problem.html#a742462e789052444923320f137465107":[8,0,0,460,5],
 "struct_acts_1_1_vertex_fit_problem.html#a80fdaa85e2b985642a8e4e3977b20511":[6,0,0,454,6],
 "struct_acts_1_1_vertex_fit_problem.html#a80fdaa85e2b985642a8e4e3977b20511":[8,0,0,460,6],
-"struct_acts_1_1_vertex_fit_problem.html#aaa15a219c95669f056a8c1f0912d7690":[6,0,0,454,3],
-"struct_acts_1_1_vertex_fit_problem.html#aaa15a219c95669f056a8c1f0912d7690":[8,0,0,460,3],
-"struct_acts_1_1_vertex_info.html":[6,0,0,455]
+"struct_acts_1_1_vertex_fit_problem.html#aaa15a219c95669f056a8c1f0912d7690":[6,0,0,454,3]
 };
