@@ -1,5 +1,11 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1line__object.html":[7,1,0,44],
+"conceptdetray_1_1concepts_1_1line__shape.html":[6,0,4,1,45],
+"conceptdetray_1_1concepts_1_1line__shape.html":[7,1,0,45],
+"conceptdetray_1_1concepts_1_1mapped__type__registry.html":[6,0,4,1,46],
+"conceptdetray_1_1concepts_1_1mapped__type__registry.html":[7,1,0,46],
+"conceptdetray_1_1concepts_1_1material__map.html":[6,0,4,1,47],
 "conceptdetray_1_1concepts_1_1material__map.html":[7,1,0,47],
 "conceptdetray_1_1concepts_1_1material__params.html":[6,0,4,1,48],
 "conceptdetray_1_1concepts_1_1material__params.html":[7,1,0,48],
@@ -243,11 +249,5 @@ var NAVTREEINDEX59 =
 "group__algebra__types.html#ga531fe33218d5453c0f8952e826ced3ed":[5,0,16],
 "group__algebra__types.html#ga5fb69f475a7d72c8214332057c3135d5":[5,0,15],
 "group__algebra__types.html#ga62fe975cbacb8a857c515a8eaa5dca93":[5,0,2],
-"group__algebra__types.html#ga6601cf34fab9264b809ec0bc9364048d":[5,0,4],
-"group__algebra__types.html#ga7665a674b2136aff2843e51b3f337cba":[5,0,3],
-"group__algebra__types.html#ga864d7f61366a0ea1436890803b2f3469":[5,0,9],
-"group__algebra__types.html#gaa3f7405c2f5c3ee11fec4797a91acf99":[5,0,10],
-"group__algebra__types.html#gab6e508c2d10f1fd653dc4f05c26f9151":[5,0,12],
-"group__algebra__types.html#gac9f6a028bde4d2d18b7ab554471df6c2":[5,0,13],
-"group__algebra__types.html#gacf45a96b60fa44322913e6e18323ee95":[5,0,8]
+"group__algebra__types.html#ga6601cf34fab9264b809ec0bc9364048d":[5,0,4]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX25 =
 {
+"class_acts_1_1_magnetic_field_provider.html":[5,11,0,4],
+"class_acts_1_1_magnetic_field_provider.html#a1f11a18dff2bb4106d1c1f76ff25e1d9":[5,3,1,4,1],
 "class_acts_1_1_magnetic_field_provider.html#a1f11a18dff2bb4106d1c1f76ff25e1d9":[5,11,0,4,1],
 "class_acts_1_1_magnetic_field_provider.html#a2273dd0876de816392e4502fd603c326":[5,3,1,4,2],
 "class_acts_1_1_magnetic_field_provider.html#a2273dd0876de816392e4502fd603c326":[5,11,0,4,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX25 =
 "class_acts_1_1_multi_axis_spec.html#a56cd4cfb18f0ea62e2827d2516d36e03":[6,0,0,283,6],
 "class_acts_1_1_multi_axis_spec.html#a56cd4cfb18f0ea62e2827d2516d36e03":[8,0,0,289,6],
 "class_acts_1_1_multi_axis_spec.html#a79bf4b9145dba597d2314e4b5bd3f8a5":[6,0,0,283,7],
-"class_acts_1_1_multi_axis_spec.html#a79bf4b9145dba597d2314e4b5bd3f8a5":[8,0,0,289,7],
-"class_acts_1_1_multi_axis_spec.html#a7d13d38ecc54f42a738ef0cab4d77f0c":[6,0,0,283,11],
-"class_acts_1_1_multi_axis_spec.html#a7d13d38ecc54f42a738ef0cab4d77f0c":[8,0,0,289,11]
+"class_acts_1_1_multi_axis_spec.html#a79bf4b9145dba597d2314e4b5bd3f8a5":[8,0,0,289,7]
 };

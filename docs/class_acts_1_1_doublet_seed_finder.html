@@ -134,7 +134,7 @@ $(function(){initNavTree('class_acts_1_1_doublet_seed_finder.html','','class_act
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:Config" id="r_Config"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_doublet_seed_finder_1_1_config.html">Config</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collection of configuration parameters for the doublet seed finder.  <a href="struct_acts_1_1_doublet_seed_finder_1_1_config.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collection of configuration parameters for the doublet seed finder: the doublet cuts and steering switches.  <a href="struct_acts_1_1_doublet_seed_finder_1_1_config.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DerivedConfig" id="r_DerivedConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_doublet_seed_finder_1_1_derived_config.html">DerivedConfig</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derived configuration for the doublet seed finder using a magnetic field.  <a href="struct_acts_1_1_doublet_seed_finder_1_1_derived_config.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -146,6 +146,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a67ef07ad7aaaed11985e826b525ce98f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates compatible dublets by applying a series of cuts that can be tested with only two SPs.  <br /></td></tr>
 <tr class="memitem:a727576362e4c653c61df06c0afa895b8" id="r_a727576362e4c653c61df06c0afa895b8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a727576362e4c653c61df06c0afa895b8">createDoublets</a> (const <a class="el" href="namespace_acts.html#a0b5d5289a17774b538065a6588000743">ConstSpacePointProxy</a> &amp;middleSp, const <a class="el" href="struct_acts_1_1_middle_sp_info.html">MiddleSpInfo</a> &amp;middleSpInfo, <a class="el" href="class_acts_1_1_space_point_container.html#a55c6e3fb83a21d16f9e56110eef765ad">SpacePointContainer::ConstSubset</a> candidateSps, <a class="el" href="class_acts_1_1_doublets_for_middle_sp.html">DoubletsForMiddleSp</a> &amp;compatibleDoublets) const =0</td></tr>
 <tr class="memdesc:a727576362e4c653c61df06c0afa895b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates compatible dublets by applying a series of cuts that can be tested with only two SPs.  <br /></td></tr>
+<tr class="memitem:a8571d9d67a598f774c07d54f9704090a" id="r_a8571d9d67a598f774c07d54f9704090a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8571d9d67a598f774c07d54f9704090a">createDoublets</a> (const <a class="el" href="namespace_acts.html#a0b5d5289a17774b538065a6588000743">ConstSpacePointProxy</a> &amp;middleSp, const <a class="el" href="struct_acts_1_1_middle_sp_info.html">MiddleSpInfo</a> &amp;middleSpInfo, std::span&lt; const <a class="el" href="class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a">SpacePointContainer::ConstRange</a> &gt; candidateSpGroups, <a class="el" href="class_acts_1_1_doublets_for_middle_sp.html">DoubletsForMiddleSp</a> &amp;compatibleDoublets) const</td></tr>
+<tr class="memdesc:a8571d9d67a598f774c07d54f9704090a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates compatible doublets for several ranges of candidates of one container, the same as one call per range, which is what the default implementation does.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -256,7 +258,7 @@ Static Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a67ef07ad7aaaed11985e826b525ce98f" name="a67ef07ad7aaaed11985e826b525ce98f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a67ef07ad7aaaed11985e826b525ce98f">&#9670;&#160;</a></span>createDoublets() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a67ef07ad7aaaed11985e826b525ce98f">&#9670;&#160;</a></span>createDoublets() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -306,7 +308,7 @@ Static Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a727576362e4c653c61df06c0afa895b8" name="a727576362e4c653c61df06c0afa895b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a727576362e4c653c61df06c0afa895b8">&#9670;&#160;</a></span>createDoublets() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a727576362e4c653c61df06c0afa895b8">&#9670;&#160;</a></span>createDoublets() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,6 +350,56 @@ Static Public Member Functions</h2></td></tr>
     <tr><td class="paramname">middleSp</td><td>Space point candidate to be used as middle SP in a seed </td></tr>
     <tr><td class="paramname">middleSpInfo</td><td>Information about the middle space point </td></tr>
     <tr><td class="paramname">candidateSps</td><td>Subset of space points to be used as candidates for middle SP in a seed </td></tr>
+    <tr><td class="paramname">compatibleDoublets</td><td>Output container for compatible doublets </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8571d9d67a598f774c07d54f9704090a" name="a8571d9d67a598f774c07d54f9704090a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8571d9d67a598f774c07d54f9704090a">&#9670;&#160;</a></span>createDoublets() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Acts::DoubletSeedFinder::createDoublets </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespace_acts.html#a0b5d5289a17774b538065a6588000743">ConstSpacePointProxy</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>middleSp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_acts_1_1_middle_sp_info.html">MiddleSpInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>middleSpInfo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a">SpacePointContainer::ConstRange</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>candidateSpGroups</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_acts_1_1_doublets_for_middle_sp.html">DoubletsForMiddleSp</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>compatibleDoublets</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates compatible doublets for several ranges of candidates of one container, the same as one call per range, which is what the default implementation does. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">middleSp</td><td>Space point candidate to be used as middle SP in a seed </td></tr>
+    <tr><td class="paramname">middleSpInfo</td><td>Information about the middle space point </td></tr>
+    <tr><td class="paramname">candidateSpGroups</td><td>Ranges of space points to be used as candidates for middle SP in a seed </td></tr>
     <tr><td class="paramname">compatibleDoublets</td><td>Output container for compatible doublets </td></tr>
   </table>
   </dd>

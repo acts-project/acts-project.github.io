@@ -22,7 +22,7 @@
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="Collection of configuration parameters for the doublet seed finder.">
+<g id="a_Node000001"><a xlink:title="Collection of configuration parameters for the doublet seed finder: the doublet cuts and steering swi...">
 <polygon fill="#999999" stroke="#666666" points="135.25,-103 0,-103 0,-69.5 135.25,-69.5 135.25,-103"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">Acts::DoubletSeedFinder</text>
 <text xml:space="preserve" text-anchor="middle" x="67.62" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">::Config</text>

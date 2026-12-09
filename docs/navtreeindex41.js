@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"class_acts_1_1_tracking_geometry_material_json_converter_1_1_encode_context.html#af3fcd65c952301a9ce3a4fb84cb7161e":[6,0,0,418,2,0],
+"class_acts_1_1_tracking_geometry_material_json_converter_1_1_encode_context.html#af3fcd65c952301a9ce3a4fb84cb7161e":[8,0,0,424,2,0],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html":[6,0,0,419],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html":[8,0,0,425],
 "class_acts_1_1_tracking_geometry_mutable_visitor.html#a01220143b39642efae6dbb67a0059ffb":[6,0,0,419,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a568f8a91c4ebf841ca3c84d396babe8c":[8,0,0,443,0,3],
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a699ed56f4a2c313e04ffbc42064306e6":[6,0,0,437,0,5],
 "class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a699ed56f4a2c313e04ffbc42064306e6":[8,0,0,443,0,5],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a836494cbc616bfee978d729f82c3e760":[6,0,0,437,0,6],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a836494cbc616bfee978d729f82c3e760":[8,0,0,443,0,6],
-"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a9e48364d3ec9e64848928c0dbe62fd94":[6,0,0,437,0,1]
+"class_acts_1_1_trapezoid_volume_bounds.html#accfa85a0833b4a795ff09a9283bc69f2a836494cbc616bfee978d729f82c3e760":[6,0,0,437,0,6]
 };

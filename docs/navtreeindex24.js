@@ -1,5 +1,7 @@
 var NAVTREEINDEX24 =
 {
+"class_acts_1_1_layer.html#aaaf41516a972fa8328111a12ced7441c":[6,0,0,254,23],
+"class_acts_1_1_layer.html#aaaf41516a972fa8328111a12ced7441c":[8,0,0,260,23],
 "class_acts_1_1_layer.html#ab38b14b3991adbff641de5713139c965":[6,0,0,254,15],
 "class_acts_1_1_layer.html#ab38b14b3991adbff641de5713139c965":[8,0,0,260,15],
 "class_acts_1_1_layer.html#ac04ac55a10d0225fdfbd3dec6cf193d6":[6,0,0,254,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX24 =
 "class_acts_1_1_magnetic_field_context.html":[5,1,2],
 "class_acts_1_1_magnetic_field_context.html":[5,3,1,3],
 "class_acts_1_1_magnetic_field_context.html":[5,11,0,3],
-"class_acts_1_1_magnetic_field_provider.html":[5,3,1,4],
-"class_acts_1_1_magnetic_field_provider.html":[5,11,0,4],
-"class_acts_1_1_magnetic_field_provider.html#a1f11a18dff2bb4106d1c1f76ff25e1d9":[5,3,1,4,1]
+"class_acts_1_1_magnetic_field_provider.html":[5,3,1,4]
 };

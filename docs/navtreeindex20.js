@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"class_acts_1_1_grid_local_iterator.html#a914c6ba1e18c3469fab11bbdb02d8a63":[8,0,0,184,9],
+"class_acts_1_1_grid_local_iterator.html#ab2673ea04574b002a28ce63dbc2422fe":[6,0,0,178,19],
 "class_acts_1_1_grid_local_iterator.html#ab2673ea04574b002a28ce63dbc2422fe":[8,0,0,184,19],
 "class_acts_1_1_grid_local_iterator.html#ab44552a3500f5fe58fe188f558557227":[6,0,0,178,5],
 "class_acts_1_1_grid_local_iterator.html#ab44552a3500f5fe58fe188f558557227":[8,0,0,184,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a3caf5012d2111dba15423a0cac2674b1":[8,0,0,6,3,20],
 "class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a4995072c01e9c4ac4e4ac1f73eb42bb6":[6,0,0,4,3,14],
 "class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a4995072c01e9c4ac4e4ac1f73eb42bb6":[8,0,0,6,3,14],
-"class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a4ee69a51ec878918953309aa78abd169":[6,0,0,4,3,6],
-"class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a4ee69a51ec878918953309aa78abd169":[8,0,0,6,3,6],
-"class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a583e96e8c7fb7295ab8a55dd58321dd9":[6,0,0,4,3,12]
+"class_acts_1_1_hough_transform_utils_1_1_hough_plane.html#a4ee69a51ec878918953309aa78abd169":[6,0,0,4,3,6]
 };

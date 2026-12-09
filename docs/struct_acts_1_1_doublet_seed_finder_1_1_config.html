@@ -126,7 +126,7 @@ $(function(){initNavTree('struct_acts_1_1_doublet_seed_finder_1_1_config.html','
 </div><!--header-->
 <div class="contents">
 
-<p>Collection of configuration parameters for the doublet seed finder.  
+<p>Collection of configuration parameters for the doublet seed finder: the doublet cuts and steering switches.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_doublet_seed_finder_8hpp_source.html">Acts/Seeding/DoubletSeedFinder.hpp</a>&gt;</code></p>
@@ -185,9 +185,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>interactionPointCut</
 <tr class="memdesc:a2cecb51abdd6428f4692f0b7f0ce876b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enable cut on the compatibility between interaction point and doublet, this is an useful approximation to speed up the seeding. <br /></td></tr>
 <tr class="memitem:a8da8a8328cfb8a1fdd236807fe1d9b47" id="r_a8da8a8328cfb8a1fdd236807fe1d9b47"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8da8a8328cfb8a1fdd236807fe1d9b47">minPt</a> = 400 * <a class="el" href="namespace_acts_1_1_unit_constants.html#aa9c5856d1aeb24b113eb4eb6907b1bab">UnitConstants::MeV</a></td></tr>
 <tr class="memdesc:a8da8a8328cfb8a1fdd236807fe1d9b47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum transverse momentum (pT) used to check the r-z slope compatibility of triplets with maximum multiple scattering effect (produced by the minimum allowed pT particle) + a certain uncertainty term.  <br /></td></tr>
-<tr class="memitem:affb52c144b89342d640711544807f921" id="r_affb52c144b89342d640711544807f921"><td class="memItemLeft" align="right" valign="top"><a id="affb52c144b89342d640711544807f921" name="affb52c144b89342d640711544807f921"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>spacePointsSortedByRadius</b> = false</td></tr>
-<tr class="memdesc:affb52c144b89342d640711544807f921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the input space points are sorted by radius. <br /></td></tr>
+<tr class="memitem:affb52c144b89342d640711544807f921" id="r_affb52c144b89342d640711544807f921"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affb52c144b89342d640711544807f921">spacePointsSortedByRadius</a> = false</td></tr>
 <tr class="memitem:a5042ed8d614a36a0657bf70f5d8f965d" id="r_a5042ed8d614a36a0657bf70f5d8f965d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5042ed8d614a36a0657bf70f5d8f965d">stripCalibrationTolerance</a></td></tr>
 <tr class="memdesc:a5042ed8d614a36a0657bf70f5d8f965d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If set, calibrate both strip space points against their chord after the z origin cut, with this tolerance in strip half lengths.  <br /></td></tr>
 <tr class="memitem:ae1b7fa39e67cbae3c5b1447176dee1a9" id="r_ae1b7fa39e67cbae3c5b1447176dee1a9"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1b7fa39e67cbae3c5b1447176dee1a9">timeCutNSigma</a> = 5</td></tr>
@@ -197,8 +195,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useTime</b> = false</
 <tr class="memdesc:a299f92d61db9f553185dcfa312a8b9a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enable the cut on the time compatibility The space point container has to provide the <span class="tt">SpacePointColumns::Time</span> and <span class="tt">SpacePointColumns::VarianceT</span> columns. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Collection of configuration parameters for the doublet seed finder. </p>
-<p>This includes doublet cuts, steering switches, and assumptions about the space points. </p>
+<div class="textblock"><p>Collection of configuration parameters for the doublet seed finder: the doublet cuts and steering switches. </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a48c63c4965469737f8079ae954973e31" name="a48c63c4965469737f8079ae954973e31"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a48c63c4965469737f8079ae954973e31">&#9670;&#160;</a></span>ExperimentCuts</h2>
@@ -270,7 +267,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useTime</b> = false</
 </div><div class="memdoc">
 
 <p>Minimal z distance between two doublet components. </p>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000034">Deprecated</a></b></dt><dd>The deltaZ cut is symmetric about zero, so do not set this. If it is set, it must be -deltaZMax. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000035">Deprecated</a></b></dt><dd>The deltaZ cut is symmetric about zero, so do not set this. If it is set, it must be -deltaZMax. </dd></dl>
 
 </div>
 </div>
@@ -305,6 +302,21 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>useTime</b> = false</
 
 <p>Minimum transverse momentum (pT) used to check the r-z slope compatibility of triplets with maximum multiple scattering effect (produced by the minimum allowed pT particle) + a certain uncertainty term. </p>
 <p>Check the documentation for more information <a href="https://acts.readthedocs.io/en/latest/core/reconstruction/pattern_recognition/seeding.html">https://acts.readthedocs.io/en/latest/core/reconstruction/pattern_recognition/seeding.html</a> </p>
+
+</div>
+</div>
+<a id="affb52c144b89342d640711544807f921" name="affb52c144b89342d640711544807f921"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affb52c144b89342d640711544807f921">&#9670;&#160;</a></span>spacePointsSortedByRadius</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Acts::DoubletSeedFinder::Config::spacePointsSortedByRadius = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000034">Deprecated</a></b></dt><dd>Ignored. <span class="tt">TripletSeeder::createSeedsFromGroups</span> requires groups sorted by radius. </dd></dl>
 
 </div>
 </div>

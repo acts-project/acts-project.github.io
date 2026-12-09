@@ -73,6 +73,8 @@ var NAVTREEINDEX11 =
 "class_acts_1_1_doublet_seed_finder.html#a727576362e4c653c61df06c0afa895b8":[8,0,0,136,6],
 "class_acts_1_1_doublet_seed_finder.html#a747e4b16fa50d4b104ede9300bb2702c":[6,0,0,130,4],
 "class_acts_1_1_doublet_seed_finder.html#a747e4b16fa50d4b104ede9300bb2702c":[8,0,0,136,4],
+"class_acts_1_1_doublet_seed_finder.html#a8571d9d67a598f774c07d54f9704090a":[6,0,0,130,7],
+"class_acts_1_1_doublet_seed_finder.html#a8571d9d67a598f774c07d54f9704090a":[8,0,0,136,7],
 "class_acts_1_1_doublet_seed_finder.html#a968891077bcade98e5dc1505dc735eb8":[6,0,0,130,3],
 "class_acts_1_1_doublet_seed_finder.html#a968891077bcade98e5dc1505dc735eb8":[8,0,0,136,3],
 "class_acts_1_1_doublets_for_middle_sp.html":[6,0,0,131],
@@ -247,7 +249,5 @@ var NAVTREEINDEX11 =
 "class_acts_1_1_eigen_stepper.html#afd6efefeea706345e2fee52646c14e37":[8,0,0,140,6],
 "class_acts_1_1_element_fraction.html":[5,3,2,4],
 "class_acts_1_1_element_fraction.html#a328b2aa4ec1cf509a2a377e29f2c35a4":[5,3,2,4,1],
-"class_acts_1_1_element_fraction.html#a40be03b373819661a3e837b17493f7b2":[5,3,2,4,7],
-"class_acts_1_1_element_fraction.html#a50188937733c142dfc715ab94ec6153b":[5,3,2,4,4],
-"class_acts_1_1_element_fraction.html#a6557d23c933ecef99e18592e78638510":[5,3,2,4,2]
+"class_acts_1_1_element_fraction.html#a40be03b373819661a3e837b17493f7b2":[5,3,2,4,7]
 };

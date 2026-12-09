@@ -1,5 +1,11 @@
 var NAVTREEINDEX73 =
 {
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a17bd47cce19378680b53e54964a2c4bc":[8,0,0,167,2,2],
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a288dfb72d29d677a9db42681e00dac00":[6,0,0,161,2,1],
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a288dfb72d29d677a9db42681e00dac00":[8,0,0,167,2,1],
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2d65b45f8eddd3ab11dc684ca683c799":[6,0,0,161,2,0],
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2d65b45f8eddd3ab11dc684ca683c799":[8,0,0,167,2,0],
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2fb774b611dbe56a370d85ad65eac0e2":[6,0,0,161,2,14],
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2fb774b611dbe56a370d85ad65eac0e2":[8,0,0,167,2,14],
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a45faa7e23b55321fa1111bbfbf602b50":[6,0,0,161,2,15],
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a45faa7e23b55321fa1111bbfbf602b50":[8,0,0,167,2,15],
@@ -243,11 +249,5 @@ var NAVTREEINDEX73 =
 "struct_acts_1_1_gsf_options.html#ab1f4fdb6cf96b33857e0e070c8156512":[5,13,15,11],
 "struct_acts_1_1_gsf_options.html#ab40e2071c2a5686d979208cc5a92a912":[5,13,15,9],
 "struct_acts_1_1_gsf_options.html#ae78fe7859ab94acac17312823dd57621":[5,13,15,10],
-"struct_acts_1_1_gsf_options.html#aeee4d872e28d82703ebbc93c5904ffa0":[5,13,15,1],
-"struct_acts_1_1_gsf_options.html#aef2b39b4e7d66946c5b5fb5ab065f50b":[5,13,15,14],
-"struct_acts_1_1_helical_track_linearizer_1_1_config.html":[6,0,0,185,0],
-"struct_acts_1_1_helical_track_linearizer_1_1_config.html":[8,0,0,191,0],
-"struct_acts_1_1_helical_track_linearizer_1_1_config.html#abac8f80305e9de5fe1fcdd064173f40e":[6,0,0,185,0,1],
-"struct_acts_1_1_helical_track_linearizer_1_1_config.html#abac8f80305e9de5fe1fcdd064173f40e":[8,0,0,191,0,1],
-"struct_acts_1_1_helical_track_linearizer_1_1_config.html#af9504a3bd9806993436d9e0467071de4":[6,0,0,185,0,0]
+"struct_acts_1_1_gsf_options.html#aeee4d872e28d82703ebbc93c5904ffa0":[5,13,15,1]
 };

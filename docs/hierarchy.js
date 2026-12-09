@@ -926,6 +926,7 @@ var hierarchy =
     [ "Acts::Transform3JsonConverter::Options", "struct_acts_1_1_transform3_json_converter_1_1_options.html", null ],
     [ "Acts::TripletSeeder", "class_acts_1_1_triplet_seeder.html", null ],
     [ "Acts::TripletSeeder::Cache", "struct_acts_1_1_triplet_seeder_1_1_cache.html", null ],
+    [ "Acts::TripletSeeder::Config", "struct_acts_1_1_triplet_seeder_1_1_config.html", null ],
     [ "Acts::TripletSeedFinder", "class_acts_1_1_triplet_seed_finder.html", null ],
     [ "Acts::TripletSeedFinder::Config", "struct_acts_1_1_triplet_seed_finder_1_1_config.html", [
       [ "Acts::TripletSeedFinder::DerivedConfig", "struct_acts_1_1_triplet_seed_finder_1_1_derived_config.html", null ]

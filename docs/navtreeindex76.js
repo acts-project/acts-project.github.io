@@ -1,5 +1,11 @@
 var NAVTREEINDEX76 =
 {
+"struct_acts_1_1_material_interactor.html#ae1abe931d5e0037c3cbb3c45c5817648":[8,0,0,276,0],
+"struct_acts_1_1_material_interactor.html#ae271ff25d664f9ca8dc38504943de9cc":[6,0,0,270,1],
+"struct_acts_1_1_material_interactor.html#ae271ff25d664f9ca8dc38504943de9cc":[8,0,0,276,1],
+"struct_acts_1_1_material_mapper_1_1_config.html":[5,3,2,0,7,0],
+"struct_acts_1_1_material_mapper_1_1_config.html#a8faaafc7224e9d3414d3332b526092e6":[5,3,2,0,7,0,0],
+"struct_acts_1_1_material_mapper_1_1_config.html#abeef6b9b5023b6c958231b4713b9e8a7":[5,3,2,0,7,0,2],
 "struct_acts_1_1_material_mapper_1_1_config.html#acabad866ef5cb8b45d7fa0fabc92f019":[5,3,2,0,7,0,1],
 "struct_acts_1_1_material_mapper_1_1_options.html":[5,3,2,0,7,1],
 "struct_acts_1_1_material_mapper_1_1_options.html#a90ae8885880c8b835300deceb21b157b":[5,3,2,0,7,1,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX76 =
 "struct_acts_1_1_navigator_1_1_state.html#aff2ba4d340bf00989a86e0d82354cdfd":[8,0,0,309,2,21],
 "struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html":[6,0,0,303,2,0],
 "struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html":[8,0,0,309,2,0],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a37bf69558cd74902bad4a94241728b69":[6,0,0,303,2,0,1],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a37bf69558cd74902bad4a94241728b69":[8,0,0,309,2,0,1],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a88a834c31ab6c015b9046d61701ee35f":[6,0,0,303,2,0,2],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a88a834c31ab6c015b9046d61701ee35f":[8,0,0,309,2,0,2],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#acf4bf6ade7d5889b4e0a28c40437de6f":[6,0,0,303,2,0,0],
-"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#acf4bf6ade7d5889b4e0a28c40437de6f":[8,0,0,309,2,0,0],
-"struct_acts_1_1_navigator_initialize_arguments.html":[6,0,0,304]
+"struct_acts_1_1_navigator_1_1_state_1_1_resolved_extended_surface.html#a37bf69558cd74902bad4a94241728b69":[6,0,0,303,2,0,1]
 };

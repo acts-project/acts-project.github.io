@@ -68,7 +68,7 @@ var sectionId = 'dynsection-1';
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="struct_acts_1_1_doublet_seed_finder_1_1_config.html" target="_top" xlink:title="Collection of configuration parameters for the doublet seed finder.">
+<g id="a_Node000002"><a xlink:href="struct_acts_1_1_doublet_seed_finder_1_1_config.html" target="_top" xlink:title="Collection of configuration parameters for the doublet seed finder: the doublet cuts and steering swi...">
 <polygon fill="white" stroke="#666666" points="822.75,-75.25 687.5,-75.25 687.5,-41.75 822.75,-41.75 822.75,-75.25"/>
 <text xml:space="preserve" text-anchor="start" x="695.5" y="-61.75" font-family="Helvetica,sans-Serif" font-size="10.00">Acts::DoubletSeedFinder</text>
 <text xml:space="preserve" text-anchor="middle" x="755.12" y="-49" font-family="Helvetica,sans-Serif" font-size="10.00">::Config</text>

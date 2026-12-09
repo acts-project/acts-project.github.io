@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"struct_acts_1_1_experimental_1_1_scattering_properties.html#ae2e40bad69374ec2a4d993e6a959c4c2":[5,13,10,2],
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html":[6,0,0,1,63,0],
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html":[8,0,0,3,63,0],
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[6,0,0,1,63,0,15],
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[8,0,0,3,63,0,15],
+"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[6,0,0,1,63,0,4],
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[8,0,0,3,63,0,4],
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a3afd521b4d1559675950b7cac149e395":[6,0,0,1,63,0,11],
 "struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a3afd521b4d1559675950b7cac149e395":[8,0,0,3,63,0,11],
@@ -243,11 +249,5 @@ var NAVTREEINDEX72 =
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html":[8,0,0,167,2],
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a040dd25ca1563ddc40a5a4c23af75d4b":[6,0,0,161,2,8],
 "struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a040dd25ca1563ddc40a5a4c23af75d4b":[8,0,0,167,2,8],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a17bd47cce19378680b53e54964a2c4bc":[6,0,0,161,2,2],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a17bd47cce19378680b53e54964a2c4bc":[8,0,0,167,2,2],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a288dfb72d29d677a9db42681e00dac00":[6,0,0,161,2,1],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a288dfb72d29d677a9db42681e00dac00":[8,0,0,167,2,1],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2d65b45f8eddd3ab11dc684ca683c799":[6,0,0,161,2,0],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2d65b45f8eddd3ab11dc684ca683c799":[8,0,0,167,2,0],
-"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a2fb774b611dbe56a370d85ad65eac0e2":[6,0,0,161,2,14]
+"struct_acts_1_1_generic_runge_kutta_stepper_1_1_state.html#a17bd47cce19378680b53e54964a2c4bc":[6,0,0,161,2,2]
 };

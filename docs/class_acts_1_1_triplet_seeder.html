@@ -135,11 +135,17 @@ $(function(){initNavTree('class_acts_1_1_triplet_seeder.html','','class_acts_1_1
 Classes</h2></td></tr>
 <tr class="memitem:Cache" id="r_Cache"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_triplet_seeder_1_1_cache.html">Cache</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache for storing intermediate results during triplet seeding to avoid reallocation.  <a href="struct_acts_1_1_triplet_seeder_1_1_cache.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Config" id="r_Config"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_acts_1_1_triplet_seeder_1_1_config.html">Config</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration of the triplet seeder.  <a href="struct_acts_1_1_triplet_seeder_1_1_config.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a7b48c855b5d0a6823306ac13c2201c17" id="r_a7b48c855b5d0a6823306ac13c2201c17"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b48c855b5d0a6823306ac13c2201c17">TripletSeeder</a> (const <a class="el" href="struct_acts_1_1_triplet_seeder_1_1_config.html">Config</a> &amp;<a class="el" href="#ae3289cd510e5b2bd0de101375acf0825">config</a>, std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt; logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;TripletSeeder&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>))</td></tr>
+<tr class="memdesc:a7b48c855b5d0a6823306ac13c2201c17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a TripletSeeder with a configuration and optional logger.  <br /></td></tr>
 <tr class="memitem:a0ca7acca66624dde499d7ce0d0e2564d" id="r_a0ca7acca66624dde499d7ce0d0e2564d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ca7acca66624dde499d7ce0d0e2564d">TripletSeeder</a> (std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt; logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;TripletSeeder&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>))</td></tr>
 <tr class="memdesc:a0ca7acca66624dde499d7ce0d0e2564d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a TripletSeeder with optional logger.  <br /></td></tr>
+<tr class="memitem:ae3289cd510e5b2bd0de101375acf0825" id="r_ae3289cd510e5b2bd0de101375acf0825"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_triplet_seeder_1_1_config.html">Config</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3289cd510e5b2bd0de101375acf0825">config</a> () const</td></tr>
+<tr class="memdesc:ae3289cd510e5b2bd0de101375acf0825"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the configuration of the seeder.  <br /></td></tr>
 <tr class="memitem:ae2d6ab7d3f43cd6d1265e417a00db7a4" id="r_ae2d6ab7d3f43cd6d1265e417a00db7a4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2d6ab7d3f43cd6d1265e417a00db7a4">createSeedsFromGroup</a> (<a class="el" href="struct_acts_1_1_triplet_seeder_1_1_cache.html">Cache</a> &amp;cache, const <a class="el" href="class_acts_1_1_doublet_seed_finder.html">DoubletSeedFinder</a> &amp;bottomFinder, const <a class="el" href="class_acts_1_1_doublet_seed_finder.html">DoubletSeedFinder</a> &amp;topFinder, const <a class="el" href="class_acts_1_1_triplet_seed_finder.html">TripletSeedFinder</a> &amp;tripletFinder, const <a class="el" href="class_acts_1_1_i_triplet_seed_filter.html">ITripletSeedFilter</a> &amp;filter, const <a class="el" href="class_acts_1_1_space_point_container.html">SpacePointContainer</a> &amp;spacePoints, <a class="el" href="class_acts_1_1_space_point_container.html#a55c6e3fb83a21d16f9e56110eef765ad">SpacePointContainer::ConstSubset</a> bottomSps, const <a class="el" href="namespace_acts.html#a0b5d5289a17774b538065a6588000743">ConstSpacePointProxy</a> &amp;middleSp, <a class="el" href="class_acts_1_1_space_point_container.html#a55c6e3fb83a21d16f9e56110eef765ad">SpacePointContainer::ConstSubset</a> topSps, <a class="el" href="class_acts_1_1_seed_container.html">SeedContainer</a> &amp;outputSeeds) const</td></tr>
 <tr class="memdesc:ae2d6ab7d3f43cd6d1265e417a00db7a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create all possible seeds from bottom, middle, and top space points.  <br /></td></tr>
 <tr class="memitem:a4d970ae8e09fe62ef6514ee6fd847edc" id="r_a4d970ae8e09fe62ef6514ee6fd847edc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d970ae8e09fe62ef6514ee6fd847edc">createSeedsFromGroups</a> (<a class="el" href="struct_acts_1_1_triplet_seeder_1_1_cache.html">Cache</a> &amp;cache, const <a class="el" href="class_acts_1_1_doublet_seed_finder.html">DoubletSeedFinder</a> &amp;bottomFinder, const <a class="el" href="class_acts_1_1_doublet_seed_finder.html">DoubletSeedFinder</a> &amp;topFinder, const <a class="el" href="class_acts_1_1_triplet_seed_finder.html">TripletSeedFinder</a> &amp;tripletFinder, const <a class="el" href="class_acts_1_1_i_triplet_seed_filter.html">ITripletSeedFilter</a> &amp;filter, const <a class="el" href="class_acts_1_1_space_point_container.html">SpacePointContainer</a> &amp;spacePoints, std::span&lt; const <a class="el" href="class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a">SpacePointContainer::ConstRange</a> &gt; bottomSpGroups, const <a class="el" href="class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a">SpacePointContainer::ConstRange</a> &amp;middleSpGroup, std::span&lt; const <a class="el" href="class_acts_1_1_space_point_container.html#a21b656f41ff5458b961350dcad0f122a">SpacePointContainer::ConstRange</a> &gt; topSpGroups, const std::pair&lt; float, float &gt; &amp;radiusRangeForMiddle, <a class="el" href="class_acts_1_1_seed_container.html">SeedContainer</a> &amp;outputSeeds) const</td></tr>
@@ -149,7 +155,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><p>Full triplet seeder which depends on a doublet and triplet seed finder, and a triplet seed filter. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0ca7acca66624dde499d7ce0d0e2564d" name="a0ca7acca66624dde499d7ce0d0e2564d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ca7acca66624dde499d7ce0d0e2564d">&#9670;&#160;</a></span>TripletSeeder()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ca7acca66624dde499d7ce0d0e2564d">&#9670;&#160;</a></span>TripletSeeder() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -181,7 +187,65 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a7b48c855b5d0a6823306ac13c2201c17" name="a7b48c855b5d0a6823306ac13c2201c17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b48c855b5d0a6823306ac13c2201c17">&#9670;&#160;</a></span>TripletSeeder() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Acts::TripletSeeder::TripletSeeder </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_acts_1_1_triplet_seeder_1_1_config.html">Config</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Logger</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>logger</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">getDefaultLogger</a>(&quot;TripletSeeder&quot;,&#160;<a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Logging::Level::INFO</a>)</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct a TripletSeeder with a configuration and optional logger. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">config</td><td>Configuration of the seeder </td></tr>
+    <tr><td class="paramname">logger</td><td>Logger instance for debug output (defaults to INFO level) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ae3289cd510e5b2bd0de101375acf0825" name="ae3289cd510e5b2bd0de101375acf0825"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3289cd510e5b2bd0de101375acf0825">&#9670;&#160;</a></span>config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_acts_1_1_triplet_seeder_1_1_config.html">Config</a> &amp; Acts::TripletSeeder::config </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the configuration of the seeder. </p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to the configuration object </dd></dl>
+
+</div>
+</div>
 <a id="ae2d6ab7d3f43cd6d1265e417a00db7a4" name="ae2d6ab7d3f43cd6d1265e417a00db7a4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae2d6ab7d3f43cd6d1265e417a00db7a4">&#9670;&#160;</a></span>createSeedsFromGroup()</h2>
 
@@ -325,6 +389,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Create all possible seeds from bottom, middle, and top space points. </p>
+<p>All groups must be sorted by radius.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cache</td><td>Cache object to store intermediate results </td></tr>

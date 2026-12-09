@@ -152,7 +152,7 @@ var searchData=
   ['trimtrack_149',['trimTrack',['../namespace_acts.html#a6e6d2189fe95760f3a86d6ebe3b9c4c5',1,'Acts']]],
   ['trimtrackback_150',['trimTrackBack',['../namespace_acts.html#a324f2413eb01813d83b0e41bddf41e0a',1,'Acts']]],
   ['trimtrackfront_151',['trimTrackFront',['../namespace_acts.html#ad010dd74247d5542680768a03ce1fd08',1,'Acts']]],
-  ['tripletseeder_152',['TripletSeeder',['../class_acts_1_1_triplet_seeder.html#a0ca7acca66624dde499d7ce0d0e2564d',1,'Acts::TripletSeeder']]],
+  ['tripletseeder_152',['TripletSeeder',['../class_acts_1_1_triplet_seeder.html#a0ca7acca66624dde499d7ce0d0e2564d',1,'Acts::TripletSeeder::TripletSeeder(std::unique_ptr&lt; const Logger &gt; logger=getDefaultLogger(&quot;TripletSeeder&quot;, Logging::Level::INFO))'],['../class_acts_1_1_triplet_seeder.html#a7b48c855b5d0a6823306ac13c2201c17',1,'Acts::TripletSeeder::TripletSeeder(const Config &amp;config, std::unique_ptr&lt; const Logger &gt; logger=getDefaultLogger(&quot;TripletSeeder&quot;, Logging::Level::INFO))']]],
   ['trivialportallink_153',['TrivialPortalLink',['../class_acts_1_1_trivial_portal_link.html#a464c69d14e0e55e5f7743f6e0c0fd794',1,'Acts::TrivialPortalLink']]],
   ['trust_5flevel_154',['trust_level',['../classdetray_1_1navigation_1_1base__state.html#aca43bbd95cb43380186279745d3ea468',1,'detray::navigation::base_state::trust_level() const -&gt; navigation::trust_level'],['../classdetray_1_1navigation_1_1base__state.html#aee2b7d716a4a4a8c0cbe80bda95885e5',1,'detray::navigation::base_state::trust_level(navigation::trust_level t)']]],
   ['truthgraphmetricshook_155',['TruthGraphMetricsHook',['../class_acts_plugins_1_1_truth_graph_metrics_hook.html#a6bcaaf946f9053c54f8599d1f44268db',1,'ActsPlugins::TruthGraphMetricsHook']]],

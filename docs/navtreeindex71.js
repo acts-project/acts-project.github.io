@@ -1,5 +1,11 @@
 var NAVTREEINDEX71 =
 {
+"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[8,0,0,3,32,0],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[6,0,0,1,35],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[8,0,0,3,35],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a07f091cecc59eefaeadb831b99ce3b86":[6,0,0,1,35,0],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a07f091cecc59eefaeadb831b99ce3b86":[8,0,0,3,35,0],
+"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a275c67c735e8fcf09101b809ff37f4b5":[6,0,0,1,35,3],
 "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a275c67c735e8fcf09101b809ff37f4b5":[8,0,0,3,35,3],
 "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a5bef8e9fc1d7c68fcbdf2e0373e01966":[6,0,0,1,35,1],
 "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a5bef8e9fc1d7c68fcbdf2e0373e01966":[8,0,0,3,35,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX71 =
 "struct_acts_1_1_experimental_1_1_scattering_properties.html#a274350757314c6773ae659910e767239":[5,13,10,3],
 "struct_acts_1_1_experimental_1_1_scattering_properties.html#a2bebe68bd02a62f7689ebd477c511a74":[5,13,10,0],
 "struct_acts_1_1_experimental_1_1_scattering_properties.html#a7d14107e03a8a5f6441eb8a1e7f9db3d":[5,13,10,4],
-"struct_acts_1_1_experimental_1_1_scattering_properties.html#aae5250d2a8772a2cf2f4a37bb2a8b415":[5,13,10,1],
-"struct_acts_1_1_experimental_1_1_scattering_properties.html#ae2e40bad69374ec2a4d993e6a959c4c2":[5,13,10,2],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html":[6,0,0,1,63,0],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html":[8,0,0,3,63,0],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[6,0,0,1,63,0,15],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a04b0e2e59d1a0e1e2a0fe42c0acb03b2":[8,0,0,3,63,0,15],
-"struct_acts_1_1_experimental_1_1_spherical_space_point_grid_1_1_config.html#a24d19a1426d27ab7b62481595e29edf2":[6,0,0,1,63,0,4]
+"struct_acts_1_1_experimental_1_1_scattering_properties.html#aae5250d2a8772a2cf2f4a37bb2a8b415":[5,13,10,1]
 };

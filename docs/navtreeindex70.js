@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"struct_acts_1_1_experimental_1_1_cylindrical_space_point_k_d_tree_1_1_options.html#af9298a02958db9233b90de7b6df3e7a3":[8,0,0,3,12,1,1],
+"struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html":[6,0,0,1,14],
+"struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html":[8,0,0,3,14],
+"struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#a789b7553c2f834729b3a4aa1494cc715":[6,0,0,1,14,2],
+"struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#a789b7553c2f834729b3a4aa1494cc715":[8,0,0,3,14,2],
+"struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#a8e485c93ece243b1ea6ecf0599cb68a8":[6,0,0,1,14,3],
 "struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#a8e485c93ece243b1ea6ecf0599cb68a8":[8,0,0,3,14,3],
 "struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#aae6330f949e2c2049e61b3a388c5b472":[6,0,0,1,14,4],
 "struct_acts_1_1_experimental_1_1_delta_bound_parameter_variation_generator.html#aae6330f949e2c2049e61b3a388c5b472":[8,0,0,3,14,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX70 =
 "struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a3005d104013a3e8efe202852341668e4":[8,0,0,3,32,2],
 "struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a319c9918b6fb8b032b1861b7b20d00e9":[6,0,0,1,32,1],
 "struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a319c9918b6fb8b032b1861b7b20d00e9":[8,0,0,3,32,1],
-"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[6,0,0,1,32,0],
-"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[8,0,0,3,32,0],
-"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[6,0,0,1,35],
-"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html":[8,0,0,3,35],
-"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a07f091cecc59eefaeadb831b99ce3b86":[6,0,0,1,35,0],
-"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a07f091cecc59eefaeadb831b99ce3b86":[8,0,0,3,35,0],
-"struct_acts_1_1_experimental_1_1_gbts_seed_fit.html#a275c67c735e8fcf09101b809ff37f4b5":[6,0,0,1,35,3]
+"struct_acts_1_1_experimental_1_1_gbts_layer_info.html#a364babf4d62434c01bb7a3662bfcad72":[6,0,0,1,32,0]
 };

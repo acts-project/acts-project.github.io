@@ -1,5 +1,11 @@
 var NAVTREEINDEX47 =
 {
+"class_acts_plugins_1_1_torch_edge_classifier.html#a8a0560ac52421a117186a5dac7a410d1":[5,10,6,18,2],
+"class_acts_plugins_1_1_torch_edge_classifier.html#aadbe2160cfed5c94ce12a1838a450d80":[5,10,6,18,1],
+"class_acts_plugins_1_1_torch_metric_learning.html":[5,10,6,19],
+"class_acts_plugins_1_1_torch_metric_learning.html#a5d0a9ba7b1cddd5711279ad787491681":[5,10,6,19,2],
+"class_acts_plugins_1_1_torch_metric_learning.html#a89e71121daa7d47bfc129ee900454400":[5,10,6,19,3],
+"class_acts_plugins_1_1_torch_metric_learning.html#acc50946b4d0fae4a37cdd05b1c663122":[5,10,6,19,1],
 "class_acts_plugins_1_1_track_building_base.html":[5,10,6,20],
 "class_acts_plugins_1_1_track_building_base.html#a6cb188acd0eb9341dca9a6c3441965d3":[5,10,6,20,0],
 "class_acts_plugins_1_1_truth_graph_metrics_hook.html":[5,10,6,21],
@@ -243,11 +249,5 @@ var NAVTREEINDEX47 =
 "classdetray_1_1bins_1_1static__array.html":[8,0,3,3,2],
 "classdetray_1_1bins_1_1static__array.html#a04354e2268a857ad9a38e52148101428":[8,0,3,3,2,4],
 "classdetray_1_1bins_1_1static__array.html#a2d4efde7a382f11fdaf48ece3a8966ec":[8,0,3,3,2,8],
-"classdetray_1_1bins_1_1static__array.html#a40776022c98ec39f657176619b580e31":[8,0,3,3,2,5],
-"classdetray_1_1bins_1_1static__array.html#a49af1c30f7b61ecb512d4713c4271af4":[8,0,3,3,2,10],
-"classdetray_1_1bins_1_1static__array.html#a5b89c4974226c0fb13cc6d307150e7cf":[8,0,3,3,2,7],
-"classdetray_1_1bins_1_1static__array.html#a6016978cab830934cb042eb5e1fdf9e6":[8,0,3,3,2,12],
-"classdetray_1_1bins_1_1static__array.html#a863cc15bd4abeba7430c877f575f5a03":[8,0,3,3,2,11],
-"classdetray_1_1bins_1_1static__array.html#a876f852de37079247c7829f63cd0984f":[8,0,3,3,2,0],
-"classdetray_1_1bins_1_1static__array.html#a9d81f87abe2c91e8a4c2b78c8443fe8e":[8,0,3,3,2,6]
+"classdetray_1_1bins_1_1static__array.html#a40776022c98ec39f657176619b580e31":[8,0,3,3,2,5]
 };
