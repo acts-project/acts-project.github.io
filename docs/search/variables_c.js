@@ -75,10 +75,12 @@ var searchData=
   ['log10e_72',['log10e',['../structdetray_1_1constant.html#a118400c376ded304dd614d049243b79d',1,'detray::constant']]],
   ['log2e_73',['log2e',['../structdetray_1_1constant.html#a25301c8a9f31bb3fb160a46188314cfd',1,'detray::constant']]],
   ['logger_74',['logger',['../struct_acts_1_1_ckf_track_state_creator_base_1_1_state.html#acf937c1127f1476fe7e3ceaae051852c',1,'Acts::CkfTrackStateCreatorBase::State::logger'],['../struct_acts_fatras_1_1_single_particle_simulation.html#a45c6caf690469fbfc41946180d66ca28',1,'ActsFatras::SingleParticleSimulation::logger']]],
-  ['lookuponlayer_75',['lookupOnLayer',['../struct_acts_plugins_1_1_detray_surface_grid_config.html#ab66f77f81b52d4cad0d7bdc62dae80ee',1,'ActsPlugins::DetraySurfaceGridConfig']]],
-  ['lower_76',['lower',['../structdetray_1_1detail_1_1extent2_d.html#a3ab4ba2f70512c643b5e45f9a7df3a90',1,'detray::detail::extent2D']]],
-  ['lower_5fz_77',['lower_z',['../structdetray_1_1cylinder__portal__generator_1_1boundaries.html#ab053af92500603e0058af107ce361ac5',1,'detray::cylinder_portal_generator::boundaries']]],
-  ['lowerbound_78',['lowerBound',['../struct_acts_1_1_gaussian_track_density_1_1_track_entry.html#aeb77e3c7f438ebdc480b127b578c0d03',1,'Acts::GaussianTrackDensity::TrackEntry']]],
-  ['lu_79',['lu',['../structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html#aa9d912a2a83d95a6367851ee41d32d22',1,'detray::algebra::generic::matrix::decomposition::partial_pivot_lud::lud']]],
-  ['luminousregion_80',['luminousRegion',['../struct_acts_1_1_projected_reference_generator.html#a579032a66ff1b8d8d959c123d7439c77',1,'Acts::ProjectedReferenceGenerator']]]
+  ['longitudinal_75',['longitudinal',['../struct_acts_1_1_experimental_1_1_space_point_kalman_filter_1_1_state.html#a7bee34db2d5b9fc5d84438b38b606338',1,'Acts::Experimental::SpacePointKalmanFilter::State']]],
+  ['longitudinalcov_76',['longitudinalCov',['../struct_acts_1_1_experimental_1_1_space_point_kalman_filter_1_1_state.html#a13a072dcb8e50c58794614d14a9c9665',1,'Acts::Experimental::SpacePointKalmanFilter::State']]],
+  ['lookuponlayer_77',['lookupOnLayer',['../struct_acts_plugins_1_1_detray_surface_grid_config.html#ab66f77f81b52d4cad0d7bdc62dae80ee',1,'ActsPlugins::DetraySurfaceGridConfig']]],
+  ['lower_78',['lower',['../structdetray_1_1detail_1_1extent2_d.html#a3ab4ba2f70512c643b5e45f9a7df3a90',1,'detray::detail::extent2D']]],
+  ['lower_5fz_79',['lower_z',['../structdetray_1_1cylinder__portal__generator_1_1boundaries.html#ab053af92500603e0058af107ce361ac5',1,'detray::cylinder_portal_generator::boundaries']]],
+  ['lowerbound_80',['lowerBound',['../struct_acts_1_1_gaussian_track_density_1_1_track_entry.html#aeb77e3c7f438ebdc480b127b578c0d03',1,'Acts::GaussianTrackDensity::TrackEntry']]],
+  ['lu_81',['lu',['../structdetray_1_1algebra_1_1generic_1_1matrix_1_1decomposition_1_1partial__pivot__lud_1_1lud.html#aa9d912a2a83d95a6367851ee41d32d22',1,'detray::algebra::generic::matrix::decomposition::partial_pivot_lud::lud']]],
+  ['luminousregion_82',['luminousRegion',['../struct_acts_1_1_projected_reference_generator.html#a579032a66ff1b8d8d959c123d7439c77',1,'Acts::ProjectedReferenceGenerator']]]
 ];

@@ -11,11 +11,11 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="classdetray_1_1external__surface.html" target="_top" xlink:title="Surface descriptor used for geometry supplied outside the detector store.">
-<polygon fill="white" stroke="#666666" points="164.5,-46.25 0,-46.25 0,0 164.5,0 164.5,-46.25"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-32.75" font-family="Helvetica,sans-Serif" font-size="10.00">detray::external_surface</text>
-<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; algebra_t, shape_t, material</text>
-<text xml:space="preserve" text-anchor="middle" x="82.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_t, nav_link_t &gt;</text>
+<g id="a_Node000000"><a xlink:href="classdetray_1_1detector__builder.html" target="_top" xlink:title="Provides functionality to build a detray detector volume by volume.">
+<polygon fill="white" stroke="#666666" points="165.25,-46.25 0,-46.25 0,0 165.25,0 165.25,-46.25"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-32.75" font-family="Helvetica,sans-Serif" font-size="10.00">detray::detector_builder</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; metadata_t, volume_builder</text>
+<text xml:space="preserve" text-anchor="middle" x="82.62" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_t, volume_data_t &gt;</text>
 </a>
 </g>
 </g>

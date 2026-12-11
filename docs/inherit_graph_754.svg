@@ -11,10 +11,10 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="struct_acts_plugins_1_1_t_geo_blueprint_builder_backend_1_1_node_context.html" target="_top" xlink:title="Context for one node in the TGeo hierarchy.">
-<polygon fill="white" stroke="#666666" points="161.5,-33.5 0,-33.5 0,0 161.5,0 161.5,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">ActsPlugins::TGeoBlueprint</text>
-<text xml:space="preserve" text-anchor="middle" x="80.75" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">BuilderBackend::NodeContext</text>
+<g id="a_Node000000"><a xlink:href="struct_acts_plugins_1_1_svg_1_1_tracking_geometry_projections_1_1_options.html" target="_top" xlink:title="Options for tracking geometry projections.">
+<polygon fill="white" stroke="#666666" points="162.25,-33.5 0,-33.5 0,0 162.25,0 162.25,-33.5"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">ActsPlugins::Svg::Tracking</text>
+<text xml:space="preserve" text-anchor="middle" x="81.12" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">GeometryProjections::Options</text>
 </a>
 </g>
 </g>
