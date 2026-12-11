@@ -703,546 +703,555 @@ $(function(){initNavTree('_combinatorial_kalman_filter_8hpp_source.html','','');
 <div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
 <div class="line"><a id="l00726" name="l00726"></a><span class="lineno">  726</span>    }</div>
 <div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span></div>
-<div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
-<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>    Result&lt;void&gt; processNewTrackStates(</div>
-<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>        propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>        <span class="keyword">const</span> CkfTypes::BranchVector&lt;TrackIndexType&gt;&amp; newTrackStateList,</div>
-<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>        <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>      TrackProxy currentBranch = *result.currentBranch;</div>
-<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span> </div>
-<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>      <span class="comment">// The current branch comes last, since the forks copy it and since the</span></div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>      <span class="comment">// multi-component stepper continues with the last updated state</span></div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>      <span class="keywordflow">for</span> (std::size_t i = newTrackStateList.size() - 1; i &gt; 0; --i) {</div>
-<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>        TrackProxy fork = currentBranch.container().makeTrack();</div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>        fork.copyFromShallow(currentBranch);</div>
-<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>        fork.tipIndex() = newTrackStateList[i];</div>
-<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span> </div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>        <span class="keyword">const</span> Result&lt;void&gt; updateRes = updateBranch(state, stepper, fork);</div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>        <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>          <span class="keywordflow">return</span> updateRes.error();</div>
-<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>        }</div>
-<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>        result.pendingBranches.push_back(fork);</div>
-<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>      }</div>
-<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span> </div>
-<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>      currentBranch.tipIndex() = newTrackStateList.front();</div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>      <span class="keywordflow">return</span> updateBranch(state, stepper, currentBranch);</div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>    }</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span></div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
-<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>    Result&lt;void&gt; updateBranch(propagator_state_t&amp; state,</div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>                              <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>                              TrackProxy&amp; branch)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>      <span class="keyword">using </span>PM = <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a>;</div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span> </div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>      <span class="keyword">auto</span> trackState = branch.outermostTrackState();</div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>      TrackStateTypeMap typeFlags = trackState.typeFlags();</div>
-<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span> </div>
-<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>      <span class="keywordflow">if</span> (typeFlags.isOutlier()) {</div>
-<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>        <span class="comment">// No Kalman update for outlier</span></div>
-<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>        <span class="comment">// Set the filtered parameter index to be the same with predicted</span></div>
-<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>        <span class="comment">// parameter</span></div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>        trackState.shareFrom(PM::Predicted, PM::Filtered);</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>        <span class="comment">// Increment number of outliers</span></div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>        branch.nOutliers()++;</div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>      } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (typeFlags.isMeasurement()) {</div>
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>        <span class="comment">// Allocate the filtered parameters right before they are written</span></div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>        trackState.addComponents(PM::Filtered);</div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>        <span class="comment">// Kalman update</span></div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>        <span class="keyword">const</span> <span class="keyword">auto</span> updateRes = kalmanUpdate(state, stepper, trackState);</div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>        <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>          <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Update step failed: &quot;</span> &lt;&lt; updateRes.error().message());</div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>          <span class="keywordflow">return</span> updateRes.error();</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>        }</div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>        <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Appended measurement track state with tip = &quot;</span></div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>                     &lt;&lt; branch.tipIndex());</div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>        <span class="comment">// Increment number of measurements</span></div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>        branch.nMeasurements()++;</div>
-<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>        branch.nDoF() += trackState.calibratedSize();</div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>        branch.chi2() += trackState.chi2();</div>
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>        <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Track state &quot;</span> &lt;&lt; trackState.index() &lt;&lt; <span class="stringliteral">&quot; with flags &quot;</span></div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>                                  &lt;&lt; typeFlags</div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>                                  &lt;&lt; <span class="stringliteral">&quot; is neither a measurement nor an &quot;</span></div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>                                     <span class="stringliteral">&quot;outlier&quot;</span>);</div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="group__errors.html#gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c">CombinatorialKalmanFilterError::UnsupportedTrackState</a>;</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>      }</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span> </div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    }</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span></div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>    <a class="code hl_typedef" href="namespace_acts.html#ab10f01c2759ff4e801d804fdf1a91199">TrackIndexType</a> addNonSourcelinkState(<a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a> stateMask,</div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>                                         <span class="keyword">const</span> BoundState&amp; boundState,</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>                                         <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result, <span class="keywordtype">bool</span> isSensitive,</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>                                         <span class="keywordtype">bool</span> expectMeasurements,</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>                                         <a class="code hl_typedef" href="namespace_acts.html#ab10f01c2759ff4e801d804fdf1a91199">TrackIndexType</a> prevTip)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>      <span class="keyword">using </span>PM = <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a>;</div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span> </div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>      <span class="comment">// Add a track state</span></div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>      <span class="keyword">auto</span> trackStateProxy =</div>
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>          result.trackStates-&gt;makeTrackState(stateMask, prevTip);</div>
-<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>      <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Create &quot;</span></div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                   &lt;&lt; (isSensitive</div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>                           ? (expectMeasurements ? <span class="stringliteral">&quot;Hole&quot;</span></div>
-<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>                                                 : <span class="stringliteral">&quot;noMeasurementExpected&quot;</span>)</div>
-<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>                           : <span class="stringliteral">&quot;Material&quot;</span>)</div>
-<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>                   &lt;&lt; <span class="stringliteral">&quot; output track state #&quot;</span> &lt;&lt; trackStateProxy.index()</div>
-<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span>                   &lt;&lt; <span class="stringliteral">&quot; with mask: &quot;</span> &lt;&lt; stateMask);</div>
-<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span> </div>
-<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>      <span class="comment">// Fill the track state</span></div>
-<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>      trackStateProxy.predicted() = boundState.parameters.parameters();</div>
-<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>      trackStateProxy.predictedCovariance() =</div>
-<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>          boundState.parameters.covariance().value();</div>
-<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>      trackStateProxy.jacobian() = boundState.jacobian;</div>
-<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>      trackStateProxy.pathLength() = boundState.pathLength;</div>
-<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>      <span class="comment">// Set the surface</span></div>
-<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>      trackStateProxy.setReferenceSurface(</div>
-<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>          boundState.parameters.referenceSurface().getSharedPtr());</div>
+<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
+<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>    Result&lt;void&gt; processNewTrackStates(</div>
+<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>        propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>        <span class="keyword">const</span> CkfTypes::BranchVector&lt;TrackIndexType&gt;&amp; newTrackStateList,</div>
+<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>        <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span>      TrackProxy currentBranch = *result.currentBranch;</div>
+<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span> </div>
+<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>      <span class="comment">// The current branch comes last, since the forks copy it and since the</span></div>
+<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>      <span class="comment">// multi-component stepper continues with the last updated state</span></div>
+<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>      <span class="keywordflow">for</span> (std::size_t i = newTrackStateList.size() - 1; i &gt; 0; --i) {</div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>        TrackProxy fork = currentBranch.container().makeTrack();</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>        fork.copyFromShallow(currentBranch);</div>
+<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>        fork.tipIndex() = newTrackStateList[i];</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span> </div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>        <span class="keyword">const</span> Result&lt;void&gt; updateRes = updateBranch(state, stepper, fork);</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>        <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
+<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>          <span class="keywordflow">return</span> updateRes.error();</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>        }</div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>        result.pendingBranches.push_back(fork);</div>
+<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>      }</div>
+<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span> </div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>      currentBranch.tipIndex() = newTrackStateList.front();</div>
+<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>      <span class="keywordflow">return</span> updateBranch(state, stepper, currentBranch);</div>
+<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>    }</div>
+<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span></div>
+<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>    Result&lt;void&gt; updateBranch(propagator_state_t&amp; state,</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>                              <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>                              TrackProxy&amp; branch)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>      <span class="keyword">using </span>PM = <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a>;</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span> </div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>      <span class="keyword">auto</span> trackState = branch.outermostTrackState();</div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>      TrackStateTypeMap typeFlags = trackState.typeFlags();</div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span> </div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>      <span class="keywordflow">if</span> (typeFlags.isOutlier()) {</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>        <span class="comment">// No Kalman update for outlier</span></div>
+<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>        <span class="comment">// Set the filtered parameter index to be the same with predicted</span></div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>        <span class="comment">// parameter</span></div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>        trackState.shareFrom(PM::Predicted, PM::Filtered);</div>
+<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>        <span class="comment">// Increment number of outliers</span></div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>        branch.nOutliers()++;</div>
+<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>      } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (typeFlags.isMeasurement()) {</div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>        <span class="comment">// Allocate the filtered parameters right before they are written</span></div>
+<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>        trackState.addComponents(PM::Filtered);</div>
+<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>        <span class="comment">// Kalman update</span></div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>        <span class="keyword">const</span> <span class="keyword">auto</span> updateRes = kalmanUpdate(state, stepper, trackState);</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>        <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>          <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Update step failed: &quot;</span> &lt;&lt; updateRes.error().message());</div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>          <span class="keywordflow">return</span> updateRes.error();</div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>        }</div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>        <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Appended measurement track state with tip = &quot;</span></div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>                     &lt;&lt; branch.tipIndex());</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>        <span class="comment">// Increment number of measurements</span></div>
+<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>        branch.nMeasurements()++;</div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>        branch.nDoF() += trackState.calibratedSize();</div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>        branch.chi2() += trackState.chi2();</div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>      } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (typeFlags.hasParameters() &amp;&amp;</div>
+<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>                 (typeFlags.isHole() || typeFlags.hasNoExpectedHit())) {</div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>        <span class="comment">// No Kalman update, as for an outlier</span></div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>        trackState.shareFrom(PM::Predicted, PM::Filtered);</div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>        <span class="keywordflow">if</span> (typeFlags.isHole()) {</div>
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>          branch.nHoles()++;</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>        }</div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>        <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Appended track state without measurement with tip = &quot;</span></div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>                     &lt;&lt; branch.tipIndex());</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>        <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Track state &quot;</span> &lt;&lt; trackState.index() &lt;&lt; <span class="stringliteral">&quot; with flags &quot;</span></div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>                                  &lt;&lt; typeFlags</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>                                  &lt;&lt; <span class="stringliteral">&quot; is neither a measurement, an outlier &quot;</span></div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>                                     <span class="stringliteral">&quot;nor a hole&quot;</span>);</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="group__errors.html#gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c">CombinatorialKalmanFilterError::UnsupportedTrackState</a>;</div>
+<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>      }</div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span> </div>
+<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>    }</div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span></div>
+<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>    <a class="code hl_typedef" href="namespace_acts.html#ab10f01c2759ff4e801d804fdf1a91199">TrackIndexType</a> addNonSourcelinkState(<a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a> stateMask,</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                                         <span class="keyword">const</span> BoundState&amp; boundState,</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>                                         <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result, <span class="keywordtype">bool</span> isSensitive,</div>
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>                                         <span class="keywordtype">bool</span> expectMeasurements,</div>
+<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>                                         <a class="code hl_typedef" href="namespace_acts.html#ab10f01c2759ff4e801d804fdf1a91199">TrackIndexType</a> prevTip)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>      <span class="keyword">using </span>PM = <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a>;</div>
+<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span> </div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>      <span class="comment">// Add a track state</span></div>
+<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>      <span class="keyword">auto</span> trackStateProxy =</div>
+<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>          result.trackStates-&gt;makeTrackState(stateMask, prevTip);</div>
+<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>      <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Create &quot;</span></div>
+<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>                   &lt;&lt; (isSensitive</div>
+<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>                           ? (expectMeasurements ? <span class="stringliteral">&quot;Hole&quot;</span></div>
+<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>                                                 : <span class="stringliteral">&quot;noMeasurementExpected&quot;</span>)</div>
+<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>                           : <span class="stringliteral">&quot;Material&quot;</span>)</div>
+<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>                   &lt;&lt; <span class="stringliteral">&quot; output track state #&quot;</span> &lt;&lt; trackStateProxy.index()</div>
+<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>                   &lt;&lt; <span class="stringliteral">&quot; with mask: &quot;</span> &lt;&lt; stateMask);</div>
 <div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span> </div>
-<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>      <span class="comment">// Set the track state flags</span></div>
-<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>      <span class="keyword">auto</span> typeFlags = trackStateProxy.typeFlags();</div>
-<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>      <span class="keywordflow">if</span> (trackStateProxy.referenceSurface().hasMaterial()) {</div>
-<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>        typeFlags.setHasMaterial();</div>
-<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>      }</div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>      typeFlags.setHasParameters();</div>
-<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>      <span class="keywordflow">if</span> (isSensitive) {</div>
-<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>        <span class="keywordflow">if</span> (expectMeasurements) {</div>
-<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>          typeFlags.setIsHole();</div>
-<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>          typeFlags.setHasNoExpectedHit();</div>
-<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>        }</div>
-<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>      }</div>
-<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span> </div>
-<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>      <span class="comment">// Set the filtered parameter index to be the same with predicted</span></div>
-<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>      <span class="comment">// parameter</span></div>
-<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>      trackStateProxy.shareFrom(PM::Predicted, PM::Filtered);</div>
-<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span> </div>
-<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>      <span class="keywordflow">return</span> trackStateProxy.index();</div>
-<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>    }</div>
-<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span></div>
-<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t,</div>
-<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>              <span class="keyword">typename</span> navigator_t&gt;</div>
-<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>    Result&lt;void&gt; leaveStartSurface(propagator_state_t&amp; state,</div>
-<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>                                   <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>                                   <span class="keyword">const</span> navigator_t&amp; navigator,</div>
-<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>                                   [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>      <span class="keyword">const</span> Surface* surface = navigator.currentSurface(state.navigation);</div>
-<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>      <span class="keywordflow">if</span> (surface == <span class="keyword">nullptr</span> || !surface-&gt;hasMaterial()) {</div>
-<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>      }</div>
-<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span> </div>
-<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>      <span class="keyword">const</span> <a class="code hl_enumeration" href="namespace_acts.html#a220af422d8795c920a43cf9048fc4726">MaterialUpdateMode</a> updateMode = detail::determineMaterialUpdateMode(</div>
-<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>          state, navigator, MaterialUpdateMode::PostUpdate);</div>
-<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (IsMultiStepper) {</div>
-<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>        <span class="comment">// The previous pass applied the full bremsstrahlung of this surface</span></div>
-<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>        <span class="keywordflow">if</span> (!result.continuesBranch) {</div>
-<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>          <span class="keywordflow">return</span> detail::Gsf::applyMultipleScattering(state, stepper, *surface,</div>
-<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>                                                      updateMode, logger());</div>
-<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>        }</div>
+<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>      <span class="comment">// Fill the track state</span></div>
+<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>      trackStateProxy.predicted() = boundState.parameters.parameters();</div>
+<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>      trackStateProxy.predictedCovariance() =</div>
+<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>          boundState.parameters.covariance().value();</div>
+<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>      trackStateProxy.jacobian() = boundState.jacobian;</div>
+<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>      trackStateProxy.pathLength() = boundState.pathLength;</div>
+<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>      <span class="comment">// Set the surface</span></div>
+<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>      trackStateProxy.setReferenceSurface(</div>
+<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>          boundState.parameters.referenceSurface().getSharedPtr());</div>
+<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span> </div>
+<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>      <span class="comment">// Set the track state flags</span></div>
+<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>      <span class="keyword">auto</span> typeFlags = trackStateProxy.typeFlags();</div>
+<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>      <span class="keywordflow">if</span> (trackStateProxy.referenceSurface().hasMaterial()) {</div>
+<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>        typeFlags.setHasMaterial();</div>
+<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>      }</div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>      typeFlags.setHasParameters();</div>
+<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>      <span class="keywordflow">if</span> (isSensitive) {</div>
+<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>        <span class="keywordflow">if</span> (expectMeasurements) {</div>
+<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>          typeFlags.setIsHole();</div>
+<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>          typeFlags.setHasNoExpectedHit();</div>
+<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>        }</div>
+<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>      }</div>
+<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span> </div>
+<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>      <span class="comment">// Set the filtered parameter index to be the same with predicted</span></div>
+<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>      <span class="comment">// parameter</span></div>
+<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>      trackStateProxy.shareFrom(PM::Predicted, PM::Filtered);</div>
+<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span> </div>
+<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>      <span class="keywordflow">return</span> trackStateProxy.index();</div>
+<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>    }</div>
+<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span></div>
+<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t,</div>
+<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>              <span class="keyword">typename</span> navigator_t&gt;</div>
+<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>    Result&lt;void&gt; leaveStartSurface(propagator_state_t&amp; state,</div>
+<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>                                   <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>                                   <span class="keyword">const</span> navigator_t&amp; navigator,</div>
+<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>                                   [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">State</a>&amp; result)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>      <span class="keyword">const</span> Surface* surface = navigator.currentSurface(state.navigation);</div>
+<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>      <span class="keywordflow">if</span> (surface == <span class="keyword">nullptr</span> || !surface-&gt;hasMaterial()) {</div>
+<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
 <div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>      }</div>
-<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span>      <span class="keywordflow">return</span> performMaterialInteraction(state, stepper, *surface, updateMode);</div>
-<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span>    }</div>
-<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span> </div>
-<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
-<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span>    Result&lt;void&gt; performMaterialInteraction(</div>
-<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span>        propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>        <span class="keyword">const</span> Surface&amp; surface, <a class="code hl_enumeration" href="namespace_acts.html#a220af422d8795c920a43cf9048fc4726">MaterialUpdateMode</a> updateMode)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>      <span class="keywordflow">if</span> (!surface.hasMaterial()) {</div>
-<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span> </div>
+<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span>      <span class="keyword">const</span> <a class="code hl_enumeration" href="namespace_acts.html#a220af422d8795c920a43cf9048fc4726">MaterialUpdateMode</a> updateMode = detail::determineMaterialUpdateMode(</div>
+<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span>          state, navigator, MaterialUpdateMode::PostUpdate);</div>
+<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (IsMultiStepper) {</div>
+<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span>        <span class="comment">// The previous pass applied the full bremsstrahlung of this surface</span></div>
+<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span>        <span class="keywordflow">if</span> (!result.continuesBranch) {</div>
+<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>          <span class="keywordflow">return</span> detail::Gsf::applyMultipleScattering(state, stepper, *surface,</div>
+<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>                                                      updateMode, logger());</div>
+<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span>        }</div>
 <div class="line"><a id="l00901" name="l00901"></a><span class="lineno">  901</span>      }</div>
-<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span> </div>
-<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
-<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span>        <span class="keyword">const</span> Result&lt;detail::PointwiseMaterialEffects&gt; materialInteractionRes =</div>
-<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>            detail::performMaterialInteraction(</div>
-<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>                state, stepper, surface, updateMode, NoiseUpdateMode::addNoise,</div>
-<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>                multipleScattering, energyLoss, logger());</div>
-<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>        <span class="keywordflow">if</span> (!materialInteractionRes.ok()) {</div>
-<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>          <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Material interaction failed during reset: &quot;</span></div>
-<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>                     &lt;&lt; materialInteractionRes.error().message());</div>
-<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>          <span class="keywordflow">return</span> materialInteractionRes.error();</div>
-<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span>        }</div>
-<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span> </div>
-<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>        <span class="keywordflow">if</span> (ACTS_CHECK_BIT(updateMode, MaterialUpdateMode::PostUpdate)) {</div>
-<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>          <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_brem_buffers.html">BremBuffers</a>&amp; buffers = state.actor.brem;</div>
-<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>          buffers.<a class="code hl_variable" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_brem_buffers.html#aa621537055bda3dd330ffd7d268098d1">betheHeitlerCache</a>.clear();</div>
-<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>          buffers.componentCache.clear();</div>
-<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span>          std::size_t nInvalidBetheHeitler = 0;</div>
-<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>          <span class="keywordtype">double</span> maxPathXOverX0 = 0;</div>
-<div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span> </div>
-<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span>          <span class="keywordflow">for</span> (<span class="keyword">auto</span> cmp : stepper.componentIterable(state.stepping)) {</div>
-<div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span>            <span class="keyword">const</span> <span class="keyword">auto</span> boundParamsRes =</div>
-<div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span>                cmp.singleStepper(stepper).boundParameters(cmp.state(),</div>
-<div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>                                                           surface);</div>
-<div class="line"><a id="l00927" name="l00927"></a><span class="lineno">  927</span>            <span class="keywordflow">if</span> (!boundParamsRes.ok()) {</div>
-<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>              <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(</div>
-<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span>                  <span class="stringliteral">&quot;Failed to transform free to bound parameters for &quot;</span></div>
-<div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>                  <span class="stringliteral">&quot;Bethe-Heitler approximation: &quot;</span></div>
-<div class="line"><a id="l00931" name="l00931"></a><span class="lineno">  931</span>                  &lt;&lt; boundParamsRes.error());</div>
-<div class="line"><a id="l00932" name="l00932"></a><span class="lineno">  932</span>              <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>            }</div>
-<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span> </div>
-<div class="line"><a id="l00935" name="l00935"></a><span class="lineno">  935</span>            <span class="keyword">const</span> BoundTrackParameters&amp; bound = *boundParamsRes;</div>
-<div class="line"><a id="l00936" name="l00936"></a><span class="lineno">  936</span> </div>
-<div class="line"><a id="l00937" name="l00937"></a><span class="lineno">  937</span>            detail::Gsf::applyBetheHeitler(</div>
-<div class="line"><a id="l00938" name="l00938"></a><span class="lineno">  938</span>                state.options.geoContext, surface, state.options.direction,</div>
-<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>                bound, cmp.weight(), *brem.betheHeitlerApprox,</div>
-<div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>                buffers.betheHeitlerCache, brem.weightCutoff,</div>
-<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>                buffers.componentCache, nInvalidBetheHeitler, maxPathXOverX0,</div>
-<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>                logger());</div>
-<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>          }</div>
+<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span>      <span class="keywordflow">return</span> performMaterialInteraction(state, stepper, *surface, updateMode);</div>
+<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>    }</div>
+<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span> </div>
+<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
+<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>    Result&lt;void&gt; performMaterialInteraction(</div>
+<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>        propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>        <span class="keyword">const</span> Surface&amp; surface, <a class="code hl_enumeration" href="namespace_acts.html#a220af422d8795c920a43cf9048fc4726">MaterialUpdateMode</a> updateMode)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>      <span class="keywordflow">if</span> (!surface.hasMaterial()) {</div>
+<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>      }</div>
+<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span> </div>
+<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
+<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span>        <span class="keyword">const</span> Result&lt;detail::PointwiseMaterialEffects&gt; materialInteractionRes =</div>
+<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>            detail::performMaterialInteraction(</div>
+<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>                state, stepper, surface, updateMode, NoiseUpdateMode::addNoise,</div>
+<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>                multipleScattering, energyLoss, logger());</div>
+<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>        <span class="keywordflow">if</span> (!materialInteractionRes.ok()) {</div>
+<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>          <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Material interaction failed during reset: &quot;</span></div>
+<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span>                     &lt;&lt; materialInteractionRes.error().message());</div>
+<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>          <span class="keywordflow">return</span> materialInteractionRes.error();</div>
+<div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span>        }</div>
+<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span> </div>
+<div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>        <span class="keywordflow">if</span> (ACTS_CHECK_BIT(updateMode, MaterialUpdateMode::PostUpdate)) {</div>
+<div class="line"><a id="l00927" name="l00927"></a><span class="lineno">  927</span>          <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_brem_buffers.html">BremBuffers</a>&amp; buffers = state.actor.brem;</div>
+<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>          buffers.<a class="code hl_variable" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_brem_buffers.html#aa621537055bda3dd330ffd7d268098d1">betheHeitlerCache</a>.clear();</div>
+<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span>          buffers.componentCache.clear();</div>
+<div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>          std::size_t nInvalidBetheHeitler = 0;</div>
+<div class="line"><a id="l00931" name="l00931"></a><span class="lineno">  931</span>          <span class="keywordtype">double</span> maxPathXOverX0 = 0;</div>
+<div class="line"><a id="l00932" name="l00932"></a><span class="lineno">  932</span> </div>
+<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>          <span class="keywordflow">for</span> (<span class="keyword">auto</span> cmp : stepper.componentIterable(state.stepping)) {</div>
+<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span>            <span class="keyword">const</span> <span class="keyword">auto</span> boundParamsRes =</div>
+<div class="line"><a id="l00935" name="l00935"></a><span class="lineno">  935</span>                cmp.singleStepper(stepper).boundParameters(cmp.state(),</div>
+<div class="line"><a id="l00936" name="l00936"></a><span class="lineno">  936</span>                                                           surface);</div>
+<div class="line"><a id="l00937" name="l00937"></a><span class="lineno">  937</span>            <span class="keywordflow">if</span> (!boundParamsRes.ok()) {</div>
+<div class="line"><a id="l00938" name="l00938"></a><span class="lineno">  938</span>              <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(</div>
+<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>                  <span class="stringliteral">&quot;Failed to transform free to bound parameters for &quot;</span></div>
+<div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>                  <span class="stringliteral">&quot;Bethe-Heitler approximation: &quot;</span></div>
+<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>                  &lt;&lt; boundParamsRes.error());</div>
+<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>              <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>            }</div>
 <div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span> </div>
-<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>          <span class="keywordflow">if</span> (buffers.componentCache.empty()) {</div>
-<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>            <a class="code hl_define" href="group__logging__macros.html#ga32cd83ddccb067ada37acc8e24246c89">ACTS_WARNING</a>(</div>
-<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>                <span class="stringliteral">&quot;No components left after applying energy loss. &quot;</span></div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>                <span class="stringliteral">&quot;Is the weight cutoff &quot;</span></div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>                &lt;&lt; brem.weightCutoff &lt;&lt; <span class="stringliteral">&quot; too high?&quot;</span>);</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>            <a class="code hl_define" href="group__logging__macros.html#ga32cd83ddccb067ada37acc8e24246c89">ACTS_WARNING</a>(<span class="stringliteral">&quot;Return to propagator without applying energy loss&quot;</span>);</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>          }</div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span> </div>
-<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>          <span class="comment">// reduce component number</span></div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>          <span class="keyword">const</span> <span class="keyword">auto</span> finalCmpNumber =</div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>              std::min(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(stepper.maxComponents),</div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>                       brem.maxComponents);</div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>          extensions.mixtureReducer(buffers.componentCache, finalCmpNumber,</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>                                    surface);</div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span> </div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>          detail::Gsf::removeLowWeightComponents(buffers.componentCache,</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>                                                 brem.weightCutoff);</div>
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>            <span class="keyword">const</span> BoundTrackParameters&amp; bound = *boundParamsRes;</div>
+<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span> </div>
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>            detail::Gsf::applyBetheHeitler(</div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>                state.options.geoContext, surface, state.options.direction,</div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>                bound, cmp.weight(), *brem.betheHeitlerApprox,</div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>                buffers.betheHeitlerCache, brem.weightCutoff,</div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>                buffers.componentCache, nInvalidBetheHeitler, maxPathXOverX0,</div>
+<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>                logger());</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>          }</div>
+<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span> </div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>          <span class="keywordflow">if</span> (buffers.componentCache.empty()) {</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>            <a class="code hl_define" href="group__logging__macros.html#ga32cd83ddccb067ada37acc8e24246c89">ACTS_WARNING</a>(</div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>                <span class="stringliteral">&quot;No components left after applying energy loss. &quot;</span></div>
+<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>                <span class="stringliteral">&quot;Is the weight cutoff &quot;</span></div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>                &lt;&lt; brem.weightCutoff &lt;&lt; <span class="stringliteral">&quot; too high?&quot;</span>);</div>
+<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>            <a class="code hl_define" href="group__logging__macros.html#ga32cd83ddccb067ada37acc8e24246c89">ACTS_WARNING</a>(<span class="stringliteral">&quot;Return to propagator without applying energy loss&quot;</span>);</div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>          }</div>
 <div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span> </div>
-<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>          detail::Gsf::updateStepper(state, stepper, surface,</div>
-<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>                                     buffers.componentCache);</div>
-<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>        }</div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span> </div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>        <span class="keywordflow">return</span> detail::Gsf::applyMultipleScattering(state, stepper, surface,</div>
-<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>                                                    updateMode, logger());</div>
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>      }</div>
-<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>    }</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span> </div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>    Result&lt;void&gt; kalmanUpdate(propagator_state_t&amp; state,</div>
-<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>                              <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>                              TrackStateProxy&amp; trackState)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
-<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>        <span class="keywordflow">return</span> extensions.updater(state.geoContext, trackState, *updaterLogger);</div>
-<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>        <span class="keyword">using </span>PrtProjector = detail::Gsf::MultiTrajectoryProjector&lt;</div>
-<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>            detail::Gsf::StatesType::ePredicted, TrackStateContainerBackend&gt;;</div>
-<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>        <span class="keyword">using </span>FltProjector = detail::Gsf::MultiTrajectoryProjector&lt;</div>
-<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>            detail::Gsf::StatesType::eFiltered, TrackStateContainerBackend&gt;;</div>
-<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span> </div>
-<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; surface = trackState.referenceSurface();</div>
-<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span> </div>
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>        TemporaryStates&amp; temporaryStates = state.actor.brem.temporaryStates;</div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>        temporaryStates.clear();</div>
-<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span> </div>
-<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> cmp : stepper.componentIterable(state.stepping)) {</div>
-<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>          <span class="keyword">auto</span>&amp; singleState = cmp.singleState(state).stepping;</div>
-<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>          <span class="keyword">const</span> <span class="keyword">auto</span>&amp; singleStepper = cmp.singleStepper(stepper);</div>
-<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span> </div>
-<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>          <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a> mask = TrackStatePropMask::Predicted |</div>
-<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>                                    TrackStatePropMask::Jacobian |</div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>                                    TrackStatePropMask::Calibrated;</div>
-<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>          TrackStateProxy trackStateProxy =</div>
-<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>              temporaryStates.traj.makeTrackState(mask, <a class="code hl_variable" href="namespace_acts.html#a589e3f01b082df3de46c2a6f5e6ce749">kTrackIndexInvalid</a>);</div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>          <span class="comment">// reduce component number</span></div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>          <span class="keyword">const</span> <span class="keyword">auto</span> finalCmpNumber =</div>
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>              std::min(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(stepper.maxComponents),</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>                       brem.maxComponents);</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>          extensions.mixtureReducer(buffers.componentCache, finalCmpNumber,</div>
+<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>                                    surface);</div>
+<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span> </div>
+<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>          detail::Gsf::removeLowWeightComponents(buffers.componentCache,</div>
+<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>                                                 brem.weightCutoff);</div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span> </div>
+<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>          detail::Gsf::updateStepper(state, stepper, surface,</div>
+<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>                                     buffers.componentCache);</div>
+<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>        }</div>
+<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span> </div>
+<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>        <span class="keywordflow">return</span> detail::Gsf::applyMultipleScattering(state, stepper, surface,</div>
+<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>                                                    updateMode, logger());</div>
+<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>      }</div>
+<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>    }</div>
+<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span> </div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
+<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>    Result&lt;void&gt; kalmanUpdate(propagator_state_t&amp; state,</div>
+<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>                              <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>                              TrackStateProxy&amp; trackState)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
+<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>        <span class="keywordflow">return</span> extensions.updater(state.geoContext, trackState, *updaterLogger);</div>
+<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>        <span class="keyword">using </span>PrtProjector = detail::Gsf::MultiTrajectoryProjector&lt;</div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>            detail::Gsf::StatesType::ePredicted, TrackStateContainerBackend&gt;;</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>        <span class="keyword">using </span>FltProjector = detail::Gsf::MultiTrajectoryProjector&lt;</div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>            detail::Gsf::StatesType::eFiltered, TrackStateContainerBackend&gt;;</div>
+<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span> </div>
+<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; surface = trackState.referenceSurface();</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span> </div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>        TemporaryStates&amp; temporaryStates = state.actor.brem.temporaryStates;</div>
+<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>        temporaryStates.clear();</div>
 <div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span> </div>
-<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>          <span class="comment">// TODO call calibrator again?</span></div>
-<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span> </div>
-<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>          trackStateProxy.setReferenceSurface(surface.getSharedPtr());</div>
-<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>          <span class="comment">// Bind the transported state to the current surface</span></div>
-<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>          <span class="keyword">auto</span> transportRes =</div>
-<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>              singleStepper.transportToBound(singleState, surface);</div>
-<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>          <span class="keywordflow">if</span> (!transportRes.ok()) {</div>
-<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>            <a class="code hl_define" href="group__logging__macros.html#ga3f6a1f0c2f92795a233960dc6024e99c">ACTS_ERROR</a>(<span class="stringliteral">&quot;Transport to surface &quot;</span></div>
-<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>                       &lt;&lt; surface.geometryId()</div>
-<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>                       &lt;&lt; <span class="stringliteral">&quot; failed: &quot;</span> &lt;&lt; transportRes.error());</div>
-<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>            <span class="keywordflow">return</span> transportRes.error();</div>
-<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>          }</div>
-<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>          <span class="keyword">auto</span> res = singleStepper.boundParameters(singleState, surface);</div>
-<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>          <span class="keywordflow">if</span> (!res.ok()) {</div>
-<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>            <a class="code hl_define" href="group__logging__macros.html#ga3f6a1f0c2f92795a233960dc6024e99c">ACTS_ERROR</a>(<span class="stringliteral">&quot;Bind to surface &quot;</span> &lt;&lt; surface.geometryId()</div>
-<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>                                          &lt;&lt; <span class="stringliteral">&quot; failed: &quot;</span> &lt;&lt; res.error());</div>
-<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>            <span class="keywordflow">return</span> res.error();</div>
-<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>          }</div>
-<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>          <span class="keyword">const</span> <span class="keyword">auto</span>&amp; boundParams = *res;</div>
-<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span> </div>
-<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>          <span class="comment">// Fill the track state</span></div>
-<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>          trackStateProxy.predicted() = boundParams.parameters();</div>
-<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>          trackStateProxy.predictedCovariance() = *boundParams.covariance();</div>
-<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>          trackStateProxy.allocateCalibrated(trackState.calibratedSize());</div>
-<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>          trackStateProxy.setProjectorSubspaceIndices(</div>
-<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>              trackState.projectorSubspaceIndices());</div>
-<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>          trackStateProxy.effectiveCalibrated() =</div>
-<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>              trackState.effectiveCalibrated();</div>
-<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>          trackStateProxy.effectiveCalibratedCovariance() =</div>
-<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>              trackState.effectiveCalibratedCovariance();</div>
-<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span> </div>
-<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>          <span class="comment">// Allocate the filtered parameters right before they are written</span></div>
-<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>          trackStateProxy.addComponents(TrackStatePropMask::Filtered);</div>
-<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span> </div>
-<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>          <span class="keyword">const</span> <span class="keyword">auto</span> updateRes = extensions.updater(</div>
-<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>              state.geoContext, trackStateProxy, *updaterLogger);</div>
-<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>          <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
-<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>            <span class="keywordflow">return</span> updateRes.error();</div>
-<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>          }</div>
-<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span> </div>
-<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>          temporaryStates.tips.push_back(trackStateProxy.index());</div>
-<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>          temporaryStates.weights[trackStateProxy.index()] = cmp.weight();</div>
-<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>        }</div>
+<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> cmp : stepper.componentIterable(state.stepping)) {</div>
+<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span>          <span class="keyword">auto</span>&amp; singleState = cmp.singleState(state).stepping;</div>
+<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>          <span class="keyword">const</span> <span class="keyword">auto</span>&amp; singleStepper = cmp.singleStepper(stepper);</div>
+<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span> </div>
+<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>          <a class="code hl_enumeration" href="namespace_acts.html#ac57de10a165c0a56408fd3de93e013e2">TrackStatePropMask</a> mask = TrackStatePropMask::Predicted |</div>
+<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>                                    TrackStatePropMask::Jacobian |</div>
+<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>                                    TrackStatePropMask::Calibrated;</div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>          TrackStateProxy trackStateProxy =</div>
+<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>              temporaryStates.traj.makeTrackState(mask, <a class="code hl_variable" href="namespace_acts.html#a589e3f01b082df3de46c2a6f5e6ce749">kTrackIndexInvalid</a>);</div>
+<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span> </div>
+<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>          <span class="comment">// TODO call calibrator again?</span></div>
+<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span> </div>
+<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>          trackStateProxy.setReferenceSurface(surface.getSharedPtr());</div>
+<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>          <span class="comment">// Bind the transported state to the current surface</span></div>
+<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>          <span class="keyword">auto</span> transportRes =</div>
+<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>              singleStepper.transportToBound(singleState, surface);</div>
+<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>          <span class="keywordflow">if</span> (!transportRes.ok()) {</div>
+<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>            <a class="code hl_define" href="group__logging__macros.html#ga3f6a1f0c2f92795a233960dc6024e99c">ACTS_ERROR</a>(<span class="stringliteral">&quot;Transport to surface &quot;</span></div>
+<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>                       &lt;&lt; surface.geometryId()</div>
+<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span>                       &lt;&lt; <span class="stringliteral">&quot; failed: &quot;</span> &lt;&lt; transportRes.error());</div>
+<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>            <span class="keywordflow">return</span> transportRes.error();</div>
+<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>          }</div>
+<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>          <span class="keyword">auto</span> res = singleStepper.boundParameters(singleState, surface);</div>
+<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>          <span class="keywordflow">if</span> (!res.ok()) {</div>
+<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>            <a class="code hl_define" href="group__logging__macros.html#ga3f6a1f0c2f92795a233960dc6024e99c">ACTS_ERROR</a>(<span class="stringliteral">&quot;Bind to surface &quot;</span> &lt;&lt; surface.geometryId()</div>
+<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>                                          &lt;&lt; <span class="stringliteral">&quot; failed: &quot;</span> &lt;&lt; res.error());</div>
+<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>            <span class="keywordflow">return</span> res.error();</div>
+<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>          }</div>
+<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>          <span class="keyword">const</span> <span class="keyword">auto</span>&amp; boundParams = *res;</div>
+<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span> </div>
+<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>          <span class="comment">// Fill the track state</span></div>
+<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>          trackStateProxy.predicted() = boundParams.parameters();</div>
+<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>          trackStateProxy.predictedCovariance() = *boundParams.covariance();</div>
+<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>          trackStateProxy.allocateCalibrated(trackState.calibratedSize());</div>
+<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>          trackStateProxy.setProjectorSubspaceIndices(</div>
+<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>              trackState.projectorSubspaceIndices());</div>
+<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>          trackStateProxy.effectiveCalibrated() =</div>
+<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>              trackState.effectiveCalibrated();</div>
+<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>          trackStateProxy.effectiveCalibratedCovariance() =</div>
+<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>              trackState.effectiveCalibratedCovariance();</div>
+<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span> </div>
+<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>          <span class="comment">// Allocate the filtered parameters right before they are written</span></div>
+<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>          trackStateProxy.addComponents(TrackStatePropMask::Filtered);</div>
 <div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span> </div>
-<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>        detail::Gsf::computePosteriorWeights(temporaryStates.traj,</div>
-<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>                                             temporaryStates.tips,</div>
-<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>                                             temporaryStates.weights);</div>
-<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span> </div>
-<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>        detail::Gsf::normalizeWeights(temporaryStates.tips,</div>
-<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>                                      [&amp;](<span class="keyword">auto</span> idx) -&gt; <span class="keywordtype">double</span>&amp; {</div>
-<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>                                        return temporaryStates.weights.at(idx);</div>
-<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>                                      });</div>
-<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span> </div>
-<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [prtMean, prtCov] = detail::Gsf::mergeGaussianMixture(</div>
-<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>            temporaryStates.tips,</div>
-<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>            PrtProjector{temporaryStates.traj, temporaryStates.weights},</div>
-<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>            surface, brem.mergeMethod);</div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>        trackState.predicted() = prtMean;</div>
-<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>        trackState.predictedCovariance() = prtCov;</div>
-<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span> </div>
-<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [fltMean, fltCov] = detail::Gsf::mergeGaussianMixture(</div>
-<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>            temporaryStates.tips,</div>
-<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>            FltProjector{temporaryStates.traj, temporaryStates.weights},</div>
-<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>            surface, brem.mergeMethod);</div>
-<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>        trackState.filtered() = fltMean;</div>
-<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>        trackState.filteredCovariance() = fltCov;</div>
-<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span> </div>
-<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>      }</div>
-<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span>    }</div>
-<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span> </div>
-<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
-<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>    <span class="keywordtype">void</span> updateStepper(propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
-<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>                       <span class="keyword">const</span> TrackStateProxy&amp; currentState)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
-<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>        stepper.update(state.stepping,</div>
-<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span>                       MultiTrajectoryHelpers::freeFiltered(</div>
-<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>                           state.options.geoContext, currentState),</div>
-<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>                       currentState.filtered(),</div>
-<div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span>                       currentState.filteredCovariance(),</div>
-<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>                       currentState.referenceSurface());</div>
-<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>        <span class="comment">// Conincidentially the temporaryStates correspond to the currentState</span></div>
-<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>        <span class="comment">// but it seems fragile to rely on that. It would be better to store the</span></div>
-<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>        <span class="comment">// multi bound parameters on the track state and recover them here. This</span></div>
-<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>        <span class="comment">// would also behave better in case of branching.</span></div>
-<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>        <span class="comment">// TODO revisit this</span></div>
-<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        detail::Gsf::updateStepper(state, stepper,</div>
-<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>                                   state.actor.brem.temporaryStates,</div>
-<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>                                   brem.weightCutoff);</div>
-<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>      }</div>
-<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>    }</div>
-<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>  };</div>
-<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span> </div>
-<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span> <span class="keyword">public</span>:</div>
-<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d"> 1099</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> = std::conditional_t&lt;</div>
-<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>      IsMultiStepper, <a class="code hl_struct" href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">BremCombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>,</div>
-<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>      <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_options.html">CombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>&gt;;</div>
-<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span></div>
-<div class="foldopen" id="foldopen01114" data-start="{" data-end="}">
-<div class="line"><a id="l01114" name="l01114"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37"> 1114</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;Path&gt;</a> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37">findTrack</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters,</div>
-<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>                         <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
-<div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>                         track_container_t&amp; trackContainer,</div>
-<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>                         TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, trackContainer);</div>
-<div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>    <span class="keywordflow">return</span> startPath(propState, initialParameters, tfOptions, rootBranch)</div>
-<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>        .transform([&amp;] { <span class="keywordflow">return</span> takePath(propState.actor); });</div>
-<div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span>  }</div>
+<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>          <span class="keyword">const</span> <span class="keyword">auto</span> updateRes = extensions.updater(</div>
+<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>              state.geoContext, trackStateProxy, *updaterLogger);</div>
+<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>          <span class="keywordflow">if</span> (!updateRes.ok()) {</div>
+<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>            <span class="keywordflow">return</span> updateRes.error();</div>
+<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>          }</div>
+<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span> </div>
+<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>          temporaryStates.tips.push_back(trackStateProxy.index());</div>
+<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>          temporaryStates.weights[trackStateProxy.index()] = cmp.weight();</div>
+<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>        }</div>
+<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span> </div>
+<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>        detail::Gsf::computePosteriorWeights(temporaryStates.traj,</div>
+<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>                                             temporaryStates.tips,</div>
+<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>                                             temporaryStates.weights);</div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span> </div>
+<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>        detail::Gsf::normalizeWeights(temporaryStates.tips,</div>
+<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>                                      [&amp;](<span class="keyword">auto</span> idx) -&gt; <span class="keywordtype">double</span>&amp; {</div>
+<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>                                        return temporaryStates.weights.at(idx);</div>
+<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>                                      });</div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span> </div>
+<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [prtMean, prtCov] = detail::Gsf::mergeGaussianMixture(</div>
+<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>            temporaryStates.tips,</div>
+<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>            PrtProjector{temporaryStates.traj, temporaryStates.weights},</div>
+<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>            surface, brem.mergeMethod);</div>
+<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>        trackState.predicted() = prtMean;</div>
+<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>        trackState.predictedCovariance() = prtCov;</div>
+<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span> </div>
+<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [fltMean, fltCov] = detail::Gsf::mergeGaussianMixture(</div>
+<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>            temporaryStates.tips,</div>
+<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>            FltProjector{temporaryStates.traj, temporaryStates.weights},</div>
+<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>            surface, brem.mergeMethod);</div>
+<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>        trackState.filtered() = fltMean;</div>
+<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>        trackState.filteredCovariance() = fltCov;</div>
+<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span> </div>
+<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>      }</div>
+<div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span>    }</div>
+<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span> </div>
+<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t, <span class="keyword">typename</span> stepper_t&gt;</div>
+<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>    <span class="keywordtype">void</span> updateStepper(propagator_state_t&amp; state, <span class="keyword">const</span> stepper_t&amp; stepper,</div>
+<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>                       <span class="keyword">const</span> TrackStateProxy&amp; currentState)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
+<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>        stepper.update(state.stepping,</div>
+<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>                       MultiTrajectoryHelpers::freeFiltered(</div>
+<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>                           state.options.geoContext, currentState),</div>
+<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>                       currentState.filtered(),</div>
+<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>                       currentState.filteredCovariance(),</div>
+<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>                       currentState.referenceSurface());</div>
+<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>        <span class="comment">// Conincidentially the temporaryStates correspond to the currentState</span></div>
+<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>        <span class="comment">// but it seems fragile to rely on that. It would be better to store the</span></div>
+<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>        <span class="comment">// multi bound parameters on the track state and recover them here. This</span></div>
+<div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>        <span class="comment">// would also behave better in case of branching.</span></div>
+<div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span>        <span class="comment">// TODO revisit this</span></div>
+<div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>        detail::Gsf::updateStepper(state, stepper,</div>
+<div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span>                                   state.actor.brem.temporaryStates,</div>
+<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"> 1099</span>                                   brem.weightCutoff);</div>
+<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>      }</div>
+<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>    }</div>
+<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>  };</div>
+<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span> </div>
+<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span> <span class="keyword">public</span>:</div>
+<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d"> 1109</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a> = std::conditional_t&lt;</div>
+<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>      IsMultiStepper, <a class="code hl_struct" href="struct_acts_1_1_brem_combinatorial_kalman_filter_options.html">BremCombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>,</div>
+<div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span>      <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_options.html">CombinatorialKalmanFilterOptions&lt;track_container_t&gt;</a>&gt;;</div>
+<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span></div>
+<div class="foldopen" id="foldopen01124" data-start="{" data-end="}">
+<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37"> 1124</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;Path&gt;</a> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37">findTrack</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters,</div>
+<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>                         <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
+<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>                         track_container_t&amp; trackContainer,</div>
+<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>                         TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, trackContainer);</div>
+<div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>    <span class="keywordflow">return</span> startPath(propState, initialParameters, tfOptions, rootBranch)</div>
+<div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>        .transform([&amp;] { <span class="keywordflow">return</span> takePath(propState.actor); });</div>
+<div class="line"><a id="l01131" name="l01131"></a><span class="lineno"> 1131</span>  }</div>
 </div>
-<div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span></div>
-<div class="foldopen" id="foldopen01132" data-start="{" data-end="}">
-<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b"> 1132</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;Path&gt;</a> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b">continueBranch</a>(TrackProxy branch,</div>
-<div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>                              <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, branch.container());</div>
-<div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>    <span class="keywordflow">return</span> continuePath(propState, tfOptions, branch).transform([&amp;] {</div>
-<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>      <span class="keywordflow">return</span> takePath(propState.actor);</div>
-<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>    });</div>
-<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>  }</div>
+<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"> 1132</span></div>
+<div class="foldopen" id="foldopen01142" data-start="{" data-end="}">
+<div class="line"><a id="l01142" name="l01142"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b"> 1142</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;Path&gt;</a> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b">continueBranch</a>(TrackProxy branch,</div>
+<div class="line"><a id="l01143" name="l01143"></a><span class="lineno"> 1143</span>                              <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01144" name="l01144"></a><span class="lineno"> 1144</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, branch.container());</div>
+<div class="line"><a id="l01145" name="l01145"></a><span class="lineno"> 1145</span>    <span class="keywordflow">return</span> continuePath(propState, tfOptions, branch).transform([&amp;] {</div>
+<div class="line"><a id="l01146" name="l01146"></a><span class="lineno"> 1146</span>      <span class="keywordflow">return</span> takePath(propState.actor);</div>
+<div class="line"><a id="l01147" name="l01147"></a><span class="lineno"> 1147</span>    });</div>
+<div class="line"><a id="l01148" name="l01148"></a><span class="lineno"> 1148</span>  }</div>
 </div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span></div>
-<div class="foldopen" id="foldopen01155" data-start="{" data-end="}">
-<div class="line"><a id="l01155" name="l01155"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904"> 1155</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;std::vector&lt;TrackProxy&gt;</a>&gt; <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">findTracks</a>(</div>
-<div class="line"><a id="l01156" name="l01156"></a><span class="lineno"> 1156</span>      <span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters, <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
-<div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>      track_container_t&amp; trackContainer, TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, trackContainer);</div>
-<div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>    <span class="keyword">auto</span>&amp; pathState = propState.actor;</div>
-<div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span> </div>
-<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>    std::vector&lt;TrackProxy&gt; tracks;</div>
-<div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span> </div>
-<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>    <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;void&gt;</a> res =</div>
-<div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>        startPath(propState, initialParameters, tfOptions, rootBranch);</div>
-<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>    <span class="keywordflow">while</span> (res.<a class="code hl_function" href="class_acts_1_1_result.html#a2a5bc0121910320ccb1ada73064ed21e">ok</a>()) {</div>
-<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>      <span class="keywordflow">if</span> (pathState.keepTrack) {</div>
-<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>        tracks.push_back(*pathState.currentBranch);</div>
-<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span>      }</div>
-<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span> </div>
-<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span>      <span class="keywordflow">if</span> (pathState.pendingBranches.empty()) {</div>
-<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span>        <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Stop CKF with &quot;</span> &lt;&lt; tracks.size() &lt;&lt; <span class="stringliteral">&quot; found tracks&quot;</span>);</div>
-<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>        <span class="keywordflow">return</span> tracks;</div>
-<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>      }</div>
-<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span> </div>
-<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>      <span class="keyword">const</span> TrackProxy branch = pathState.pendingBranches.back();</div>
-<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>      pathState.pendingBranches.pop_back();</div>
-<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>      res = continuePath(propState, tfOptions, branch);</div>
-<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>    }</div>
+<div class="line"><a id="l01149" name="l01149"></a><span class="lineno"> 1149</span></div>
+<div class="foldopen" id="foldopen01165" data-start="{" data-end="}">
+<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904"> 1165</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;std::vector&lt;TrackProxy&gt;</a>&gt; <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">findTracks</a>(</div>
+<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>      <span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters, <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
+<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>      track_container_t&amp; trackContainer, TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span>    <span class="keyword">auto</span> propState = makeState(tfOptions, trackContainer);</div>
+<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span>    <span class="keyword">auto</span>&amp; pathState = propState.actor;</div>
+<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span> </div>
+<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span>    std::vector&lt;TrackProxy&gt; tracks;</div>
+<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span> </div>
+<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>    <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;void&gt;</a> res =</div>
+<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span>        startPath(propState, initialParameters, tfOptions, rootBranch);</div>
+<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>    <span class="keywordflow">while</span> (res.<a class="code hl_function" href="class_acts_1_1_result.html#a2a5bc0121910320ccb1ada73064ed21e">ok</a>()) {</div>
+<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>      <span class="keywordflow">if</span> (pathState.keepTrack) {</div>
+<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>        tracks.push_back(*pathState.currentBranch);</div>
+<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>      }</div>
 <div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span> </div>
-<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>    <span class="keywordflow">return</span> res.<a class="code hl_function" href="class_acts_1_1_result.html#a92b878dab766d5afd23c06a781b79995">error</a>();</div>
-<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>  }</div>
+<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>      <span class="keywordflow">if</span> (pathState.pendingBranches.empty()) {</div>
+<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>        <a class="code hl_define" href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a>(<span class="stringliteral">&quot;Stop CKF with &quot;</span> &lt;&lt; tracks.size() &lt;&lt; <span class="stringliteral">&quot; found tracks&quot;</span>);</div>
+<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>        <span class="keywordflow">return</span> tracks;</div>
+<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>      }</div>
+<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span> </div>
+<div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>      <span class="keyword">const</span> TrackProxy branch = pathState.pendingBranches.back();</div>
+<div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>      pathState.pendingBranches.pop_back();</div>
+<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>      res = continuePath(propState, tfOptions, branch);</div>
+<div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>    }</div>
+<div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span> </div>
+<div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>    <span class="keywordflow">return</span> res.<a class="code hl_function" href="class_acts_1_1_result.html#a92b878dab766d5afd23c06a781b79995">error</a>();</div>
+<div class="line"><a id="l01191" name="l01191"></a><span class="lineno"> 1191</span>  }</div>
 </div>
-<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span></div>
-<div class="foldopen" id="foldopen01195" data-start="{" data-end="}">
-<div class="line"><a id="l01195" name="l01195"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458"> 1195</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;std::vector&lt;TrackProxy&gt;</a>&gt; <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458">findTracks</a>(</div>
-<div class="line"><a id="l01196" name="l01196"></a><span class="lineno"> 1196</span>      <span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters, <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
-<div class="line"><a id="l01197" name="l01197"></a><span class="lineno"> 1197</span>      track_container_t&amp; trackContainer)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span>    <span class="keyword">auto</span> rootBranch = trackContainer.makeTrack();</div>
-<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">findTracks</a>(initialParameters, tfOptions, trackContainer, rootBranch);</div>
-<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>  }</div>
+<div class="line"><a id="l01192" name="l01192"></a><span class="lineno"> 1192</span></div>
+<div class="foldopen" id="foldopen01205" data-start="{" data-end="}">
+<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"><a class="line" href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458"> 1205</a></span>  <a class="code hl_class" href="class_acts_1_1_result.html">Result&lt;std::vector&lt;TrackProxy&gt;</a>&gt; <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458">findTracks</a>(</div>
+<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>      <span class="keyword">const</span> <a class="code hl_class" href="class_acts_1_1_bound_track_parameters.html">BoundTrackParameters</a>&amp; initialParameters, <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
+<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>      track_container_t&amp; trackContainer)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>    <span class="keyword">auto</span> rootBranch = trackContainer.makeTrack();</div>
+<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">findTracks</a>(initialParameters, tfOptions, trackContainer, rootBranch);</div>
+<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>  }</div>
 </div>
-<div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span> </div>
-<div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span> <span class="keyword">private</span>:</div>
-<div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span>  <span class="keyword">auto</span> makeState(<span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
-<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>                 track_container_t&amp; trackContainer)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>    <span class="comment">// The actor stops the propagation itself, including at the path limit</span></div>
-<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>    <span class="keyword">using </span><a class="code hl_struct" href="struct_acts_1_1_propagator_options.html">PropagatorOptions</a> = <span class="keyword">typename</span> propagator_t::template <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options&lt;Actor&gt;</a>;</div>
-<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>    <a class="code hl_struct" href="struct_acts_1_1_propagator_options.html">PropagatorOptions</a> propOptions(tfOptions.geoContext,</div>
-<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>                                  tfOptions.magFieldContext);</div>
-<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span> </div>
-<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>    <span class="comment">// Set the trivial propagator options</span></div>
-<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>    propOptions.setPlainOptions(tfOptions.propagatorPlainOptions);</div>
-<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span> </div>
-<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>    <span class="comment">// Catch the actor</span></div>
-<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>    <span class="keyword">auto</span>&amp; combKalmanActor = propOptions.actor;</div>
-<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>    combKalmanActor.targetSurface = tfOptions.targetSurface;</div>
-<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>    combKalmanActor.multipleScattering = tfOptions.multipleScattering;</div>
-<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>    combKalmanActor.energyLoss = tfOptions.energyLoss;</div>
-<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>    combKalmanActor.skipPrePropagationUpdate =</div>
-<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>        tfOptions.skipPrePropagationUpdate;</div>
-<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    combKalmanActor.recordMaterialStates = tfOptions.recordMaterialStates;</div>
-<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>    combKalmanActor.actorLogger = m_actorLogger.get();</div>
-<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span>    combKalmanActor.updaterLogger = m_updaterLogger.get();</div>
-<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>    combKalmanActor.calibrationContextPtr = &amp;tfOptions.calibrationContext.get();</div>
-<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span> </div>
-<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>    <span class="comment">// copy delegates to calibrator, updater, branch stopper</span></div>
-<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>    combKalmanActor.extensions = tfOptions.extensions;</div>
-<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span> </div>
-<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>    <span class="comment">// The bremsstrahlung parameters only exist on the multi-component options.</span></div>
-<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (IsMultiStepper) {</div>
-<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>      combKalmanActor.brem.maxComponents = tfOptions.maxComponents;</div>
-<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>      combKalmanActor.brem.weightCutoff = tfOptions.weightCutoff;</div>
-<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>      combKalmanActor.brem.mergeMethod = tfOptions.mergeMethod;</div>
-<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span>      combKalmanActor.brem.betheHeitlerApprox =</div>
-<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span>          tfOptions.betheHeitlerApprox.get();</div>
-<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span>    }</div>
-<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span> </div>
-<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>    <span class="keyword">auto</span> propState = m_propagator.makeState(propOptions);</div>
-<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>    propState.actor.trackStates = &amp;trackContainer.trackStateContainer();</div>
-<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>    <span class="keywordflow">return</span> propState;</div>
-<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>  }</div>
-<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span></div>
-<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
-<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>  Result&lt;void&gt; startPath(propagator_state_t&amp; propState,</div>
-<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>                         <span class="keyword">const</span> BoundTrackParameters&amp; initialParameters,</div>
-<div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span>                         <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
-<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>                         TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>    <span class="comment">// make sure the right particle hypothesis is set on the root branch</span></div>
-<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>    rootBranch.setParticleHypothesis(initialParameters.particleHypothesis());</div>
-<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span> </div>
-<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>    propState.actor.currentBranch = rootBranch;</div>
-<div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>    <span class="keywordflow">return</span> followPath(propState, initialParameters, tfOptions);</div>
-<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>  }</div>
-<div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span></div>
-<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
-<div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>  Result&lt;void&gt; continuePath(propagator_state_t&amp; propState,</div>
-<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>                            <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions, TrackProxy branch)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>    <span class="keyword">const</span> <span class="keyword">auto</span> tip = branch.outermostTrackState();</div>
+<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span> </div>
+<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span> <span class="keyword">private</span>:</div>
+<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>  <span class="keyword">auto</span> makeState(<span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
+<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>                 track_container_t&amp; trackContainer)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>    <span class="comment">// The actor stops the propagation itself, including at the path limit</span></div>
+<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>    <span class="keyword">using </span><a class="code hl_struct" href="struct_acts_1_1_propagator_options.html">PropagatorOptions</a> = <span class="keyword">typename</span> propagator_t::template <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options&lt;Actor&gt;</a>;</div>
+<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>    <a class="code hl_struct" href="struct_acts_1_1_propagator_options.html">PropagatorOptions</a> propOptions(tfOptions.geoContext,</div>
+<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>                                  tfOptions.magFieldContext);</div>
+<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span> </div>
+<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    <span class="comment">// Set the trivial propagator options</span></div>
+<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>    propOptions.setPlainOptions(tfOptions.propagatorPlainOptions);</div>
+<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span> </div>
+<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>    <span class="comment">// Catch the actor</span></div>
+<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>    <span class="keyword">auto</span>&amp; combKalmanActor = propOptions.actor;</div>
+<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>    combKalmanActor.targetSurface = tfOptions.targetSurface;</div>
+<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>    combKalmanActor.multipleScattering = tfOptions.multipleScattering;</div>
+<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>    combKalmanActor.energyLoss = tfOptions.energyLoss;</div>
+<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>    combKalmanActor.skipPrePropagationUpdate =</div>
+<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>        tfOptions.skipPrePropagationUpdate;</div>
+<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>    combKalmanActor.recordMaterialStates = tfOptions.recordMaterialStates;</div>
+<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>    combKalmanActor.actorLogger = m_actorLogger.get();</div>
+<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>    combKalmanActor.updaterLogger = m_updaterLogger.get();</div>
+<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span>    combKalmanActor.calibrationContextPtr = &amp;tfOptions.calibrationContext.get();</div>
+<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span> </div>
+<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span>    <span class="comment">// copy delegates to calibrator, updater, branch stopper</span></div>
+<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span>    combKalmanActor.extensions = tfOptions.extensions;</div>
+<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span> </div>
+<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>    <span class="comment">// The bremsstrahlung parameters only exist on the multi-component options.</span></div>
+<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (IsMultiStepper) {</div>
+<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>      combKalmanActor.brem.maxComponents = tfOptions.maxComponents;</div>
+<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>      combKalmanActor.brem.weightCutoff = tfOptions.weightCutoff;</div>
+<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>      combKalmanActor.brem.mergeMethod = tfOptions.mergeMethod;</div>
+<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      combKalmanActor.brem.betheHeitlerApprox =</div>
+<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>          tfOptions.betheHeitlerApprox.get();</div>
+<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>    }</div>
+<div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span> </div>
+<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>    <span class="keyword">auto</span> propState = m_propagator.makeState(propOptions);</div>
+<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>    propState.actor.trackStates = &amp;trackContainer.trackStateContainer();</div>
+<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>    <span class="keywordflow">return</span> propState;</div>
+<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>  }</div>
+<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span></div>
+<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
+<div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>  Result&lt;void&gt; startPath(propagator_state_t&amp; propState,</div>
+<div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>                         <span class="keyword">const</span> BoundTrackParameters&amp; initialParameters,</div>
+<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>                         <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions,</div>
+<div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>                         TrackProxy rootBranch)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>    <span class="comment">// make sure the right particle hypothesis is set on the root branch</span></div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>    rootBranch.setParticleHypothesis(initialParameters.particleHypothesis());</div>
 <div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span> </div>
-<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>    <span class="keyword">auto</span>&amp; pathState = propState.actor;</div>
-<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>    pathState.currentBranch = branch;</div>
-<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>    pathState.accumulatedJacobian = BoundMatrix::Identity();</div>
-<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span>    pathState.pathLengthOffset = tip.pathLength();</div>
-<div class="line"><a id="l01266" name="l01266"></a><span class="lineno"> 1266</span>    pathState.continuesBranch = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01267" name="l01267"></a><span class="lineno"> 1267</span>    pathState.finished = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01268" name="l01268"></a><span class="lineno"> 1268</span> </div>
-<div class="line"><a id="l01269" name="l01269"></a><span class="lineno"> 1269</span>    <span class="keyword">const</span> <span class="keyword">auto</span> stopResult = tfOptions.extensions.branchStopper(branch, tip);</div>
-<div class="line"><a id="l01270" name="l01270"></a><span class="lineno"> 1270</span>    <span class="keywordflow">if</span> (stopResult != CombinatorialKalmanFilterBranchStopperResult::Continue) {</div>
-<div class="line"><a id="l01271" name="l01271"></a><span class="lineno"> 1271</span>      propState.options.actor.finishPath(pathState, stopResult);</div>
-<div class="line"><a id="l01272" name="l01272"></a><span class="lineno"> 1272</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l01273" name="l01273"></a><span class="lineno"> 1273</span>    }</div>
-<div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span> </div>
-<div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>    <span class="keywordflow">return</span> followPath(</div>
-<div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span>        propState,</div>
-<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>        BoundTrackParameters(tip.referenceSurface().getSharedPtr(),</div>
-<div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span>                             tip.filtered(), tip.filteredCovariance(),</div>
-<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>                             branch.particleHypothesis()),</div>
-<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>        tfOptions);</div>
-<div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span>  }</div>
-<div class="line"><a id="l01282" name="l01282"></a><span class="lineno"> 1282</span> </div>
-<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
-<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>  Result&lt;void&gt; followPath(propagator_state_t&amp; propState,</div>
-<div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span>                          <span class="keyword">const</span> BoundTrackParameters&amp; parameters,</div>
-<div class="line"><a id="l01286" name="l01286"></a><span class="lineno"> 1286</span>                          <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>    <span class="comment">// The step limit holds for all paths of the propagator state together</span></div>
-<div class="line"><a id="l01288" name="l01288"></a><span class="lineno"> 1288</span>    <span class="keyword">const</span> <span class="keyword">auto</span> steps = propState.steps;</div>
-<div class="line"><a id="l01289" name="l01289"></a><span class="lineno"> 1289</span>    <span class="keyword">const</span> Result&lt;void&gt; initResult = [&amp;]() {</div>
-<div class="line"><a id="l01290" name="l01290"></a><span class="lineno"> 1290</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
-<div class="line"><a id="l01291" name="l01291"></a><span class="lineno"> 1291</span>        <span class="keywordflow">return</span> m_propagator.initialize(propState, parameters,</div>
-<div class="line"><a id="l01292" name="l01292"></a><span class="lineno"> 1292</span>                                       tfOptions.targetSurface);</div>
-<div class="line"><a id="l01293" name="l01293"></a><span class="lineno"> 1293</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>        <span class="keyword">const</span> MultiComponentBoundTrackParameters multiParameters(</div>
-<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>            parameters.referenceSurface().getSharedPtr(),</div>
-<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>            parameters.parameters(), parameters.covariance(),</div>
-<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>            parameters.particleHypothesis());</div>
-<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>        <span class="keywordflow">return</span> m_propagator.initialize(propState, multiParameters,</div>
-<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>                                       tfOptions.targetSurface);</div>
-<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>      }</div>
-<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>    }();</div>
-<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>    <span class="keywordflow">if</span> (!initResult.ok()) {</div>
-<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>      <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Propagation initialization failed: &quot;</span> &lt;&lt; initResult.error());</div>
-<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>      <span class="keywordflow">return</span> initResult.error();</div>
-<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>    }</div>
-<div class="line"><a id="l01306" name="l01306"></a><span class="lineno"> 1306</span>    propState.steps = steps;</div>
-<div class="line"><a id="l01307" name="l01307"></a><span class="lineno"> 1307</span> </div>
-<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span>    <span class="keyword">const</span> Result&lt;void&gt; propagationResult = m_propagator.propagate(propState);</div>
-<div class="line"><a id="l01309" name="l01309"></a><span class="lineno"> 1309</span>    <span class="keywordflow">if</span> (!propagationResult.ok()) {</div>
-<div class="line"><a id="l01310" name="l01310"></a><span class="lineno"> 1310</span>      <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Propagation failed: &quot;</span> &lt;&lt; propagationResult.error() &lt;&lt; <span class="stringliteral">&quot; &quot;</span></div>
-<div class="line"><a id="l01311" name="l01311"></a><span class="lineno"> 1311</span>                                        &lt;&lt; propagationResult.error().message()</div>
-<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>                                        &lt;&lt; <span class="stringliteral">&quot; with the parameters: \n&quot;</span></div>
-<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span>                                        &lt;&lt; parameters.parameters());</div>
-<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>      <span class="keywordflow">return</span> propagationResult.error();</div>
+<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>    propState.actor.currentBranch = rootBranch;</div>
+<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>    <span class="keywordflow">return</span> followPath(propState, initialParameters, tfOptions);</div>
+<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>  }</div>
+<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span></div>
+<div class="line"><a id="l01267" name="l01267"></a><span class="lineno"> 1267</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
+<div class="line"><a id="l01268" name="l01268"></a><span class="lineno"> 1268</span>  Result&lt;void&gt; continuePath(propagator_state_t&amp; propState,</div>
+<div class="line"><a id="l01269" name="l01269"></a><span class="lineno"> 1269</span>                            <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions, TrackProxy branch)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01270" name="l01270"></a><span class="lineno"> 1270</span>    <span class="keyword">const</span> <span class="keyword">auto</span> tip = branch.outermostTrackState();</div>
+<div class="line"><a id="l01271" name="l01271"></a><span class="lineno"> 1271</span> </div>
+<div class="line"><a id="l01272" name="l01272"></a><span class="lineno"> 1272</span>    <span class="keyword">auto</span>&amp; pathState = propState.actor;</div>
+<div class="line"><a id="l01273" name="l01273"></a><span class="lineno"> 1273</span>    pathState.currentBranch = branch;</div>
+<div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span>    pathState.accumulatedJacobian = BoundMatrix::Identity();</div>
+<div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>    pathState.pathLengthOffset = tip.pathLength();</div>
+<div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span>    pathState.continuesBranch = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>    pathState.finished = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span> </div>
+<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>    <span class="keyword">const</span> <span class="keyword">auto</span> stopResult = tfOptions.extensions.branchStopper(branch, tip);</div>
+<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>    <span class="keywordflow">if</span> (stopResult != CombinatorialKalmanFilterBranchStopperResult::Continue) {</div>
+<div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span>      propState.options.actor.finishPath(pathState, stopResult);</div>
+<div class="line"><a id="l01282" name="l01282"></a><span class="lineno"> 1282</span>      <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
+<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span>    }</div>
+<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span> </div>
+<div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span>    <span class="keywordflow">return</span> followPath(</div>
+<div class="line"><a id="l01286" name="l01286"></a><span class="lineno"> 1286</span>        propState,</div>
+<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>        BoundTrackParameters(tip.referenceSurface().getSharedPtr(),</div>
+<div class="line"><a id="l01288" name="l01288"></a><span class="lineno"> 1288</span>                             tip.filtered(), tip.filteredCovariance(),</div>
+<div class="line"><a id="l01289" name="l01289"></a><span class="lineno"> 1289</span>                             branch.particleHypothesis()),</div>
+<div class="line"><a id="l01290" name="l01290"></a><span class="lineno"> 1290</span>        tfOptions);</div>
+<div class="line"><a id="l01291" name="l01291"></a><span class="lineno"> 1291</span>  }</div>
+<div class="line"><a id="l01292" name="l01292"></a><span class="lineno"> 1292</span> </div>
+<div class="line"><a id="l01293" name="l01293"></a><span class="lineno"> 1293</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> propagator_state_t&gt;</div>
+<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>  Result&lt;void&gt; followPath(propagator_state_t&amp; propState,</div>
+<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>                          <span class="keyword">const</span> BoundTrackParameters&amp; parameters,</div>
+<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>                          <span class="keyword">const</span> <a class="code hl_typedef" href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Options</a>&amp; tfOptions)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>    <span class="comment">// The step limit holds for all paths of the propagator state together</span></div>
+<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>    <span class="keyword">const</span> <span class="keyword">auto</span> steps = propState.steps;</div>
+<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>    <span class="keyword">const</span> Result&lt;void&gt; initResult = [&amp;]() {</div>
+<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!IsMultiStepper) {</div>
+<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>        <span class="keywordflow">return</span> m_propagator.initialize(propState, parameters,</div>
+<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>                                       tfOptions.targetSurface);</div>
+<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>        <span class="keyword">const</span> MultiComponentBoundTrackParameters multiParameters(</div>
+<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>            parameters.referenceSurface().getSharedPtr(),</div>
+<div class="line"><a id="l01306" name="l01306"></a><span class="lineno"> 1306</span>            parameters.parameters(), parameters.covariance(),</div>
+<div class="line"><a id="l01307" name="l01307"></a><span class="lineno"> 1307</span>            parameters.particleHypothesis());</div>
+<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span>        <span class="keywordflow">return</span> m_propagator.initialize(propState, multiParameters,</div>
+<div class="line"><a id="l01309" name="l01309"></a><span class="lineno"> 1309</span>                                       tfOptions.targetSurface);</div>
+<div class="line"><a id="l01310" name="l01310"></a><span class="lineno"> 1310</span>      }</div>
+<div class="line"><a id="l01311" name="l01311"></a><span class="lineno"> 1311</span>    }();</div>
+<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>    <span class="keywordflow">if</span> (!initResult.ok()) {</div>
+<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span>      <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Propagation initialization failed: &quot;</span> &lt;&lt; initResult.error());</div>
+<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>      <span class="keywordflow">return</span> initResult.error();</div>
 <div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>    }</div>
-<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span> </div>
-<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
-<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>  }</div>
-<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span></div>
-<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  <span class="keyword">static</span> Path takePath(<span class="keyword">typename</span> <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">Actor::State</a>&amp; pathState) {</div>
-<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>    Path path;</div>
-<div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>    <span class="keywordflow">if</span> (pathState.keepTrack) {</div>
-<div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>      path.track = pathState.currentBranch;</div>
+<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>    propState.steps = steps;</div>
+<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span> </div>
+<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>    <span class="keyword">const</span> Result&lt;void&gt; propagationResult = m_propagator.propagate(propState);</div>
+<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>    <span class="keywordflow">if</span> (!propagationResult.ok()) {</div>
+<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>      <a class="code hl_define" href="group__logging__macros.html#gaef98eb4223fd95f499d7d18626ae3b09">ACTS_DEBUG</a>(<span class="stringliteral">&quot;Propagation failed: &quot;</span> &lt;&lt; propagationResult.error() &lt;&lt; <span class="stringliteral">&quot; &quot;</span></div>
+<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>                                        &lt;&lt; propagationResult.error().message()</div>
+<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>                                        &lt;&lt; <span class="stringliteral">&quot; with the parameters: \n&quot;</span></div>
+<div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>                                        &lt;&lt; parameters.parameters());</div>
+<div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>      <span class="keywordflow">return</span> propagationResult.error();</div>
 <div class="line"><a id="l01325" name="l01325"></a><span class="lineno"> 1325</span>    }</div>
-<div class="line"><a id="l01326" name="l01326"></a><span class="lineno"> 1326</span>    path.pendingBranches = std::move(pathState.pendingBranches);</div>
-<div class="line"><a id="l01327" name="l01327"></a><span class="lineno"> 1327</span>    <span class="keywordflow">return</span> path;</div>
+<div class="line"><a id="l01326" name="l01326"></a><span class="lineno"> 1326</span> </div>
+<div class="line"><a id="l01327" name="l01327"></a><span class="lineno"> 1327</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_acts_1_1_result.html#ab5adc37a48262f97eeb5fe9b16159401">Result&lt;void&gt;::success</a>();</div>
 <div class="line"><a id="l01328" name="l01328"></a><span class="lineno"> 1328</span>  }</div>
-<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span>};</div>
+<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span></div>
+<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>  <span class="keyword">static</span> Path takePath(<span class="keyword">typename</span> <a class="code hl_struct" href="struct_acts_1_1_combinatorial_kalman_filter_1_1_actor_1_1_state.html">Actor::State</a>&amp; pathState) {</div>
+<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>    Path path;</div>
+<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>    <span class="keywordflow">if</span> (pathState.keepTrack) {</div>
+<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>      path.track = pathState.currentBranch;</div>
+<div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>    }</div>
+<div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>    path.pendingBranches = std::move(pathState.pendingBranches);</div>
+<div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>    <span class="keywordflow">return</span> path;</div>
+<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>  }</div>
+<div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>};</div>
 </div>
-<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span></div>
-<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span> </div>
-<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>}  <span class="comment">// namespace Acts</span></div>
+<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span></div>
+<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span> </div>
+<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>}  <span class="comment">// namespace Acts</span></div>
 <div class="ttc" id="aclass_acts_1_1_bethe_heitler_approx_html"><div class="ttname"><a href="class_acts_1_1_bethe_heitler_approx.html">Acts::BetheHeitlerApprox</a></div><div class="ttdoc">Interface for Bethe-Heitler Gaussian mixture approximations.</div><div class="ttdef"><b>Definition</b> BetheHeitlerApprox.hpp:60</div></div>
 <div class="ttc" id="aclass_acts_1_1_bound_track_parameters_html"><div class="ttname"><a href="class_acts_1_1_bound_track_parameters.html">Acts::BoundTrackParameters</a></div><div class="ttdoc">Track parameters bound to a reference surface for a single track.</div><div class="ttdef"><b>Definition</b> BoundTrackParameters.hpp:36</div></div>
 <div class="ttc" id="aclass_acts_1_1_calibration_context_html"><div class="ttname"><a href="class_acts_1_1_calibration_context.html">Acts::CalibrationContext</a></div><div class="ttdoc">This is the central definition of the Acts payload object regarding detector calibration.</div><div class="ttdef"><b>Definition</b> CalibrationContext.hpp:27</div></div>
-<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_a0d0417536059b3bd1aaff62674a1b25b"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b">Acts::CombinatorialKalmanFilter::continueBranch</a></div><div class="ttdeci">Result&lt; Path &gt; continueBranch(TrackProxy branch, const Options &amp;tfOptions) const</div><div class="ttdoc">Continue one of the unexplored branches of an earlier path.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1132</div></div>
+<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_a0d0417536059b3bd1aaff62674a1b25b"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#a0d0417536059b3bd1aaff62674a1b25b">Acts::CombinatorialKalmanFilter::continueBranch</a></div><div class="ttdeci">Result&lt; Path &gt; continueBranch(TrackProxy branch, const Options &amp;tfOptions) const</div><div class="ttdoc">Continue one of the unexplored branches of an earlier path.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1142</div></div>
 <div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_a73babed6b5e06588d567cfa23fd7b0cf"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#a73babed6b5e06588d567cfa23fd7b0cf">Acts::CombinatorialKalmanFilter::CombinatorialKalmanFilter</a></div><div class="ttdeci">CombinatorialKalmanFilter(propagator_t pPropagator, std::unique_ptr&lt; const Logger &gt; _logger=getDefaultLogger(&quot;CKF&quot;, Logging::INFO))</div><div class="ttdoc">Constructor with propagator and logging level.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:237</div></div>
-<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_a91092d254a814da035af8b78dbd93458"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458">Acts::CombinatorialKalmanFilter::findTracks</a></div><div class="ttdeci">Result&lt; std::vector&lt; TrackProxy &gt; &gt; findTracks(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer) const</div><div class="ttdoc">Combinatorial Kalman Filter implementation, calls the Kalman filter.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1195</div></div>
-<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_aa3125c8796ba302ab7b375e4a30d1904"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">Acts::CombinatorialKalmanFilter::findTracks</a></div><div class="ttdeci">Result&lt; std::vector&lt; TrackProxy &gt; &gt; findTracks(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</div><div class="ttdoc">Find all tracks by following all branches, depth first.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1155</div></div>
-<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_af28e7ab1e784e5cd2f937622fcc60a2d"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Acts::CombinatorialKalmanFilter::Options</a></div><div class="ttdeci">std::conditional_t&lt; IsMultiStepper, BremCombinatorialKalmanFilterOptions&lt; track_container_t &gt;, CombinatorialKalmanFilterOptions&lt; track_container_t &gt; &gt; Options</div><div class="ttdoc">Options for this filter instantiation, selected by the stepper: the plain CombinatorialKalmanFilterOp...</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1099</div></div>
-<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_afe315846aed5ce4a2ec943e7561cfc37"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37">Acts::CombinatorialKalmanFilter::findTrack</a></div><div class="ttdeci">Result&lt; Path &gt; findTrack(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</div><div class="ttdoc">Follow the best branch on every surface and leave the others unexplored.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1114</div></div>
+<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_a91092d254a814da035af8b78dbd93458"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#a91092d254a814da035af8b78dbd93458">Acts::CombinatorialKalmanFilter::findTracks</a></div><div class="ttdeci">Result&lt; std::vector&lt; TrackProxy &gt; &gt; findTracks(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer) const</div><div class="ttdoc">Combinatorial Kalman Filter implementation, calls the Kalman filter.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1205</div></div>
+<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_aa3125c8796ba302ab7b375e4a30d1904"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#aa3125c8796ba302ab7b375e4a30d1904">Acts::CombinatorialKalmanFilter::findTracks</a></div><div class="ttdeci">Result&lt; std::vector&lt; TrackProxy &gt; &gt; findTracks(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</div><div class="ttdoc">Find all tracks by following all branches, depth first.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1165</div></div>
+<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_af28e7ab1e784e5cd2f937622fcc60a2d"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#af28e7ab1e784e5cd2f937622fcc60a2d">Acts::CombinatorialKalmanFilter::Options</a></div><div class="ttdeci">std::conditional_t&lt; IsMultiStepper, BremCombinatorialKalmanFilterOptions&lt; track_container_t &gt;, CombinatorialKalmanFilterOptions&lt; track_container_t &gt; &gt; Options</div><div class="ttdoc">Options for this filter instantiation, selected by the stepper: the plain CombinatorialKalmanFilterOp...</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1109</div></div>
+<div class="ttc" id="aclass_acts_1_1_combinatorial_kalman_filter_html_afe315846aed5ce4a2ec943e7561cfc37"><div class="ttname"><a href="class_acts_1_1_combinatorial_kalman_filter.html#afe315846aed5ce4a2ec943e7561cfc37">Acts::CombinatorialKalmanFilter::findTrack</a></div><div class="ttdeci">Result&lt; Path &gt; findTrack(const BoundTrackParameters &amp;initialParameters, const Options &amp;tfOptions, track_container_t &amp;trackContainer, TrackProxy rootBranch) const</div><div class="ttdoc">Follow the best branch on every surface and leave the others unexplored.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilter.hpp:1124</div></div>
 <div class="ttc" id="aclass_acts_1_1_geometry_context_html"><div class="ttname"><a href="class_acts_1_1_geometry_context.html">Acts::GeometryContext</a></div><div class="ttdoc">This is the central definition of the Acts payload object regarding detector geometry status (e....</div><div class="ttdef"><b>Definition</b> GeometryContext.hpp:42</div></div>
 <div class="ttc" id="aclass_acts_1_1_logger_html"><div class="ttname"><a href="class_acts_1_1_logger.html">Acts::Logger</a></div><div class="ttdoc">class for printing debug output</div><div class="ttdef"><b>Definition</b> Logger.hpp:678</div></div>
 <div class="ttc" id="aclass_acts_1_1_magnetic_field_context_html"><div class="ttname"><a href="class_acts_1_1_magnetic_field_context.html">Acts::MagneticFieldContext</a></div><div class="ttdoc">Context object for lookup of magnetic field values.</div><div class="ttdef"><b>Definition</b> MagneticFieldContext.hpp:34</div></div>
@@ -1256,7 +1265,7 @@ $(function(){initNavTree('_combinatorial_kalman_filter_8hpp_source.html','','');
 <div class="ttc" id="aconcept_acts_1_1_concepts_1_1_multi_stepper_html"><div class="ttname"><a href="concept_acts_1_1_concepts_1_1_multi_stepper.html">Acts::Concepts::MultiStepper</a></div><div class="ttdoc">Concept that is satisfied by multi-steppers.</div><div class="ttdef"><b>Definition</b> StepperConcept.hpp:132</div></div>
 <div class="ttc" id="agroup__errors_html_ga5708898bc604b9dfedc12319218b8c1b"><div class="ttname"><a href="group__errors.html#ga5708898bc604b9dfedc12319218b8c1b">Acts::CombinatorialKalmanFilterError</a></div><div class="ttdeci">CombinatorialKalmanFilterError</div><div class="ttdoc">Error codes for combinatorial Kalman filter operations.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilterError.hpp:18</div></div>
 <div class="ttc" id="agroup__errors_html_gga5708898bc604b9dfedc12319218b8c1ba3b19dd219405eef6b47cac8bbc764d82"><div class="ttname"><a href="group__errors.html#gga5708898bc604b9dfedc12319218b8c1ba3b19dd219405eef6b47cac8bbc764d82">Acts::CombinatorialKalmanFilterError::NoMeasurementExpected</a></div><div class="ttdeci">@ NoMeasurementExpected</div><div class="ttdoc">No measurement expected on the current surface.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilterError.hpp:31</div></div>
-<div class="ttc" id="agroup__errors_html_gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c"><div class="ttname"><a href="group__errors.html#gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c">Acts::CombinatorialKalmanFilterError::UnsupportedTrackState</a></div><div class="ttdeci">@ UnsupportedTrackState</div><div class="ttdoc">The track state creator returned a track state which is neither a measurement nor an outlier.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilterError.hpp:34</div></div>
+<div class="ttc" id="agroup__errors_html_gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c"><div class="ttname"><a href="group__errors.html#gga5708898bc604b9dfedc12319218b8c1ba5a5b1762b41ab060567dcd03d53e961c">Acts::CombinatorialKalmanFilterError::UnsupportedTrackState</a></div><div class="ttdeci">@ UnsupportedTrackState</div><div class="ttdoc">The track state creator returned a track state which is neither a measurement, an outlier nor a hole.</div><div class="ttdef"><b>Definition</b> CombinatorialKalmanFilterError.hpp:34</div></div>
 <div class="ttc" id="agroup__logging__macros_html_ga32cd83ddccb067ada37acc8e24246c89"><div class="ttname"><a href="group__logging__macros.html#ga32cd83ddccb067ada37acc8e24246c89">ACTS_WARNING</a></div><div class="ttdeci">#define ACTS_WARNING(x)</div><div class="ttdoc">macro for warning debug output</div><div class="ttdef"><b>Definition</b> Logger.hpp:124</div></div>
 <div class="ttc" id="agroup__logging__macros_html_ga3f6a1f0c2f92795a233960dc6024e99c"><div class="ttname"><a href="group__logging__macros.html#ga3f6a1f0c2f92795a233960dc6024e99c">ACTS_ERROR</a></div><div class="ttdeci">#define ACTS_ERROR(x)</div><div class="ttdoc">macro for error debug output</div><div class="ttdef"><b>Definition</b> Logger.hpp:135</div></div>
 <div class="ttc" id="agroup__logging__macros_html_gad5196e525ccf0b3ff5a6e011dc38b385"><div class="ttname"><a href="group__logging__macros.html#gad5196e525ccf0b3ff5a6e011dc38b385">ACTS_VERBOSE</a></div><div class="ttdeci">#define ACTS_VERBOSE(x)</div><div class="ttdoc">macro for verbose debug output</div><div class="ttdef"><b>Definition</b> Logger.hpp:91</div></div>

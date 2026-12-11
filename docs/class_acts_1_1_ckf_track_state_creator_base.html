@@ -181,7 +181,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename track_container_t&gt;<br />
 class Acts::CkfTrackStateCreatorBase&lt; track_container_t &gt;</div><p>Base for the creation of track states in the combinatorial Kalman filter, see <a class="el" href="struct_acts_1_1_combinatorial_kalman_filter_extensions.html#ae6df1e2ef73946c24aba2b1b07b3a966">CombinatorialKalmanFilterExtensions::createTrackStates</a>. </p>
 <p>Connect a derived creator with <span class="tt">creator.connect(extensions.createTrackStates)</span>.</p>
-<p>The selection runs on whatever the derived class calls a measurement, and only the selected ones become track states.</p>
+<p>The selection runs on whatever the derived class calls a measurement, and only the selected ones become track states. If it selects none, the creator makes one track state without a measurement: a hole, or a state with no expected hit if <span class="tt">isMeasurementExpected</span> is false.</p>
 <p>The derived class has to provide</p><ul>
 <li><span class="tt">measurementRange(state)</span>: the measurements on <span class="tt">state.surface()</span></li>
 <li><span class="tt">sourceLink(state, measurement)</span>: the uncalibrated source link</li>
@@ -469,7 +469,7 @@ template&lt;typename track_container_t&gt; </div>
 </div><div class="memdoc">
 
 <p>Whether a measurement is expected on this surface if none is selected, e.g. </p>
-<p>false for a dead module or a prediction outside of the active area.</p>
+<p>false for a dead module or a prediction outside of the active area. Without one, the track state on the surface is a hole if this is true and a state with no expected hit otherwise.</p>
 <dl class="section return"><dt>Returns</dt><dd>true, i.e. a missing measurement is a hole </dd></dl>
 
 </div>
