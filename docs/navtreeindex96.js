@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"structdetray_1_1name__map.html#a811841dd8e11bdbfba5f5d0893dde636":[8,0,3,140,13],
 "structdetray_1_1name__map.html#a824da91a2763933342309bba80c763ea":[6,0,4,127,2],
 "structdetray_1_1name__map.html#a824da91a2763933342309bba80c763ea":[8,0,3,140,2],
 "structdetray_1_1name__map.html#a86de9db076036d64ded942ef8c2b38c1":[6,0,4,127,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "structdetray_1_1propagation__validation__config.html#a1ae293b17f6865de971950f5d1640c03":[8,0,3,156,1],
 "structdetray_1_1propagation__validation__config.html#a3041d66cfc93722531db8d8d7b93f031":[6,0,4,143,6],
 "structdetray_1_1propagation__validation__config.html#a3041d66cfc93722531db8d8d7b93f031":[8,0,3,156,6],
-"structdetray_1_1propagation__validation__config.html#a327ef7fa2acd186135ecdaf3ba041a62":[6,0,4,143,2],
-"structdetray_1_1propagation__validation__config.html#a327ef7fa2acd186135ecdaf3ba041a62":[8,0,3,156,2]
+"structdetray_1_1propagation__validation__config.html#a327ef7fa2acd186135ecdaf3ba041a62":[6,0,4,143,2]
 };

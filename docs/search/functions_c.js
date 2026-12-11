@@ -34,7 +34,7 @@ var searchData=
   ['makenextsibling_31',['makeNextSibling',['../class_acts_1_1_multi_index.html#a84828370a59e014e229868cdcd4b2390',1,'Acts::MultiIndex']]],
   ['makenodestorage_32',['makeNodeStorage',['../class_acts_1_1_experimental_1_1_graph_based_track_seeder.html#a8ad63488ab87085f3be985e3b6964541',1,'Acts::Experimental::GraphBasedTrackSeeder']]],
   ['makenucleusgroundstate_33',['makeNucleusGroundState',['../namespace_acts.html#aba9e1010998ed0a39553174f81cc6c3c',1,'Acts']]],
-  ['makepassiveelement_34',['makePassiveElement',['../class_acts_1_1_blueprint_builder.html#ac46c9433a039c6f0711e8ad4e3e6eec0',1,'Acts::BlueprintBuilder::makePassiveElement()'],['../class_acts_1_1_experimental_1_1_blueprint_builder.html#ac46c9433a039c6f0711e8ad4e3e6eec0',1,'Acts::Experimental::BlueprintBuilder::makePassiveElement()']]],
+  ['makepassiveelement_34',['makePassiveElement',['../class_acts_1_1_blueprint_builder.html#ae2b16b7213f9bea3c6ce0b75b1448076',1,'Acts::BlueprintBuilder::makePassiveElement()'],['../class_acts_1_1_experimental_1_1_blueprint_builder.html#ae2b16b7213f9bea3c6ce0b75b1448076',1,'Acts::Experimental::BlueprintBuilder::makePassiveElement()']]],
   ['makephithetafromdirection_35',['makePhiThetaFromDirection',['../namespace_acts.html#aa43f78ba3fcf4f16c256f1b3ac56f90b',1,'Acts']]],
   ['makeportalsalignable_36',['makePortalsAlignable',['../class_acts_1_1_volume_placement_base.html#adcfb451b5faff3cdf6deecbf1a65bc1b',1,'Acts::VolumePlacementBase']]],
   ['makeresult_37',['makeResult',['../class_acts_1_1_propagator.html#aa820f7cd3eed38a222d27ba38fcbaa5c',1,'Acts::Propagator']]],

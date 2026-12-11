@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"structdetray_1_1unit.html#afe0437791d237b4781a5a3520aeca221":[6,0,4,190,31],
 "structdetray_1_1unit.html#afe0437791d237b4781a5a3520aeca221":[8,0,3,203,31],
 "structdetray_1_1unit__vectors.html":[6,0,4,191],
 "structdetray_1_1unit__vectors.html":[8,0,3,204],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "structdetray_1_1wire__chamber__config.html#ab2720b5116d85f8fb3eb8a2014ef42ca":[8,0,3,217,2],
 "structdetray_1_1wire__chamber__config.html#abd114e5bdfe716870462d7949f12cd79":[6,0,4,204,12],
 "structdetray_1_1wire__chamber__config.html#abd114e5bdfe716870462d7949f12cd79":[8,0,3,217,12],
-"structdetray_1_1wire__chamber__config.html#abd2bbc789cf89422c09e6c3122898ee0":[6,0,4,204,28],
-"structdetray_1_1wire__chamber__config.html#abd2bbc789cf89422c09e6c3122898ee0":[8,0,3,217,28]
+"structdetray_1_1wire__chamber__config.html#abd2bbc789cf89422c09e6c3122898ee0":[6,0,4,204,28]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"structdetray_1_1ray__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#acecb08bcfd653feb529da511adf9e97e":[6,0,4,155,8],
 "structdetray_1_1ray__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#acecb08bcfd653feb529da511adf9e97e":[8,0,3,168,8],
 "structdetray_1_1ray__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#ad7449ef0156a0f2f509b4f2c457f4d0d":[6,0,4,155,15],
 "structdetray_1_1ray__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_00_01resolve__pos_01_4.html#ad7449ef0156a0f2f509b4f2c457f4d0d":[8,0,3,168,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1type__and__edge__getter.html":[8,0,3,14,0,0,1],
 "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1type__and__edge__getter.html#a2a3594625eb4ccacb7500399206d36c7":[8,0,3,14,0,0,1,0],
 "structdetray_1_1svgtools_1_1conversion_1_1material__converter.html":[8,0,3,14,0,1],
-"structdetray_1_1svgtools_1_1conversion_1_1material__converter.html#a4b989ce1c7062153df21c9c76625438d":[8,0,3,14,0,1,0],
-"structdetray_1_1svgtools_1_1conversion_1_1surface__converter.html":[8,0,3,14,0,2]
+"structdetray_1_1svgtools_1_1conversion_1_1material__converter.html#a4b989ce1c7062153df21c9c76625438d":[8,0,3,14,0,1,0]
 };

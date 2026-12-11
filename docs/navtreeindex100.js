@@ -1,5 +1,6 @@
 var NAVTREEINDEX100 =
 {
+"structdetray_1_1svgtools_1_1conversion_1_1surface__converter.html":[8,0,3,14,0,2],
 "structdetray_1_1svgtools_1_1conversion_1_1surface__converter.html#a8541acc7068ab069361c96689725b81c":[8,0,3,14,0,2,0],
 "structdetray_1_1svgtools_1_1conversion_1_1surface__converter.html#ac32c4e1d9374bc72950207383f155186":[8,0,3,14,0,2,1],
 "structdetray_1_1svgtools_1_1meta_1_1proto_1_1eta__lines.html":[8,0,3,14,1,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX100 =
 "structdetray_1_1telescope__metadata.html#a3ce92d3dfac21940d2a887b3dd548c46":[8,0,3,191,8],
 "structdetray_1_1telescope__metadata.html#a4de3d893e0f2ecee07801b39c9ef512c":[6,0,4,178,9],
 "structdetray_1_1telescope__metadata.html#a4de3d893e0f2ecee07801b39c9ef512c":[8,0,3,191,9],
-"structdetray_1_1telescope__metadata.html#a62e449257c904370933edee0b6dca06d":[6,0,4,178,4],
-"structdetray_1_1telescope__metadata.html#a62e449257c904370933edee0b6dca06d":[8,0,3,191,4]
+"structdetray_1_1telescope__metadata.html#a62e449257c904370933edee0b6dca06d":[6,0,4,178,4]
 };
