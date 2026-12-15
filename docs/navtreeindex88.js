@@ -1,5 +1,9 @@
 var NAVTREEINDEX88 =
 {
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html#ae640c0f77a465a0efe5a73507cb1a1b9":[8,0,3,1,4,1,2,0,1,0],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html":[8,0,3,1,4,1,2,1],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a0f7c7c30763ec3e23374e745ec918023":[8,0,3,1,4,1,2,1,2],
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a2f264383a3d1313ac6640fea4fc8f0be":[8,0,3,1,4,1,2,1,1],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a42a03e1e5dc9ce0727cd49008b9e9391":[8,0,3,1,4,1,2,1,0],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a53480a3464af27e42c3c3e17f67e5f73":[8,0,3,1,4,1,2,1,3],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#ae0124b253f512d26ac93097c2257e557":[8,0,3,1,4,1,2,1,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX88 =
 "structdetray_1_1barrel__generator__config.html#a245c19193f84ab43cc3f57f013d80c0b":[6,0,4,21,10],
 "structdetray_1_1barrel__generator__config.html#a245c19193f84ab43cc3f57f013d80c0b":[8,0,3,34,10],
 "structdetray_1_1barrel__generator__config.html#a29e7b76f5aa905e065c6b3e2836daa58":[6,0,4,21,3],
-"structdetray_1_1barrel__generator__config.html#a29e7b76f5aa905e065c6b3e2836daa58":[8,0,3,34,3],
-"structdetray_1_1barrel__generator__config.html#a5a8c53216f4287006bd0ce364544e001":[6,0,4,21,9],
-"structdetray_1_1barrel__generator__config.html#a5a8c53216f4287006bd0ce364544e001":[8,0,3,34,9],
-"structdetray_1_1barrel__generator__config.html#a7677d377f12e2f23b8f0e20250feccb6":[6,0,4,21,12],
-"structdetray_1_1barrel__generator__config.html#a7677d377f12e2f23b8f0e20250feccb6":[8,0,3,34,12]
+"structdetray_1_1barrel__generator__config.html#a29e7b76f5aa905e065c6b3e2836daa58":[8,0,3,34,3]
 };

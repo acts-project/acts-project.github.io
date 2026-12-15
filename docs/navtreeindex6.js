@@ -1,5 +1,9 @@
 var NAVTREEINDEX6 =
 {
+"class_acts_1_1_cartesian_space_point_grid.html#a2379bfefb120c103f2dac5e702558aab":[8,0,0,74,7],
+"class_acts_1_1_cartesian_space_point_grid.html#a2cdf9789800c5048771448c1c62c2997":[6,0,0,68,8],
+"class_acts_1_1_cartesian_space_point_grid.html#a2cdf9789800c5048771448c1c62c2997":[8,0,0,74,8],
+"class_acts_1_1_cartesian_space_point_grid.html#a329da7483f0462effe4049edc84cab21":[6,0,0,68,4],
 "class_acts_1_1_cartesian_space_point_grid.html#a329da7483f0462effe4049edc84cab21":[8,0,0,74,4],
 "class_acts_1_1_cartesian_space_point_grid.html#a3e85aeead7dd6c1e05d107b7cc883590":[6,0,0,68,1],
 "class_acts_1_1_cartesian_space_point_grid.html#a3e85aeead7dd6c1e05d107b7cc883590":[8,0,0,74,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX6 =
 "class_acts_1_1_cone_volume_bounds.html#a8e83e32a9ba2e8384288440e5c25a659":[6,0,0,84,9],
 "class_acts_1_1_cone_volume_bounds.html#a8e83e32a9ba2e8384288440e5c25a659":[8,0,0,90,9],
 "class_acts_1_1_cone_volume_bounds.html#a91fa65a7ff4165827a4b695f09f3475f":[6,0,0,84,17],
-"class_acts_1_1_cone_volume_bounds.html#a91fa65a7ff4165827a4b695f09f3475f":[8,0,0,90,17],
-"class_acts_1_1_cone_volume_bounds.html#aa2fc1ce5780a5ad29088c8c2a1a7f1a8":[6,0,0,84,2],
-"class_acts_1_1_cone_volume_bounds.html#aa2fc1ce5780a5ad29088c8c2a1a7f1a8":[8,0,0,90,2],
-"class_acts_1_1_cone_volume_bounds.html#aa7dd559d704517bdce9eb71f765e0294":[6,0,0,84,11],
-"class_acts_1_1_cone_volume_bounds.html#aa7dd559d704517bdce9eb71f765e0294":[8,0,0,90,11]
+"class_acts_1_1_cone_volume_bounds.html#a91fa65a7ff4165827a4b695f09f3475f":[8,0,0,90,17]
 };

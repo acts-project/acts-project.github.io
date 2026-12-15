@@ -1,5 +1,9 @@
 var NAVTREEINDEX74 =
 {
+"struct_acts_1_1_grid_axis_generators_1_1_var.html":[6,0,0,2,3],
+"struct_acts_1_1_grid_axis_generators_1_1_var.html":[8,0,0,5,3],
+"struct_acts_1_1_grid_axis_generators_1_1_var.html#a0718142960678dd18b897b542f535dfc":[6,0,0,2,3,0],
+"struct_acts_1_1_grid_axis_generators_1_1_var.html#a0718142960678dd18b897b542f535dfc":[8,0,0,5,3,0],
 "struct_acts_1_1_grid_axis_generators_1_1_var.html#a0b7576d8ac31dc407e8ba637a1bae99d":[6,0,0,2,3,2],
 "struct_acts_1_1_grid_axis_generators_1_1_var.html#a0b7576d8ac31dc407e8ba637a1bae99d":[8,0,0,5,3,2],
 "struct_acts_1_1_grid_axis_generators_1_1_var.html#a6b1b4a87ea8af5bbcb69b0f5281bf96d":[6,0,0,2,3,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX74 =
 "struct_acts_1_1_hough_vertex_finder_1_1_config.html#add6f5a621211d1cae84598aaa06ebb7f":[8,0,0,195,0,9],
 "struct_acts_1_1_hough_vertex_finder_1_1_config.html#ae0b92f5dd05251b867bb41cb1ef9630d":[6,0,0,189,0,11],
 "struct_acts_1_1_hough_vertex_finder_1_1_config.html#ae0b92f5dd05251b867bb41cb1ef9630d":[8,0,0,195,0,11],
-"struct_acts_1_1_i_assignment_finder_1_1_surface_assignment.html":[5,3,2,0,4,0],
-"struct_acts_1_1_i_assignment_finder_1_1_surface_assignment.html#a4036f46b16d9ef67ac3dd91e5502cde2":[5,3,2,0,4,0,2],
-"struct_acts_1_1_i_assignment_finder_1_1_surface_assignment.html#aa6ba2022314184cae81393752c0a9e66":[5,3,2,0,4,0,0],
-"struct_acts_1_1_i_assignment_finder_1_1_surface_assignment.html#adac5adc852b18bb827e2a8107b215cb1":[5,3,2,0,4,0,1],
-"struct_acts_1_1_i_assignment_finder_1_1_volume_assignment.html":[5,3,2,0,4,1]
+"struct_acts_1_1_i_assignment_finder_1_1_surface_assignment.html":[5,3,2,0,4,0]
 };

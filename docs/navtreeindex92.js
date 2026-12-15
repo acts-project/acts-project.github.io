@@ -1,5 +1,9 @@
 var NAVTREEINDEX92 =
 {
+"structdetray_1_1endcap__generator__config.html#a4a435b59b4e943e4eaedbe331cbb73f3":[8,0,3,79,4],
+"structdetray_1_1endcap__generator__config.html#a4d98285cfed9b15ac6a98d20affac497":[6,0,4,66,5],
+"structdetray_1_1endcap__generator__config.html#a4d98285cfed9b15ac6a98d20affac497":[8,0,3,79,5],
+"structdetray_1_1endcap__generator__config.html#a5426eb938c5f1c836e381a7f3aad2cd2":[6,0,4,66,1],
 "structdetray_1_1endcap__generator__config.html#a5426eb938c5f1c836e381a7f3aad2cd2":[8,0,3,79,1],
 "structdetray_1_1endcap__generator__config.html#a5580bfd6f968232cf767e66183fa6860":[6,0,4,66,27],
 "structdetray_1_1endcap__generator__config.html#a5580bfd6f968232cf767e66183fa6860":[8,0,3,79,27],
@@ -245,9 +249,5 @@ var NAVTREEINDEX92 =
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a610bc0482f3e7ed581ce031fdda10c94":[8,0,3,100,5],
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8af90f532015870a42ebc110eac4d992":[6,0,4,87,2],
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8af90f532015870a42ebc110eac4d992":[8,0,3,100,2],
-"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8f2cf1c5f5dcefe1179ff761ffdda16d":[6,0,4,87,9],
-"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8f2cf1c5f5dcefe1179ff761ffdda16d":[8,0,3,100,9],
-"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9265d2c1048acd9bdc4b637655c182bc":[6,0,4,87,1],
-"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9265d2c1048acd9bdc4b637655c182bc":[8,0,3,100,1],
-"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#aa25984078e2696fe9e06f4a0cb1fcae2":[6,0,4,87,7]
+"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8f2cf1c5f5dcefe1179ff761ffdda16d":[6,0,4,87,9]
 };

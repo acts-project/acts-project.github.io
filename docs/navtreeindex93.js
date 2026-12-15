@@ -1,5 +1,9 @@
 var NAVTREEINDEX93 =
 {
+"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a8f2cf1c5f5dcefe1179ff761ffdda16d":[8,0,3,100,9],
+"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9265d2c1048acd9bdc4b637655c182bc":[6,0,4,87,1],
+"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#a9265d2c1048acd9bdc4b637655c182bc":[8,0,3,100,1],
+"structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#aa25984078e2696fe9e06f4a0cb1fcae2":[6,0,4,87,7],
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#aa25984078e2696fe9e06f4a0cb1fcae2":[8,0,3,100,7],
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#aae4f2b59d8d392072932059595deaa02":[6,0,4,87,4],
 "structdetray_1_1helix__intersector__impl_3_01cylindrical2_d_3_01algebra__t_01_4_00_01algebra__t_01_4.html#aae4f2b59d8d392072932059595deaa02":[8,0,3,100,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX93 =
 "structdetray_1_1intersector__base.html#a81ace0e56ca949a9ea4aa94b72728748":[6,0,4,105,10],
 "structdetray_1_1intersector__base.html#a81ace0e56ca949a9ea4aa94b72728748":[8,0,3,118,10],
 "structdetray_1_1intersector__base.html#ab4625a7ac104ea0f166f27ecc1c8b32b":[6,0,4,105,3],
-"structdetray_1_1intersector__base.html#ab4625a7ac104ea0f166f27ecc1c8b32b":[8,0,3,118,3],
-"structdetray_1_1intersector__base.html#ab9b7e4d8f84c7a780def8db7d055b69f":[6,0,4,105,7],
-"structdetray_1_1intersector__base.html#ab9b7e4d8f84c7a780def8db7d055b69f":[8,0,3,118,7],
-"structdetray_1_1intersector__base.html#abcc5312bc59d30a738e5639ba2f92cb9":[6,0,4,105,6],
-"structdetray_1_1intersector__base.html#abcc5312bc59d30a738e5639ba2f92cb9":[8,0,3,118,6]
+"structdetray_1_1intersector__base.html#ab4625a7ac104ea0f166f27ecc1c8b32b":[8,0,3,118,3]
 };

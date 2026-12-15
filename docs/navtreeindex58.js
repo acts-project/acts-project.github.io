@@ -1,5 +1,9 @@
 var NAVTREEINDEX58 =
 {
+"classdetray_1_1volume__descriptor.html#aa75574addcab94649585a4c78da09ec2":[6,0,4,202,5],
+"classdetray_1_1volume__descriptor.html#aa75574addcab94649585a4c78da09ec2":[8,0,3,215,5],
+"classdetray_1_1volume__descriptor.html#aa8b2313b69302ec1c29aceb562574df3":[6,0,4,202,26],
+"classdetray_1_1volume__descriptor.html#aa8b2313b69302ec1c29aceb562574df3":[8,0,3,215,26],
 "classdetray_1_1volume__descriptor.html#ab0ab2daf02352fa4e4a9988947a87b96":[6,0,4,202,2],
 "classdetray_1_1volume__descriptor.html#ab0ab2daf02352fa4e4a9988947a87b96":[8,0,3,215,2],
 "classdetray_1_1volume__descriptor.html#ace51a409b72f159ff4df99706b1ba741":[6,0,4,202,19],
@@ -245,9 +249,5 @@ var NAVTREEINDEX58 =
 "conceptdetray_1_1concepts_1_1has__shape.html":[6,0,4,1,33],
 "conceptdetray_1_1concepts_1_1has__shape.html":[7,1,0,33],
 "conceptdetray_1_1concepts_1_1has__surface__grids.html":[6,0,4,1,34],
-"conceptdetray_1_1concepts_1_1has__surface__grids.html":[7,1,0,34],
-"conceptdetray_1_1concepts_1_1homogeneous__material.html":[6,0,4,1,35],
-"conceptdetray_1_1concepts_1_1homogeneous__material.html":[7,1,0,35],
-"conceptdetray_1_1concepts_1_1host__detector.html":[6,0,4,1,36],
-"conceptdetray_1_1concepts_1_1host__detector.html":[7,1,0,36]
+"conceptdetray_1_1concepts_1_1has__surface__grids.html":[7,1,0,34]
 };

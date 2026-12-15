@@ -1,5 +1,9 @@
 var NAVTREEINDEX87 =
 {
+"structdetray_1_1actor_1_1random__scatterer_1_1state.html#a69e25063705f833a86160a1a349cc3c0":[8,0,3,0,10,1,8],
+"structdetray_1_1actor_1_1random__scatterer_1_1state.html#a80d63aa3c25725b62e872140591f07df":[8,0,3,0,10,1,7],
+"structdetray_1_1actor_1_1random__scatterer_1_1state.html#ac426fec99bb56b6ddb8443415d6b2109":[8,0,3,0,10,1,6],
+"structdetray_1_1actor_1_1random__scatterer_1_1state.html#aca18c94459fde85d2976b50302d45641":[8,0,3,0,10,1,4],
 "structdetray_1_1actor_1_1random__scatterer_1_1state.html#ada7809b9fbb9122a90a769e4388682b5":[8,0,3,0,10,1,1],
 "structdetray_1_1actor_1_1random__scatterer_1_1state.html#af93f0d3a2c575a4507069c4dd3f12ec4":[8,0,3,0,10,1,0],
 "structdetray_1_1actor_1_1random__scatterer_1_1state.html#afa9312eda34e5c7b599f1ffdeb9d9542":[8,0,3,0,10,1,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX87 =
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper.html":[8,0,3,1,4,1,2,0,0],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html":[8,0,3,1,4,1,2,0,1],
 "structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html#ad06987587ab74da836b450628d97c17f":[8,0,3,1,4,1,2,0,1,1],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html#ad06987587ab74da836b450628d97c17f":[8,0,3,1,4,1,2,0,1,2],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html#ae640c0f77a465a0efe5a73507cb1a1b9":[8,0,3,1,4,1,2,0,1,0],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html":[8,0,3,1,4,1,2,1],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a0f7c7c30763ec3e23374e745ec918023":[8,0,3,1,4,1,2,1,2],
-"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1hard__coded.html#a2f264383a3d1313ac6640fea4fc8f0be":[8,0,3,1,4,1,2,1,1]
+"structdetray_1_1algebra_1_1generic_1_1matrix_1_1determinant_1_1cofactor_1_1determinant__getter__helper_3_01_n_01_4.html#ad06987587ab74da836b450628d97c17f":[8,0,3,1,4,1,2,0,1,2]
 };

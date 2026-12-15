@@ -1,5 +1,9 @@
 var NAVTREEINDEX96 =
 {
+"structdetray_1_1material__map__config_1_1map__config.html#ad4348cd2ee4fa73393baddc20874cea4":[6,0,4,119,0,2],
+"structdetray_1_1material__map__config_1_1map__config.html#ad4348cd2ee4fa73393baddc20874cea4":[8,0,3,132,0,2],
+"structdetray_1_1material__record.html":[6,0,4,122],
+"structdetray_1_1material__record.html":[8,0,3,135],
 "structdetray_1_1material__record.html#a03e81c6ca06f392c00ca18a7d5b1b3d9":[6,0,4,122,3],
 "structdetray_1_1material__record.html#a03e81c6ca06f392c00ca18a7d5b1b3d9":[8,0,3,135,3],
 "structdetray_1_1material__record.html#a906f18accaa10165bf4b0f0fc06a422c":[6,0,4,122,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX96 =
 "structdetray_1_1pion__zero.html":[6,0,4,139],
 "structdetray_1_1pion__zero.html":[8,0,3,152],
 "structdetray_1_1pion__zero.html#abdf5a6feb1db9ac9104864e6c9a8d6f4":[6,0,4,139,0],
-"structdetray_1_1pion__zero.html#abdf5a6feb1db9ac9104864e6c9a8d6f4":[8,0,3,152,0],
-"structdetray_1_1polar2_d.html":[6,0,4,140],
-"structdetray_1_1polar2_d.html":[8,0,3,153],
-"structdetray_1_1polar2_d.html#a080dfbfa8a17663e2afdb34450f7aeb8":[6,0,4,140,2],
-"structdetray_1_1polar2_d.html#a080dfbfa8a17663e2afdb34450f7aeb8":[8,0,3,153,2]
+"structdetray_1_1pion__zero.html#abdf5a6feb1db9ac9104864e6c9a8d6f4":[8,0,3,152,0]
 };

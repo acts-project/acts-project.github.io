@@ -1,5 +1,9 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1homogeneous__material.html":[6,0,4,1,35],
+"conceptdetray_1_1concepts_1_1homogeneous__material.html":[7,1,0,35],
+"conceptdetray_1_1concepts_1_1host__detector.html":[6,0,4,1,36],
+"conceptdetray_1_1concepts_1_1host__detector.html":[7,1,0,36],
 "conceptdetray_1_1concepts_1_1index.html":[6,0,4,1,37],
 "conceptdetray_1_1concepts_1_1index.html":[7,1,0,37],
 "conceptdetray_1_1concepts_1_1interval.html":[6,0,4,1,38],
@@ -245,9 +249,5 @@ var NAVTREEINDEX59 =
 "functions_w.html":[8,2,0,23],
 "functions_x.html":[8,2,0,24],
 "functions_y.html":[8,2,0,25],
-"functions_z.html":[8,2,0,26],
-"functions_~.html":[8,2,0,27],
-"group__actsvg__plugin.html":[5,10,0],
-"group__actsvg__plugin.html#ga271e1666026fac6edae8f856d8c9b886":[5,10,0,11],
-"group__actsvg__plugin.html#ga7e3877c269fbcd066540e55056ee866a":[5,10,0,10]
+"functions_z.html":[8,2,0,26]
 };

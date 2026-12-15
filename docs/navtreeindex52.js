@@ -1,5 +1,9 @@
 var NAVTREEINDEX52 =
 {
+"classdetray_1_1intersection2_d.html#a29c50cfa78f49a87775884434b349fe3":[8,0,3,111,29],
+"classdetray_1_1intersection2_d.html#a32c2b557b7fa3fce3410db9f897c2732":[6,0,4,98,10],
+"classdetray_1_1intersection2_d.html#a32c2b557b7fa3fce3410db9f897c2732":[8,0,3,111,10],
+"classdetray_1_1intersection2_d.html#a33c668a6631bbd661e463d001ed83b15":[6,0,4,98,28],
 "classdetray_1_1intersection2_d.html#a33c668a6631bbd661e463d001ed83b15":[8,0,3,111,28],
 "classdetray_1_1intersection2_d.html#a355e542d943e2d12cfaa3a4b107bc219":[6,0,4,98,2],
 "classdetray_1_1intersection2_d.html#a355e542d943e2d12cfaa3a4b107bc219":[8,0,3,111,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX52 =
 "classdetray_1_1landau__distribution.html":[8,0,3,124],
 "classdetray_1_1landau__distribution.html#a4f4a93a4609b5fa04988515b9b514caf":[6,0,4,111,1],
 "classdetray_1_1landau__distribution.html#a4f4a93a4609b5fa04988515b9b514caf":[8,0,3,124,1],
-"classdetray_1_1landau__distribution.html#ab195c2c5a42ec4706c42be68331d053f":[6,0,4,111,0],
-"classdetray_1_1landau__distribution.html#ab195c2c5a42ec4706c42be68331d053f":[8,0,3,124,0],
-"classdetray_1_1line.html":[6,0,4,112],
-"classdetray_1_1line.html":[8,0,3,125],
-"classdetray_1_1line.html#a00e81cfadc888900f6406ba3617d65d5":[6,0,4,112,9]
+"classdetray_1_1landau__distribution.html#ab195c2c5a42ec4706c42be68331d053f":[6,0,4,111,0]
 };

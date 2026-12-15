@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"class_acts_1_1_layer.html#a614fda6e927be88c2c78959b24dbd440":[6,0,0,254,22],
+"class_acts_1_1_layer.html#a614fda6e927be88c2c78959b24dbd440":[8,0,0,260,22],
+"class_acts_1_1_layer.html#a6adf8a32cdb912c9a353cc4cf311fd92":[6,0,0,254,1],
+"class_acts_1_1_layer.html#a6adf8a32cdb912c9a353cc4cf311fd92":[8,0,0,260,1],
 "class_acts_1_1_layer.html#a733096f8a56d9d5b8869c477936a1501":[6,0,0,254,26],
 "class_acts_1_1_layer.html#a733096f8a56d9d5b8869c477936a1501":[8,0,0,260,26],
 "class_acts_1_1_layer.html#a7a908739fe16b82c8c0fadc973c4b203":[6,0,0,254,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX24 =
 "class_acts_1_1_logging_1_1_output_filter_policy.html#aa5c7a9002978345371d6f2fb9f9f4b0f":[5,8,8,2],
 "class_acts_1_1_logging_1_1_output_filter_policy.html#addaa7b0a6e64b885bf14ab028287e297":[5,8,8,0],
 "class_acts_1_1_logging_1_1_output_print_policy.html":[5,8,9],
-"class_acts_1_1_logging_1_1_output_print_policy.html#a1326bcd1b574a887605d9121dd342e12":[5,8,9,1],
-"class_acts_1_1_logging_1_1_output_print_policy.html#a2460aacdad8bc24e911c59b712c050d1":[5,8,9,2],
-"class_acts_1_1_logging_1_1_output_print_policy.html#aae1ca3b00a1b0ee89a4e08d76432708f":[5,8,9,0],
-"class_acts_1_1_logging_1_1_output_print_policy.html#afcd75434fe03bfdb702bdadabd260f63":[5,8,9,3],
-"class_acts_1_1_logging_1_1_scoped_failure_threshold.html":[5,8,1,0]
+"class_acts_1_1_logging_1_1_output_print_policy.html#a1326bcd1b574a887605d9121dd342e12":[5,8,9,1]
 };

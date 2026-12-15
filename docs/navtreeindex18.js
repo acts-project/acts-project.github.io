@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"class_acts_1_1_generic_cuboid_volume_bounds.html#a63e1e021636daf032ee87d717ea7d570":[8,0,0,166,9],
+"class_acts_1_1_generic_cuboid_volume_bounds.html#a6a20d59a80d992ed2c06d2d8b3a0e16a":[6,0,0,160,10],
+"class_acts_1_1_generic_cuboid_volume_bounds.html#a6a20d59a80d992ed2c06d2d8b3a0e16a":[8,0,0,166,10],
+"class_acts_1_1_generic_cuboid_volume_bounds.html#a75d17c58156c215e69787237db0e1a0c":[6,0,0,160,6],
 "class_acts_1_1_generic_cuboid_volume_bounds.html#a75d17c58156c215e69787237db0e1a0c":[8,0,0,166,6],
 "class_acts_1_1_generic_cuboid_volume_bounds.html#a8971c1471615d62d60c0cbd36c720dff":[6,0,0,160,2],
 "class_acts_1_1_generic_cuboid_volume_bounds.html#a8971c1471615d62d60c0cbd36c720dff":[8,0,0,166,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "class_acts_1_1_geometry_object.html#aa3649047621ffd92ebbc3dded63b0651":[8,0,0,175,0],
 "class_acts_1_1_geometry_object.html#ab156ca1460c8174c20427e4832d32f89":[6,0,0,169,3],
 "class_acts_1_1_geometry_object.html#ab156ca1460c8174c20427e4832d32f89":[8,0,0,175,3],
-"class_acts_1_1_geometry_object_sorter_t.html":[6,0,0,170],
-"class_acts_1_1_geometry_object_sorter_t.html":[8,0,0,176],
-"class_acts_1_1_geometry_object_sorter_t.html#a2d781154eb4f4abccf5f23abd54192bf":[6,0,0,170,3],
-"class_acts_1_1_geometry_object_sorter_t.html#a2d781154eb4f4abccf5f23abd54192bf":[8,0,0,176,3],
-"class_acts_1_1_geometry_object_sorter_t.html#a6e3c733dbeb61cfc2799f0c867b46a4d":[6,0,0,170,2]
+"class_acts_1_1_geometry_object_sorter_t.html":[6,0,0,170]
 };

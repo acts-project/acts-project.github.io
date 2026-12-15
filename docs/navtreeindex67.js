@@ -1,5 +1,9 @@
 var NAVTREEINDEX67 =
 {
+"struct_acts_1_1_ccl_1_1_connect2_d.html#a350b35367e6bbc9b7309a2f48c227188":[8,0,0,1,2,2],
+"struct_acts_1_1_ccl_1_1_connect2_d.html#a450291a0ab0e50578a97b224ba488cf2":[8,0,0,1,2,1],
+"struct_acts_1_1_ccl_1_1_default_connect.html":[8,0,0,1,3],
+"struct_acts_1_1_ccl_1_1_default_connect_3_01_cell_00_011_01_4.html":[8,0,0,1,4],
 "struct_acts_1_1_ccl_1_1_default_connect_3_01_cell_00_012_01_4.html":[8,0,0,1,5],
 "struct_acts_1_1_ccl_1_1_default_connect_3_01_cell_00_012_01_4.html#a59ec26d37e9284faa122f8d2598d078e":[8,0,0,1,5,0],
 "struct_acts_1_1_ccl_1_1_timed_connect.html":[8,0,0,1,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX67 =
 "struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a2e848658317967e0c1928e4070ccb048":[8,0,0,119,0,4],
 "struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a2eeac68e855bea203d74b23d0aa9478f":[6,0,0,113,0,14],
 "struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a2eeac68e855bea203d74b23d0aa9478f":[8,0,0,119,0,14],
-"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a33c49774161ec7666622c8fbab177b12":[6,0,0,113,0,16],
-"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a33c49774161ec7666622c8fbab177b12":[8,0,0,119,0,16],
-"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a3b197c6989e2793e16936921fd9025a6":[6,0,0,113,0,17],
-"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a3b197c6989e2793e16936921fd9025a6":[8,0,0,119,0,17],
-"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a475b7bd32fd49665e60a053b2f5b31a2":[6,0,0,113,0,6]
+"struct_acts_1_1_cylindrical_space_point_grid_1_1_config.html#a33c49774161ec7666622c8fbab177b12":[6,0,0,113,0,16]
 };

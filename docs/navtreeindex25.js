@@ -1,5 +1,9 @@
 var NAVTREEINDEX25 =
 {
+"class_acts_1_1_logging_1_1_output_print_policy.html#a2460aacdad8bc24e911c59b712c050d1":[5,8,9,2],
+"class_acts_1_1_logging_1_1_output_print_policy.html#aae1ca3b00a1b0ee89a4e08d76432708f":[5,8,9,0],
+"class_acts_1_1_logging_1_1_output_print_policy.html#afcd75434fe03bfdb702bdadabd260f63":[5,8,9,3],
+"class_acts_1_1_logging_1_1_scoped_failure_threshold.html":[5,8,1,0],
 "class_acts_1_1_logging_1_1_scoped_failure_threshold.html#a74890f8617a66c93334de5641a61ee69":[5,8,1,0,0],
 "class_acts_1_1_logging_1_1_thread_output_decorator.html":[5,8,10],
 "class_acts_1_1_logging_1_1_thread_output_decorator.html#a007cb1f2a091bb0ae89969eceb5cb190":[5,8,10,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX25 =
 "class_acts_1_1_multi_axis.html#af20df65c62c38e014be0fce99c137d5d":[6,0,0,282,16],
 "class_acts_1_1_multi_axis.html#af20df65c62c38e014be0fce99c137d5d":[8,0,0,288,16],
 "class_acts_1_1_multi_axis.html#af2e61dbe4b2591b0e7fda39736fcca49":[6,0,0,282,11],
-"class_acts_1_1_multi_axis.html#af2e61dbe4b2591b0e7fda39736fcca49":[8,0,0,288,11],
-"class_acts_1_1_multi_axis.html#af8c0441c38202d809eb218b24e814e6d":[6,0,0,282,29],
-"class_acts_1_1_multi_axis.html#af8c0441c38202d809eb218b24e814e6d":[8,0,0,288,29],
-"class_acts_1_1_multi_axis_spec.html":[6,0,0,283],
-"class_acts_1_1_multi_axis_spec.html":[8,0,0,289]
+"class_acts_1_1_multi_axis.html#af2e61dbe4b2591b0e7fda39736fcca49":[8,0,0,288,11]
 };
