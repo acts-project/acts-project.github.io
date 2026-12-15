@@ -42,7 +42,7 @@ var group__propagation =
       [ "getStepSize", "class_acts_1_1_atlas_stepper.html#a401b7be5e93e875f3c6bcd8a1bd720b4", null ],
       [ "hasCovariance", "class_acts_1_1_atlas_stepper.html#ae9a5c6ec3b0b0f5189a549a809195d5b", null ],
       [ "initialize", "class_acts_1_1_atlas_stepper.html#aa0c8b6a76f0f18af0bc0da689e9ab1a9", null ],
-      [ "initialize", "class_acts_1_1_atlas_stepper.html#a8e5b22dc244a6be994a41604f8e81667", null ],
+      [ "initialize", "class_acts_1_1_atlas_stepper.html#a550a2e21ba9b3a048af92d5496746a82", null ],
       [ "makeState", "class_acts_1_1_atlas_stepper.html#a9928d64ab03521a6f5915b2d77cc14fb", null ],
       [ "momentum", "class_acts_1_1_atlas_stepper.html#a133d09cefccf6b9b5bc70c46bcb5f6dd", null ],
       [ "outputStepSize", "class_acts_1_1_atlas_stepper.html#a16968ad922509d102a455f97088fe700", null ],

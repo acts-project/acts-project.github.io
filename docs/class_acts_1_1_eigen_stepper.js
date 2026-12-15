@@ -19,7 +19,7 @@ var class_acts_1_1_eigen_stepper =
     [ "getStepSize", "class_acts_1_1_eigen_stepper.html#a48920421524c255ee73c0acef0c64e28", null ],
     [ "hasCovariance", "class_acts_1_1_eigen_stepper.html#a36c135139f5f2f7d3876262cd7294b11", null ],
     [ "initialize", "class_acts_1_1_eigen_stepper.html#a84bc6a1afe8824b860733b04dfe77465", null ],
-    [ "initialize", "class_acts_1_1_eigen_stepper.html#acc52404843d44aacadc5f34e5a974ecf", null ],
+    [ "initialize", "class_acts_1_1_eigen_stepper.html#af03d9db62c7f61eb66aa4356b1821925", null ],
     [ "makeState", "class_acts_1_1_eigen_stepper.html#ab5e4f501fc392dfd29bdf6f7ec1ae3f7", null ],
     [ "momentum", "class_acts_1_1_eigen_stepper.html#a8c6b2003c3d64b9e998caf090a1569ee", null ],
     [ "outputStepSize", "class_acts_1_1_eigen_stepper.html#a599f381deeeb5b333dd056a307e215e1", null ],

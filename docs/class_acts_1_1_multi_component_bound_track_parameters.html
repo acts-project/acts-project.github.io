@@ -158,18 +158,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8d4ac7d0125f99abae071d922da5199e" id="r_a8d4ac7d0125f99abae071d922da5199e"><td class="memItemLeft" align="right" valign="top"><a id="a8d4ac7d0125f99abae071d922da5199e" name="a8d4ac7d0125f99abae071d922da5199e"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>MultiComponentBoundTrackParameters</b> (MultiComponentBoundTrackParameters &amp;&amp;)=default</td></tr>
 <tr class="memdesc:a8d4ac7d0125f99abae071d922da5199e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor. <br /></td></tr>
-<tr class="memitem:a13c5dc6d828b1f7e1fe16aacfdfda26d" id="r_a13c5dc6d828b1f7e1fe16aacfdfda26d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, bool <a class="el" href="#a6aaaefc03b0099b99145f2eb4055bbfc">hasCovariance</a>, <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> <a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
-<tr class="memdesc:a13c5dc6d828b1f7e1fe16aacfdfda26d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from a surface and particle hypothesis, without components.  <br /></td></tr>
-<tr class="memitem:a2e886236b0e6f78c1a48fea7f6a5159e" id="r_a2e886236b0e6f78c1a48fea7f6a5159e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e886236b0e6f78c1a48fea7f6a5159e">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const <a class="el" href="namespace_acts.html#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;params, std::optional&lt; <a class="el" href="namespace_acts.html#aec0a40be468eddaf61a46560269bd97e">BoundMatrix</a> &gt; cov, <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> <a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
-<tr class="memdesc:a2e886236b0e6f78c1a48fea7f6a5159e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from a single component.  <br /></td></tr>
-<tr class="memitem:a81b6846383749ff59fc6340be0f3cc78" id="r_a81b6846383749ff59fc6340be0f3cc78"><td class="memTemplParams" colspan="2">template&lt;std::ranges::range component_range_t, typename projector_t&gt; <br />
+<tr class="memitem:a4ca0f089fa8d495f11e95136952025cf" id="r_a4ca0f089fa8d495f11e95136952025cf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, bool <a class="el" href="#a6aaaefc03b0099b99145f2eb4055bbfc">hasCovariance</a>, const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
+<tr class="memdesc:a4ca0f089fa8d495f11e95136952025cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from a surface and particle hypothesis, without components.  <br /></td></tr>
+<tr class="memitem:a99064ca834a4828ad9ae409ab42a8bc3" id="r_a99064ca834a4828ad9ae409ab42a8bc3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99064ca834a4828ad9ae409ab42a8bc3">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const <a class="el" href="namespace_acts.html#a019f0610fe8fe3f7b3692d7ef6a2dded">BoundVector</a> &amp;params, const std::optional&lt; <a class="el" href="namespace_acts.html#aec0a40be468eddaf61a46560269bd97e">BoundMatrix</a> &gt; &amp;cov, const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
+<tr class="memdesc:a99064ca834a4828ad9ae409ab42a8bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from a single component.  <br /></td></tr>
+<tr class="memitem:a622351bba2a699dc824bc0760b0324cc" id="r_a622351bba2a699dc824bc0760b0324cc"><td class="memTemplParams" colspan="2">template&lt;std::ranges::range component_range_t, typename projector_t&gt; <br />
 requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_range_t, projector_t&gt;</td></tr>
-<tr class="memitem:a81b6846383749ff59fc6340be0f3cc78 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81b6846383749ff59fc6340be0f3cc78">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const component_range_t &amp;cmps, const projector_t &amp;proj, <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> <a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
-<tr class="memdesc:a81b6846383749ff59fc6340be0f3cc78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from multiple components with covariance.  <br /></td></tr>
-<tr class="memitem:a2d8f5a5ed3b711fb0d02d1fdd9198243" id="r_a2d8f5a5ed3b711fb0d02d1fdd9198243"><td class="memTemplParams" colspan="2">template&lt;std::ranges::range component_range_t, typename projector_t&gt; <br />
+<tr class="memitem:a622351bba2a699dc824bc0760b0324cc template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a622351bba2a699dc824bc0760b0324cc">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const component_range_t &amp;cmps, const projector_t &amp;proj, const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
+<tr class="memdesc:a622351bba2a699dc824bc0760b0324cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from multiple components with covariance.  <br /></td></tr>
+<tr class="memitem:abab55ee49c867f1569bec13b9ebc9eb3" id="r_abab55ee49c867f1569bec13b9ebc9eb3"><td class="memTemplParams" colspan="2">template&lt;std::ranges::range component_range_t, typename projector_t&gt; <br />
 requires detail::ComponentRangeAndProjectorWithoutCovarianceConcept&lt; component_range_t, projector_t&gt;</td></tr>
-<tr class="memitem:a2d8f5a5ed3b711fb0d02d1fdd9198243 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d8f5a5ed3b711fb0d02d1fdd9198243">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const component_range_t &amp;cmps, const projector_t &amp;proj, <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> <a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
-<tr class="memdesc:a2d8f5a5ed3b711fb0d02d1fdd9198243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from multiple components without covariance.  <br /></td></tr>
+<tr class="memitem:abab55ee49c867f1569bec13b9ebc9eb3 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abab55ee49c867f1569bec13b9ebc9eb3">MultiComponentBoundTrackParameters</a> (std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_surface.html">Surface</a> &gt; surface, const component_range_t &amp;cmps, const projector_t &amp;proj, const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
+<tr class="memdesc:abab55ee49c867f1569bec13b9ebc9eb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct from multiple components without covariance.  <br /></td></tr>
 <tr class="memitem:ad4eccfea3f1611635ebdd7001d258514" id="r_ad4eccfea3f1611635ebdd7001d258514"><td class="memItemLeft" align="right" valign="top"><a id="ad4eccfea3f1611635ebdd7001d258514" name="ad4eccfea3f1611635ebdd7001d258514"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr>
 <tr class="memdesc:ad4eccfea3f1611635ebdd7001d258514"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear all components from the multi-component parameters. <br /></td></tr>
@@ -184,9 +184,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr
 <tr class="memitem:a566174883c7fcd3c0566986ff4fbb8a2" id="r_a566174883c7fcd3c0566986ff4fbb8a2"><td class="memItemLeft" align="right" valign="top"><a id="a566174883c7fcd3c0566986ff4fbb8a2" name="a566174883c7fcd3c0566986ff4fbb8a2"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>normalizeWeights</b> ()</td></tr>
 <tr class="memdesc:a566174883c7fcd3c0566986ff4fbb8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalize the weights of the components so that they sum up to 1. <br /></td></tr>
-<tr class="memitem:adc1a3358aa8da1289821a276d8c8716c" id="r_adc1a3358aa8da1289821a276d8c8716c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc1a3358aa8da1289821a276d8c8716c">operator=</a> (const <a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;)=default</td></tr>
+<tr class="memitem:adc1a3358aa8da1289821a276d8c8716c" id="r_adc1a3358aa8da1289821a276d8c8716c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc1a3358aa8da1289821a276d8c8716c">operator=</a> (const <a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;)=default</td></tr>
 <tr class="memdesc:adc1a3358aa8da1289821a276d8c8716c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy assignment operator.  <br /></td></tr>
-<tr class="memitem:adf1b979cac2364d4b4a8cbb7cf836d9d" id="r_adf1b979cac2364d4b4a8cbb7cf836d9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf1b979cac2364d4b4a8cbb7cf836d9d">operator=</a> (<a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;&amp;)=default</td></tr>
+<tr class="memitem:adf1b979cac2364d4b4a8cbb7cf836d9d" id="r_adf1b979cac2364d4b4a8cbb7cf836d9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf1b979cac2364d4b4a8cbb7cf836d9d">operator=</a> (<a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;&amp;)=default</td></tr>
 <tr class="memdesc:adf1b979cac2364d4b4a8cbb7cf836d9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment operator.  <br /></td></tr>
 <tr class="memitem:a1211265a4ac3f32ef799d2153fe1dca5" id="r_a1211265a4ac3f32ef799d2153fe1dca5"><td class="memItemLeft" align="right" valign="top">std::pair&lt; double, <a class="el" href="#a08b17217959e8f509997ecc42788f117">Parameters</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1211265a4ac3f32ef799d2153fe1dca5">operator[]</a> (std::size_t i) const</td></tr>
 <tr class="memdesc:a1211265a4ac3f32ef799d2153fe1dca5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the weight and a GenericBoundTrackParameters object for one component.  <br /></td></tr>
@@ -212,13 +212,13 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>normalizeWeights</b> 
 <tr class="memdesc:a4752f07534571c2e506679c85ad45875"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert the multi-component parameters to a vector of components.  <br /></td></tr>
 <tr class="memitem:aa3a4f7278aaed7a2d414b65cf10859aa" id="r_aa3a4f7278aaed7a2d414b65cf10859aa"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3a4f7278aaed7a2d414b65cf10859aa">weights</a> () const</td></tr>
 <tr class="memdesc:aa3a4f7278aaed7a2d414b65cf10859aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access to the weights of the components.  <br /></td></tr>
-<tr class="memitem:aaa20c355ddd413e84dc20c7fac1ac832" id="r_aaa20c355ddd413e84dc20c7fac1ac832"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa20c355ddd413e84dc20c7fac1ac832">withParticleHypothesis</a> (const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>) const</td></tr>
+<tr class="memitem:aaa20c355ddd413e84dc20c7fac1ac832" id="r_aaa20c355ddd413e84dc20c7fac1ac832"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa20c355ddd413e84dc20c7fac1ac832">withParticleHypothesis</a> (const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>) const</td></tr>
 <tr class="memdesc:aaa20c355ddd413e84dc20c7fac1ac832"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy the parameters with a different particle hypothesis.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a8f4aa5a97eaaebd85eed52667297a750" id="r_a8f4aa5a97eaaebd85eed52667297a750"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f4aa5a97eaaebd85eed52667297a750">createCurvilinear</a> (const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;geoCtx, const std::vector&lt; <a class="el" href="#ac0cffce8b4d055b1e03de4c6339b29d9">ConstructionTuple</a> &gt; &amp;curvi, <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> <a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
-<tr class="memdesc:a8f4aa5a97eaaebd85eed52667297a750"><td class="mdescLeft">&#160;</td><td class="mdescRight">We need this helper function in order to construct the base class properly.  <br /></td></tr>
+<tr class="memitem:a8ac6d24e06efc1811930f1015b1193bb" id="r_a8ac6d24e06efc1811930f1015b1193bb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ac6d24e06efc1811930f1015b1193bb">createCurvilinear</a> (const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;geoCtx, const std::vector&lt; <a class="el" href="#ac0cffce8b4d055b1e03de4c6339b29d9">ConstructionTuple</a> &gt; &amp;curvi, const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;<a class="el" href="#a47a5d8b9663045921c9990caba6d216d">particleHypothesis</a>)</td></tr>
+<tr class="memdesc:a8ac6d24e06efc1811930f1015b1193bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">We need this helper function in order to construct the base class properly.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This class is only a light wrapper around a surface and a vector of parameters. </p>
@@ -265,8 +265,8 @@ If all covariances are zero, the accessor for the total covariance does return s
 </div>
 </div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a13c5dc6d828b1f7e1fe16aacfdfda26d" name="a13c5dc6d828b1f7e1fe16aacfdfda26d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[1/4]</span></h2>
+<a id="a4ca0f089fa8d495f11e95136952025cf" name="a4ca0f089fa8d495f11e95136952025cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ca0f089fa8d495f11e95136952025cf">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -284,7 +284,7 @@ If all covariances are zero, the accessor for the total covariance does return s
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a></td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -301,8 +301,8 @@ If all covariances are zero, the accessor for the total covariance does return s
 
 </div>
 </div>
-<a id="a2e886236b0e6f78c1a48fea7f6a5159e" name="a2e886236b0e6f78c1a48fea7f6a5159e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2e886236b0e6f78c1a48fea7f6a5159e">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[2/4]</span></h2>
+<a id="a99064ca834a4828ad9ae409ab42a8bc3" name="a99064ca834a4828ad9ae409ab42a8bc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99064ca834a4828ad9ae409ab42a8bc3">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -320,12 +320,12 @@ If all covariances are zero, the accessor for the total covariance does return s
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::optional&lt; <a class="el" href="namespace_acts.html#aec0a40be468eddaf61a46560269bd97e">BoundMatrix</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>cov</em></span>, </td>
+          <td class="paramtype">const std::optional&lt; <a class="el" href="namespace_acts.html#aec0a40be468eddaf61a46560269bd97e">BoundMatrix</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>cov</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a></td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -343,8 +343,8 @@ If all covariances are zero, the accessor for the total covariance does return s
 
 </div>
 </div>
-<a id="a2d8f5a5ed3b711fb0d02d1fdd9198243" name="a2d8f5a5ed3b711fb0d02d1fdd9198243"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2d8f5a5ed3b711fb0d02d1fdd9198243">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[3/4]</span></h2>
+<a id="abab55ee49c867f1569bec13b9ebc9eb3" name="abab55ee49c867f1569bec13b9ebc9eb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abab55ee49c867f1569bec13b9ebc9eb3">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -370,7 +370,7 @@ requires detail::ComponentRangeAndProjectorWithoutCovarianceConcept&lt; componen
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a></td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -388,8 +388,8 @@ requires detail::ComponentRangeAndProjectorWithoutCovarianceConcept&lt; componen
 
 </div>
 </div>
-<a id="a81b6846383749ff59fc6340be0f3cc78" name="a81b6846383749ff59fc6340be0f3cc78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a81b6846383749ff59fc6340be0f3cc78">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[4/4]</span></h2>
+<a id="a622351bba2a699dc824bc0760b0324cc" name="a622351bba2a699dc824bc0760b0324cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a622351bba2a699dc824bc0760b0324cc">&#9670;&#160;</a></span>MultiComponentBoundTrackParameters() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -415,7 +415,7 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a></td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -460,8 +460,8 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
 
 </div>
 </div>
-<a id="a8f4aa5a97eaaebd85eed52667297a750" name="a8f4aa5a97eaaebd85eed52667297a750"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f4aa5a97eaaebd85eed52667297a750">&#9670;&#160;</a></span>createCurvilinear()</h2>
+<a id="a8ac6d24e06efc1811930f1015b1193bb" name="a8ac6d24e06efc1811930f1015b1193bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ac6d24e06efc1811930f1015b1193bb">&#9670;&#160;</a></span>createCurvilinear()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -470,7 +470,7 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> Acts::MultiComponentBoundTrackParameters::createCurvilinear </td>
+          <td class="memname"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> Acts::MultiComponentBoundTrackParameters::createCurvilinear </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>geoCtx</em></span>, </td>
         </tr>
@@ -482,7 +482,7 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a></td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -581,9 +581,9 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp; Acts::MultiComponentBoundTrackParameters::operator= </td>
+          <td class="memname"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp; Acts::MultiComponentBoundTrackParameters::operator= </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -609,9 +609,9 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp; Acts::MultiComponentBoundTrackParameters::operator= </td>
+          <td class="memname"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp; Acts::MultiComponentBoundTrackParameters::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -936,7 +936,7 @@ requires detail::ComponentRangeAndProjectorWithCovarianceConcept&lt; component_r
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a13c5dc6d828b1f7e1fe16aacfdfda26d">MultiComponentBoundTrackParameters</a> Acts::MultiComponentBoundTrackParameters::withParticleHypothesis </td>
+          <td class="memname"><a class="el" href="#a4ca0f089fa8d495f11e95136952025cf">MultiComponentBoundTrackParameters</a> Acts::MultiComponentBoundTrackParameters::withParticleHypothesis </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="class_acts_1_1_particle_hypothesis.html">ParticleHypothesis</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleHypothesis</em></span></td><td>)</td>
           <td> const</td>

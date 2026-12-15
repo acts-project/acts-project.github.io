@@ -7,9 +7,9 @@ var class_acts_1_1_surface_array_creator =
     [ "determineBinCount", "class_acts_1_1_surface_array_creator.html#adbc72841a26bea413811948a020189e8", null ],
     [ "isSurfaceEquivalent", "class_acts_1_1_surface_array_creator.html#aba618b0627bc266a25fa15dc79d1c80a", null ],
     [ "setLogger", "class_acts_1_1_surface_array_creator.html#ae0cea453480e51a17a32d428fed2e684", null ],
-    [ "surfaceArrayOnCylinder", "class_acts_1_1_surface_array_creator.html#a8bcb73a8df1e49c306b2a72d8b455ff3", null ],
-    [ "surfaceArrayOnCylinder", "class_acts_1_1_surface_array_creator.html#ab39e68cb84d4939d78dd78377c18a22f", null ],
-    [ "surfaceArrayOnDisc", "class_acts_1_1_surface_array_creator.html#ac716c4a44760d5712dc598f50a5893d3", null ],
-    [ "surfaceArrayOnDisc", "class_acts_1_1_surface_array_creator.html#a7f7d182473b05f201b52f5720504056c", null ],
-    [ "surfaceArrayOnPlane", "class_acts_1_1_surface_array_creator.html#ad473385b2569abce9c36184e9d59d572", null ]
+    [ "surfaceArrayOnCylinder", "class_acts_1_1_surface_array_creator.html#ac48f6862827d2f99df1f5594089dd6a7", null ],
+    [ "surfaceArrayOnCylinder", "class_acts_1_1_surface_array_creator.html#a2261463dbaa2dcb38aeb5846f8fee9e2", null ],
+    [ "surfaceArrayOnDisc", "class_acts_1_1_surface_array_creator.html#ab2a53afd888d46541f3064db5cbe6dd8", null ],
+    [ "surfaceArrayOnDisc", "class_acts_1_1_surface_array_creator.html#afcd2418d38c4fe0a5e90029e8a8855a1", null ],
+    [ "surfaceArrayOnPlane", "class_acts_1_1_surface_array_creator.html#a8a5ae7f5bccf21eba22a644b3e04338e", null ]
 ];

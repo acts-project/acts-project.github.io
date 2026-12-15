@@ -19,7 +19,7 @@ var class_acts_1_1_sympy_stepper =
     [ "getStepSize", "class_acts_1_1_sympy_stepper.html#af676c32b72033dd89f6f7a61b1721ef9", null ],
     [ "hasCovariance", "class_acts_1_1_sympy_stepper.html#a852b1ea4d646361004d3de323d0133b4", null ],
     [ "initialize", "class_acts_1_1_sympy_stepper.html#a936bba35ede56ed2a8da0f43ed5b57ae", null ],
-    [ "initialize", "class_acts_1_1_sympy_stepper.html#a6f7ff251e1a9dc5e81a1492cff90857c", null ],
+    [ "initialize", "class_acts_1_1_sympy_stepper.html#a44bd91d5340fc140ecddacc71c82f4d1", null ],
     [ "makeState", "class_acts_1_1_sympy_stepper.html#a19d8760d7d3fc2e7a513bdbfa2c1b448", null ],
     [ "momentum", "class_acts_1_1_sympy_stepper.html#addd9cde39a7d3188df4cfb8cefd39358", null ],
     [ "outputStepSize", "class_acts_1_1_sympy_stepper.html#a73a899e4d932f0e9cf4542c0a2752b25", null ],

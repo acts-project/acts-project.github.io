@@ -18,7 +18,7 @@ var class_acts_1_1_straight_line_stepper =
     [ "getStepSize", "class_acts_1_1_straight_line_stepper.html#aee77a439bd7bac7485e8a89ab4ddd98e", null ],
     [ "hasCovariance", "class_acts_1_1_straight_line_stepper.html#a6374bcf3ffa74296af11146d32895ebd", null ],
     [ "initialize", "class_acts_1_1_straight_line_stepper.html#aa2f63572aa916ebb58e8ebbec467058c", null ],
-    [ "initialize", "class_acts_1_1_straight_line_stepper.html#a3fae2aeedd2cb875f708a81265329ecb", null ],
+    [ "initialize", "class_acts_1_1_straight_line_stepper.html#a44a99b463c69a8acf69998d03e442621", null ],
     [ "makeState", "class_acts_1_1_straight_line_stepper.html#a2990c46825e13ceea847404c8fe9ea54", null ],
     [ "momentum", "class_acts_1_1_straight_line_stepper.html#afef6dfc1f39721e9a88146e20b98d1f0", null ],
     [ "outputStepSize", "class_acts_1_1_straight_line_stepper.html#aea42a73fde8e4ba92a6985cc1cede777", null ],

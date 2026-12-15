@@ -210,6 +210,8 @@ var NAVTREEINDEX15 =
 "class_acts_1_1_experimental_1_1_ridders_stepper.html":[8,0,0,3,59],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a0978a459b738a2b585a44198ccf621ec":[6,0,0,1,59,13],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a0978a459b738a2b585a44198ccf621ec":[8,0,0,3,59,13],
+"class_acts_1_1_experimental_1_1_ridders_stepper.html#a0a80c549d6b4888df3c9215c259aec5f":[6,0,0,1,59,21],
+"class_acts_1_1_experimental_1_1_ridders_stepper.html#a0a80c549d6b4888df3c9215c259aec5f":[8,0,0,3,59,21],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a0ea1f385e115527ce13d2d186d1fc33b":[6,0,0,1,59,33],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a0ea1f385e115527ce13d2d186d1fc33b":[8,0,0,3,59,33],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a1944ce3bfbccb71083142e3a059c7a62":[6,0,0,1,59,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a73c33bb0428124a7aae85fc70ae8eb8a":[6,0,0,1,59,36],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a73c33bb0428124a7aae85fc70ae8eb8a":[8,0,0,3,59,36],
 "class_acts_1_1_experimental_1_1_ridders_stepper.html#a769da128174e0af44916ec0db7720cc4":[6,0,0,1,59,4],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#a769da128174e0af44916ec0db7720cc4":[8,0,0,3,59,4],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#a8b42eec32e10fe6e10354bf7d3943d7b":[6,0,0,1,59,21],
-"class_acts_1_1_experimental_1_1_ridders_stepper.html#a8b42eec32e10fe6e10354bf7d3943d7b":[8,0,0,3,59,21]
+"class_acts_1_1_experimental_1_1_ridders_stepper.html#a769da128174e0af44916ec0db7720cc4":[8,0,0,3,59,4]
 };

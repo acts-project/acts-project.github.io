@@ -19,7 +19,7 @@ var class_acts_1_1_helix_stepper =
     [ "getStepSize", "class_acts_1_1_helix_stepper.html#a171b3cebcbfbf0cffff283c2534f59f6", null ],
     [ "hasCovariance", "class_acts_1_1_helix_stepper.html#acab92da52ee70182e58d9f34b99066ff", null ],
     [ "initialize", "class_acts_1_1_helix_stepper.html#a6caef3d7b168c9c27083842b80ebf352", null ],
-    [ "initialize", "class_acts_1_1_helix_stepper.html#a1678330d4f60adaef0ea363d0c9fc559", null ],
+    [ "initialize", "class_acts_1_1_helix_stepper.html#a951b8905cabfc76de90c5e2b61e1e917", null ],
     [ "makeState", "class_acts_1_1_helix_stepper.html#aecb89018b84b38c5dd018365b14e274e", null ],
     [ "momentum", "class_acts_1_1_helix_stepper.html#a41020cce183a3f3c2b05697c0eadfa93", null ],
     [ "outputStepSize", "class_acts_1_1_helix_stepper.html#a06bc79519d0719909fb942606b9b99be", null ],

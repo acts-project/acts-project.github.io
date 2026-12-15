@@ -26,7 +26,7 @@ var class_acts_1_1_generic_runge_kutta_stepper =
     [ "getStepSize", "class_acts_1_1_generic_runge_kutta_stepper.html#afc9088f431ce9bb7f34e09d8ba1fad02", null ],
     [ "hasCovariance", "class_acts_1_1_generic_runge_kutta_stepper.html#af4701f077686cba501d83885adb1a72a", null ],
     [ "initialize", "class_acts_1_1_generic_runge_kutta_stepper.html#a7c0afd0bc041adac9335da179858262c", null ],
-    [ "initialize", "class_acts_1_1_generic_runge_kutta_stepper.html#ad764088675c4a3f866c1f0a7288ae75e", null ],
+    [ "initialize", "class_acts_1_1_generic_runge_kutta_stepper.html#a00a0d1e6d75cfd8b7cc4d2c96582aa1b", null ],
     [ "makeState", "class_acts_1_1_generic_runge_kutta_stepper.html#ad4afb84c188f635f63c91210f576372f", null ],
     [ "momentum", "class_acts_1_1_generic_runge_kutta_stepper.html#a65d832db205539de85e46ebc5b0aaf4c", null ],
     [ "outputStepSize", "class_acts_1_1_generic_runge_kutta_stepper.html#a1c17b6358eda2e683623815d4d396985", null ],

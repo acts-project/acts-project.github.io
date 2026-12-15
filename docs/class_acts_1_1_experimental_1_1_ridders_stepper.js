@@ -21,7 +21,7 @@ var class_acts_1_1_experimental_1_1_ridders_stepper =
     [ "getStepSize", "class_acts_1_1_experimental_1_1_ridders_stepper.html#af7bead9bdc9dd7ad4b9b56679782c85b", null ],
     [ "hasCovariance", "class_acts_1_1_experimental_1_1_ridders_stepper.html#a919ea7cde3c556e56fee435d2fd23c60", null ],
     [ "initialize", "class_acts_1_1_experimental_1_1_ridders_stepper.html#a9c68c59c1304dfa25587c86f3912071c", null ],
-    [ "initialize", "class_acts_1_1_experimental_1_1_ridders_stepper.html#a8b42eec32e10fe6e10354bf7d3943d7b", null ],
+    [ "initialize", "class_acts_1_1_experimental_1_1_ridders_stepper.html#a0a80c549d6b4888df3c9215c259aec5f", null ],
     [ "makeState", "class_acts_1_1_experimental_1_1_ridders_stepper.html#ab8448eaf8c4999120f489cbdd5071c87", null ],
     [ "momentum", "class_acts_1_1_experimental_1_1_ridders_stepper.html#ada7c5cf77c615bd1629a8b5e9473b95c", null ],
     [ "outputStepSize", "class_acts_1_1_experimental_1_1_ridders_stepper.html#a59c10c4356419ead9e9d2923c8186ae0", null ],
