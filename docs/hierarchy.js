@@ -884,20 +884,14 @@ var hierarchy =
     [ "Acts::TrackletJoiner", "class_acts_1_1_tracklet_joiner.html", null ],
     [ "Acts::TrackletJoiner::Config", "struct_acts_1_1_tracklet_joiner_1_1_config.html", null ],
     [ "Acts::TrackParamsLookupAccumulator&lt; grid_t &gt;", "class_acts_1_1_track_params_lookup_accumulator.html", null ],
-    [ "Acts::TrackProxyCommon&lt; Derived, index_t, read_only &gt;", "class_acts_1_1_track_proxy_common.html", [
+    [ "Acts::TrackProxyCommon", "class_acts_1_1_track_proxy_common.html", [
+      [ "Acts::AnyTrackProxy< false >", "class_acts_1_1_any_track_proxy.html", null ],
+      [ "Acts::AnyTrackProxy< true >", "class_acts_1_1_any_track_proxy.html", null ],
       [ "Acts::TrackProxy< track_container_t, traj_t, holder_t, false >", "class_acts_1_1_track_proxy.html", null ],
       [ "Acts::TrackProxy< track_container_t, traj_t, holder_t, true >", "class_acts_1_1_track_proxy.html", null ],
       [ "Acts::TrackProxy< track_container_t, trajectory_t, holder_t, false >", "class_acts_1_1_track_proxy.html", null ],
-      [ "Acts::TrackProxy< track_container_t, trajectory_t, holder_t, true >", "class_acts_1_1_track_proxy.html", null ]
-    ] ],
-    [ "Acts::TrackProxyCommon&lt; AnyTrackProxy&lt; read_only &gt;, TrackIndexType, read_only &gt;", "class_acts_1_1_track_proxy_common.html", [
-      [ "Acts::AnyTrackProxy< false >", "class_acts_1_1_any_track_proxy.html", null ],
-      [ "Acts::AnyTrackProxy< true >", "class_acts_1_1_any_track_proxy.html", null ]
-    ] ],
-    [ "Acts::TrackProxyCommon&lt; AnyTrackProxy&lt; true &gt;, TrackIndexType, true &gt;", "class_acts_1_1_track_proxy_common.html", [
-      [ "Acts::AnyTrackProxy< read_only >", "class_acts_1_1_any_track_proxy.html", null ]
-    ] ],
-    [ "Acts::TrackProxyCommon&lt; TrackProxy&lt; track_container_t, trajectory_t, holder_t, true &gt;, track_container_t::IndexType, true &gt;", "class_acts_1_1_track_proxy_common.html", [
+      [ "Acts::TrackProxy< track_container_t, trajectory_t, holder_t, true >", "class_acts_1_1_track_proxy.html", null ],
+      [ "Acts::AnyTrackProxy< read_only >", "class_acts_1_1_any_track_proxy.html", null ],
       [ "Acts::TrackProxy< track_container_t, trajectory_t, holder_t, read_only >", "class_acts_1_1_track_proxy.html", null ]
     ] ],
     [ "Acts::TrackSelector", "class_acts_1_1_track_selector.html", null ],
