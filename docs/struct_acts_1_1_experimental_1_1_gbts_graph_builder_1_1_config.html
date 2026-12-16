@@ -138,9 +138,6 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a0bb37a6898443fef79a2d254c390b051" id="r_a0bb37a6898443fef79a2d254c390b051"><td class="memItemLeft" align="right" valign="top"><a id="a0bb37a6898443fef79a2d254c390b051" name="a0bb37a6898443fef79a2d254c390b051"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>curvatureSplitAbsTau</b> = 4.0f</td></tr>
 <tr class="memdesc:a0bb37a6898443fef79a2d254c390b051"><td class="mdescLeft">&#160;</td><td class="mdescRight">|cot(theta)| separating the two curvature cuts, corresponding to |eta| of about 2.1. <br /></td></tr>
-<tr class="memitem:a7f2ac8426738c36c7c8faeeb71e62038" id="r_a7f2ac8426738c36c7c8faeeb71e62038"><td class="memItemLeft" align="right" valign="top"><a id="a7f2ac8426738c36c7c8faeeb71e62038" name="a7f2ac8426738c36c7c8faeeb71e62038"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>cutDCurvMax</b> = 0.001f</td></tr>
-<tr class="memdesc:a7f2ac8426738c36c7c8faeeb71e62038"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum difference between candidate edge connections in dphi/dr, which is about 1 / (2 R), half the curvature. <br /></td></tr>
 <tr class="memitem:ad13ab5d8a6ab0a5f885bea1892e00e66" id="r_ad13ab5d8a6ab0a5f885bea1892e00e66"><td class="memItemLeft" align="right" valign="top"><a id="ad13ab5d8a6ab0a5f885bea1892e00e66" name="ad13ab5d8a6ab0a5f885bea1892e00e66"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>cutDPhiMax</b> = 0.012f</td></tr>
 <tr class="memdesc:ad13ab5d8a6ab0a5f885bea1892e00e66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum difference in allowed tangent between candidate edge connections. <br /></td></tr>
@@ -152,10 +149,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>doubletFilterRZ</b> =
 <tr class="memdesc:a899bbbaf2b159a693fa0007ca217792a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply RZ cuts on doublets. <br /></td></tr>
 <tr class="memitem:a2b01c31818f824c5742e40fdeef28ac2" id="r_a2b01c31818f824c5742e40fdeef28ac2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b01c31818f824c5742e40fdeef28ac2">maxAbsTau</a> = 36.0f</td></tr>
 <tr class="memdesc:a2b01c31818f824c5742e40fdeef28ac2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest |cot(theta)| accepted for a doublet.  <br /></td></tr>
-<tr class="memitem:ae0f9ead8c3ccc24f55ae688fb9152f24" id="r_ae0f9ead8c3ccc24f55ae688fb9152f24"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0f9ead8c3ccc24f55ae688fb9152f24">maxCurvatureHighEta</a> = 4.75e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:ae0f9ead8c3ccc24f55ae688fb9152f24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum |dphi/dr| above <span class="tt">curvatureSplitAbsTau</span>, before that scaling.  <br /></td></tr>
-<tr class="memitem:a11d81a26ec7acd297c8929c73b479f76" id="r_a11d81a26ec7acd297c8929c73b479f76"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11d81a26ec7acd297c8929c73b479f76">maxCurvatureLowEta</a> = 3.75e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
-<tr class="memdesc:a11d81a26ec7acd297c8929c73b479f76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum |dphi/dr| below <span class="tt">curvatureSplitAbsTau</span>, before that scaling.  <br /></td></tr>
+<tr class="memitem:ae0f9ead8c3ccc24f55ae688fb9152f24" id="r_ae0f9ead8c3ccc24f55ae688fb9152f24"><td class="memItemLeft" align="right" valign="top"><a id="ae0f9ead8c3ccc24f55ae688fb9152f24" name="ae0f9ead8c3ccc24f55ae688fb9152f24"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>maxCurvatureHighEta</b> = 9.5e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:ae0f9ead8c3ccc24f55ae688fb9152f24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum |curvature|, 1 / R, above <span class="tt">curvatureSplitAbsTau</span>, before that scaling. <br /></td></tr>
+<tr class="memitem:a11d81a26ec7acd297c8929c73b479f76" id="r_a11d81a26ec7acd297c8929c73b479f76"><td class="memItemLeft" align="right" valign="top"><a id="a11d81a26ec7acd297c8929c73b479f76" name="a11d81a26ec7acd297c8929c73b479f76"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>maxCurvatureLowEta</b> = 7.5e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:a11d81a26ec7acd297c8929c73b479f76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum |curvature|, 1 / R, below <span class="tt">curvatureSplitAbsTau</span>, before that scaling. <br /></td></tr>
+<tr class="memitem:a027e8d8673941f41499c72f9a6c45cda" id="r_a027e8d8673941f41499c72f9a6c45cda"><td class="memItemLeft" align="right" valign="top"><a id="a027e8d8673941f41499c72f9a6c45cda" name="a027e8d8673941f41499c72f9a6c45cda"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>maxDeltaCurvature</b> = 2e-3f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
+<tr class="memdesc:a027e8d8673941f41499c72f9a6c45cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum difference in curvature, 1 / R, between candidate edge connections. <br /></td></tr>
 <tr class="memitem:a1d45d55cf63a80ef351e4863f75b1e26" id="r_a1d45d55cf63a80ef351e4863f75b1e26"><td class="memItemLeft" align="right" valign="top"><a id="a1d45d55cf63a80ef351e4863f75b1e26" name="a1d45d55cf63a80ef351e4863f75b1e26"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>maxEdgesPerSP</b> = 30.0f</td></tr>
 <tr class="memdesc:a1d45d55cf63a80ef351e4863f75b1e26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum number of GBTS edges/doublets per space point. <br /></td></tr>
@@ -243,40 +245,6 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>z0Resolution</b> = 2
 
 <p>Largest |cot(theta)| accepted for a doublet. </p>
 <p>The default corresponds to |eta| of about 4.3, beyond the acceptance of any current tracker. </p>
-
-</div>
-</div>
-<a id="ae0f9ead8c3ccc24f55ae688fb9152f24" name="ae0f9ead8c3ccc24f55ae688fb9152f24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0f9ead8c3ccc24f55ae688fb9152f24">&#9670;&#160;</a></span>maxCurvatureHighEta</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float Acts::Experimental::GbtsGraphBuilder::Config::maxCurvatureHighEta = 4.75e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Maximum |dphi/dr| above <span class="tt">curvatureSplitAbsTau</span>, before that scaling. </p>
-<p>It is about 1 / (2 R), half the curvature. </p>
-
-</div>
-</div>
-<a id="a11d81a26ec7acd297c8929c73b479f76" name="a11d81a26ec7acd297c8929c73b479f76"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a11d81a26ec7acd297c8929c73b479f76">&#9670;&#160;</a></span>maxCurvatureLowEta</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float Acts::Experimental::GbtsGraphBuilder::Config::maxCurvatureLowEta = 3.75e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Maximum |dphi/dr| below <span class="tt">curvatureSplitAbsTau</span>, before that scaling. </p>
-<p>It is about 1 / (2 R), half the curvature. </p>
 
 </div>
 </div>

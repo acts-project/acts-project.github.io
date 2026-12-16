@@ -219,7 +219,7 @@ Building the graph</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">\(\lvert\kappa\rvert\) below an \(\eta\)-dependent bound  </td><td class="markdownTableBodyNone">consistent with the \(p_T\) threshold  </td></tr>
 </table>
-<p>with \(\tau = \Delta z/\Delta r\), \(z_0 = z_1 - r_1\tau\) and the curvature proxy \(\kappa = (\phi_2-\phi_1)/\Delta r \approx 1/(2R)\), half the curvature.</p>
+<p>with \(\tau = \Delta z/\Delta r\), \(z_0 = z_1 - r_1\tau\) and the curvature proxy \(\kappa = (\phi_2-\phi_1)/\Delta r \approx 1/(2R)\), half the curvature. The curvature cuts of the configuration are on \(1/R\), and the builder halves them.</p>
 <p>Surviving pairs are appended to a flat edge array:</p>
 <div class="fragment"><div class="line"><span class="keyword">struct </span><a class="code hl_struct" href="struct_acts_1_1_experimental_1_1_gbts_edge.html">GbtsEdge</a> final {</div>
 <div class="line">  GbtsEdge() = <span class="keywordflow">default</span>;</div>
@@ -285,7 +285,7 @@ Configuration</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">doubletFilterRZ</span>  </td><td class="markdownTableBodyNone"><a class="el" href="#gbts-graph">Building the graph</a>  </td><td class="markdownTableBodyNone">luminous-region cuts on the doublet, against the geometry's <span class="tt">GbtsZ0Range</span>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">cutDPhiMax</span>, <span class="tt">cutDCurvMax</span>  </td><td class="markdownTableBodyNone"><a class="el" href="#gbts-graph">Building the graph</a>  </td><td class="markdownTableBodyNone">edge-to-edge linking tolerances  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">cutDPhiMax</span>, <span class="tt">maxDeltaCurvature</span>  </td><td class="markdownTableBodyNone"><a class="el" href="#gbts-graph">Building the graph</a>  </td><td class="markdownTableBodyNone">edge-to-edge linking tolerances  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">useSumRatioCut</span>, <span class="tt">sumRatioCutMax</span>  </td><td class="markdownTableBodyNone"><a class="el" href="#gbts-graph">Building the graph</a>  </td><td class="markdownTableBodyNone">bound on the summed linking tolerances, against pairs marginal in all three  </td></tr>
 <tr class="markdownTableRowOdd">
