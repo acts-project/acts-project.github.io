@@ -1,13 +1,5 @@
 var NAVTREEINDEX100 =
 {
-"structdetray_1_1rk__stepper_1_1state.html#afd8b290298f07ccff21e1a1ddfa7d0fc":[6,0,4,161,1,13],
-"structdetray_1_1rk__stepper_1_1state.html#afd8b290298f07ccff21e1a1ddfa7d0fc":[8,0,3,174,1,13],
-"structdetray_1_1scattering__helper.html":[6,0,4,162],
-"structdetray_1_1scattering__helper.html":[8,0,3,175],
-"structdetray_1_1scattering__helper.html#a1b4fb3a5a5ca2c3f54f91bcd90763143":[6,0,4,162,1],
-"structdetray_1_1scattering__helper.html#a1b4fb3a5a5ca2c3f54f91bcd90763143":[8,0,3,175,1],
-"structdetray_1_1scattering__helper.html#a763bc213d2d1b2ba5ef55c914217af67":[6,0,4,162,0],
-"structdetray_1_1scattering__helper.html#a763bc213d2d1b2ba5ef55c914217af67":[8,0,3,175,0],
 "structdetray_1_1scattering__helper.html#a85df6db9c00e445077631bda151722c7":[6,0,4,162,2],
 "structdetray_1_1scattering__helper.html#a85df6db9c00e445077631bda151722c7":[8,0,3,175,2],
 "structdetray_1_1silicon.html":[6,0,4,163],
@@ -249,5 +241,13 @@ var NAVTREEINDEX100 =
 "structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html":[8,0,3,14,2,8],
 "structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a1c4acc76202452926719569b62c0d847":[6,0,4,4,0,9,9],
 "structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a1c4acc76202452926719569b62c0d847":[8,0,3,14,2,8,9],
-"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a2535c253f6bce5123fcf0401f5cb17a4":[6,0,4,4,0,9,8]
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a2535c253f6bce5123fcf0401f5cb17a4":[6,0,4,4,0,9,8],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a2535c253f6bce5123fcf0401f5cb17a4":[8,0,3,14,2,8,8],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a3a6d9c7784c250ad9f9acb98fa0306bb":[6,0,4,4,0,9,7],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a3a6d9c7784c250ad9f9acb98fa0306bb":[8,0,3,14,2,8,7],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a43364fb1da6618bf3985b2112b91df4d":[6,0,4,4,0,9,0],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a43364fb1da6618bf3985b2112b91df4d":[8,0,3,14,2,8,0],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a5acfc2e5d119f9f370502d1e198ff4eb":[6,0,4,4,0,9,1],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a5acfc2e5d119f9f370502d1e198ff4eb":[8,0,3,14,2,8,1],
+"structdetray_1_1svgtools_1_1styling_1_1surface__material__style.html#a606e38fc0585f4663e2cd293acfb7a93":[6,0,4,4,0,9,6]
 };

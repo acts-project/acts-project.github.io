@@ -1,13 +1,5 @@
 var NAVTREEINDEX99 =
 {
-"structdetray_1_1ranges_1_1views_1_1iota.html#ac5e22454553d11345feb6948b325421c":[8,0,3,12,1,2,2],
-"structdetray_1_1ranges_1_1views_1_1iota.html#aeb14b5b7f1c7a20569ca5ed5ea4482e7":[8,0,3,12,1,2,0],
-"structdetray_1_1ranges_1_1views_1_1join.html":[8,0,3,12,1,3],
-"structdetray_1_1ranges_1_1views_1_1join.html#a47fe37778141013e3a82aee44b49eab2":[8,0,3,12,1,3,0],
-"structdetray_1_1ranges_1_1views_1_1join.html#a6abc7ced5fa05b87280d58967157b21c":[8,0,3,12,1,3,2],
-"structdetray_1_1ranges_1_1views_1_1join.html#ad726655d45bcec00519bf46e06e4bb19":[8,0,3,12,1,3,3],
-"structdetray_1_1ranges_1_1views_1_1join.html#af6e256628cefda77e5180d2871d019be":[8,0,3,12,1,3,1],
-"structdetray_1_1ranges_1_1views_1_1pick.html":[8,0,3,12,1,4],
 "structdetray_1_1ranges_1_1views_1_1pick.html#a0522b4ea13cdca6eda9ec4943e6193cf":[8,0,3,12,1,4,6],
 "structdetray_1_1ranges_1_1views_1_1pick.html#a0822b5b6b0531f4fdf1649ef646d74c4":[8,0,3,12,1,4,2],
 "structdetray_1_1ranges_1_1views_1_1pick.html#a3f2c9bbacb4ec066ca6216b036d37364":[8,0,3,12,1,4,3],
@@ -249,5 +241,13 @@ var NAVTREEINDEX99 =
 "structdetray_1_1rk__stepper_1_1state.html#afc07c64e73f36e69c51bf2e443f98782":[6,0,4,161,1,9],
 "structdetray_1_1rk__stepper_1_1state.html#afc07c64e73f36e69c51bf2e443f98782":[8,0,3,174,1,9],
 "structdetray_1_1rk__stepper_1_1state.html#afc2ebb30ba17db27d6fc52a6e1f8fd5a":[6,0,4,161,1,12],
-"structdetray_1_1rk__stepper_1_1state.html#afc2ebb30ba17db27d6fc52a6e1f8fd5a":[8,0,3,174,1,12]
+"structdetray_1_1rk__stepper_1_1state.html#afc2ebb30ba17db27d6fc52a6e1f8fd5a":[8,0,3,174,1,12],
+"structdetray_1_1rk__stepper_1_1state.html#afd8b290298f07ccff21e1a1ddfa7d0fc":[6,0,4,161,1,13],
+"structdetray_1_1rk__stepper_1_1state.html#afd8b290298f07ccff21e1a1ddfa7d0fc":[8,0,3,174,1,13],
+"structdetray_1_1scattering__helper.html":[6,0,4,162],
+"structdetray_1_1scattering__helper.html":[8,0,3,175],
+"structdetray_1_1scattering__helper.html#a1b4fb3a5a5ca2c3f54f91bcd90763143":[6,0,4,162,1],
+"structdetray_1_1scattering__helper.html#a1b4fb3a5a5ca2c3f54f91bcd90763143":[8,0,3,175,1],
+"structdetray_1_1scattering__helper.html#a763bc213d2d1b2ba5ef55c914217af67":[6,0,4,162,0],
+"structdetray_1_1scattering__helper.html#a763bc213d2d1b2ba5ef55c914217af67":[8,0,3,175,0]
 };

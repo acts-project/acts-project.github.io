@@ -1,13 +1,5 @@
 var NAVTREEINDEX72 =
 {
-"struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#af9b763b7a19dbf771c4dab937fb46d6c":[8,0,0,3,52,0,5],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html":[6,0,0,1,57],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html":[8,0,0,3,57],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a15c5d50d6be1ce8783d16490a75221ed":[6,0,0,1,57,4],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a15c5d50d6be1ce8783d16490a75221ed":[8,0,0,3,57,4],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a25846a8b9c79f1a27afd689c29230183":[6,0,0,1,57,1],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a25846a8b9c79f1a27afd689c29230183":[8,0,0,3,57,1],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a2ebaa407dd136b3f57af5b86dd2d24de":[6,0,0,1,57,3],
 "struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a2ebaa407dd136b3f57af5b86dd2d24de":[8,0,0,3,57,3],
 "struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a3b14e417f8d343e9646e482e37600008":[6,0,0,1,57,5],
 "struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a3b14e417f8d343e9646e482e37600008":[8,0,0,3,57,5],
@@ -249,5 +241,13 @@ var NAVTREEINDEX72 =
 "struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#a8cc39f71c498826b8ad0f578badb397b":[8,0,0,3,69,2,4],
 "struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aa05e9510da8977fe80cfd899f240ada9":[6,0,0,1,69,2,11],
 "struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aa05e9510da8977fe80cfd899f240ada9":[8,0,0,3,69,2,11],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaa08474450898e7e87a215b55b745289":[6,0,0,1,69,2,1]
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaa08474450898e7e87a215b55b745289":[6,0,0,1,69,2,1],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaa08474450898e7e87a215b55b745289":[8,0,0,3,69,2,1],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaff44c73bf5fcab0ac1b58dadb6513b4":[6,0,0,1,69,2,3],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaff44c73bf5fcab0ac1b58dadb6513b4":[8,0,0,3,69,2,3],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#ad9d513c13acaa6fb598d6cadda868b2c":[6,0,0,1,69,2,2],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#ad9d513c13acaa6fb598d6cadda868b2c":[8,0,0,3,69,2,2],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#af42ae8c204d22c294af6e665967af28d":[6,0,0,1,69,2,0],
+"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#af42ae8c204d22c294af6e665967af28d":[8,0,0,3,69,2,0],
+"struct_acts_1_1_extended_surface.html":[6,0,0,145]
 };

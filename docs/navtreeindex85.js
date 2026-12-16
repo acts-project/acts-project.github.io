@@ -1,13 +1,5 @@
 var NAVTREEINDEX85 =
 {
-"struct_acts_plugins_1_1_d_d4hep_detector_surface_factory_1_1_options.html#ad9cfd01dfa805920050ebfc701eead27":[5,10,2,2,2,0],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html":[5,10,2,4,0],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#a1efc2c517cb942f7de0bf28468f29249":[5,10,2,4,0,6],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#a39382c3602ab7220160b93c2d9f20d0d":[5,10,2,4,0,9],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#a42614b6f83572179ab729f1397edc79f":[5,10,2,4,0,3],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#a6b994c0a72ff176b5c7f7bf584e899f1":[5,10,2,4,0,2],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#a9e07727e9fdebb3422d66d64d554d5c6":[5,10,2,4,0,7],
-"struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#ab4841249faa891db39e229526126b9a5":[5,10,2,4,0,1],
 "struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#ac4b93c13488edaf078946e67b569ae97":[5,10,2,4,0,8],
 "struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#ad90d3f801f2e2f0579eed0e6802ace2d":[5,10,2,4,0,0],
 "struct_acts_plugins_1_1_d_d4hep_layer_builder_1_1_config.html#ae407fba068d235278a6a87f64418d820":[5,10,2,4,0,5],
@@ -249,5 +241,13 @@ var NAVTREEINDEX85 =
 "struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#abaa03d2ca5e2e53736383d62f00f1d34":[5,10,12,3,0,15],
 "struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#ac63a78a9b0b69bf6fec364591a680f23":[5,10,12,3,0,4],
 "struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#ac64d4beae931c675a13217a3d5f0c11e":[5,10,12,3,0,6],
-"struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#ad4c60d174facd68461a8ec73e7374332":[5,10,12,3,0,5]
+"struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#ad4c60d174facd68461a8ec73e7374332":[5,10,12,3,0,5],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#aeb6869ec420457b4a1e749c66a5bbf5d":[5,10,12,3,0,16],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#af3c67e9f947b033f893da059902e80aa":[5,10,12,3,0,14],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_config.html#af56968784b90ad02e1d0879a41e153e2":[5,10,12,3,0,2],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_material_tree_payload.html":[5,10,12,3,1],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_material_tree_payload.html#a0dd05b5d1d9b9b914f7ab4073c98c555":[5,10,12,3,1,1],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_material_tree_payload.html#a5b6ef718d2f34fc391d9bc19f39e01a8":[5,10,12,3,1,2],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_material_tree_payload.html#a5c492a17c2b81a048093a47d98915aa4":[5,10,12,3,1,5],
+"struct_acts_plugins_1_1_root_material_map_io_1_1_material_tree_payload.html#a5f44c2eca798ba7f3503371ca8441820":[5,10,12,3,1,0]
 };

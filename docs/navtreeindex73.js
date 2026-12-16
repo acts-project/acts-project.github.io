@@ -1,13 +1,5 @@
 var NAVTREEINDEX73 =
 {
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaa08474450898e7e87a215b55b745289":[8,0,0,3,69,2,1],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaff44c73bf5fcab0ac1b58dadb6513b4":[6,0,0,1,69,2,3],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#aaff44c73bf5fcab0ac1b58dadb6513b4":[8,0,0,3,69,2,3],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#ad9d513c13acaa6fb598d6cadda868b2c":[6,0,0,1,69,2,2],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#ad9d513c13acaa6fb598d6cadda868b2c":[8,0,0,3,69,2,2],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#af42ae8c204d22c294af6e665967af28d":[6,0,0,1,69,2,0],
-"struct_acts_1_1_experimental_1_1_try_all_navigator_1_1_state.html#af42ae8c204d22c294af6e665967af28d":[8,0,0,3,69,2,0],
-"struct_acts_1_1_extended_surface.html":[6,0,0,145],
 "struct_acts_1_1_extended_surface.html":[8,0,0,151],
 "struct_acts_1_1_extended_surface.html#a0236e390fbe3f783c9bd77ef9ebfc6b2":[6,0,0,145,0],
 "struct_acts_1_1_extended_surface.html#a0236e390fbe3f783c9bd77ef9ebfc6b2":[8,0,0,151,0],
@@ -249,5 +241,13 @@ var NAVTREEINDEX73 =
 "struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aa0e6002ab2bbeabba55077ab3fe18ca8":[6,0,0,173,1,4],
 "struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aa0e6002ab2bbeabba55077ab3fe18ca8":[8,0,0,179,1,4],
 "struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aa8d186290cfb450f3c32e7f597816735":[6,0,0,173,1,5],
-"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aa8d186290cfb450f3c32e7f597816735":[8,0,0,179,1,5]
+"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aa8d186290cfb450f3c32e7f597816735":[8,0,0,179,1,5],
+"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#ad13627e4e2fb866fc3f547929ce57122":[6,0,0,173,1,0],
+"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#ad13627e4e2fb866fc3f547929ce57122":[8,0,0,179,1,0],
+"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aff82b43b9e5efed0689fc66f7833aa03":[6,0,0,173,1,7],
+"struct_acts_1_1_greedy_ambiguity_resolution_1_1_state.html#aff82b43b9e5efed0689fc66f7833aa03":[8,0,0,179,1,7],
+"struct_acts_1_1_grid_axis_generators_1_1_eq.html":[6,0,0,2,0],
+"struct_acts_1_1_grid_axis_generators_1_1_eq.html":[8,0,0,5,0],
+"struct_acts_1_1_grid_axis_generators_1_1_eq.html#a1d1600b8cf9d1dc38118e9eba1ad95fc":[6,0,0,2,0,2],
+"struct_acts_1_1_grid_axis_generators_1_1_eq.html#a1d1600b8cf9d1dc38118e9eba1ad95fc":[8,0,0,5,0,2]
 };

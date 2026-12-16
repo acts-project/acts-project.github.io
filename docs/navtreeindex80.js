@@ -1,13 +1,5 @@
 var NAVTREEINDEX80 =
 {
-"struct_acts_1_1_straight_line_stepper_1_1_state.html#adf816302a1f2caef55827b8b4006149a":[8,0,0,393,2,1],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html":[8,0,0,13,0],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a0228b6f3bf61608d70c1eccc5353181d":[8,0,0,13,0,0],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a58f78ec7bdd22e3086b0388631323c26":[8,0,0,13,0,2],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#a656dc079210078a31fb4860522909ce6":[8,0,0,13,0,3],
-"struct_acts_1_1_strip_space_point_builder_1_1_cluster_pairing_options.html#aeaac5fe821760f51006dfc9635cfa482":[8,0,0,13,0,1],
-"struct_acts_1_1_strip_space_point_builder_1_1_constrained_options.html":[8,0,0,13,1],
-"struct_acts_1_1_strip_space_point_builder_1_1_constrained_options.html#a16d94cfd84956fafa0582baa22f202c7":[8,0,0,13,1,2],
 "struct_acts_1_1_strip_space_point_builder_1_1_constrained_options.html#a7f18d580b5f1ecff6be29ddd6847c034":[8,0,0,13,1,1],
 "struct_acts_1_1_strip_space_point_builder_1_1_constrained_options.html#acb83225ec2cd1edeff5c2c40b748b212":[8,0,0,13,1,0],
 "struct_acts_1_1_strip_space_point_builder_1_1_constrained_strip_cache.html":[8,0,0,13,2],
@@ -249,5 +241,13 @@ var NAVTREEINDEX80 =
 "struct_acts_1_1_track_at_vertex.html#a4eb33d5b8ea2a004c6ff30624099fe1e":[6,0,0,411,10],
 "struct_acts_1_1_track_at_vertex.html#a4eb33d5b8ea2a004c6ff30624099fe1e":[8,0,0,417,10],
 "struct_acts_1_1_track_at_vertex.html#a67639e906cd264660a06a59f67bf599d":[6,0,0,411,6],
-"struct_acts_1_1_track_at_vertex.html#a67639e906cd264660a06a59f67bf599d":[8,0,0,417,6]
+"struct_acts_1_1_track_at_vertex.html#a67639e906cd264660a06a59f67bf599d":[8,0,0,417,6],
+"struct_acts_1_1_track_at_vertex.html#a8cdfdadf6827caf8097081d3aa5f3b60":[6,0,0,411,7],
+"struct_acts_1_1_track_at_vertex.html#a8cdfdadf6827caf8097081d3aa5f3b60":[8,0,0,417,7],
+"struct_acts_1_1_track_at_vertex.html#a95809671c89a42218e024b025c16c398":[6,0,0,411,5],
+"struct_acts_1_1_track_at_vertex.html#a95809671c89a42218e024b025c16c398":[8,0,0,417,5],
+"struct_acts_1_1_track_at_vertex.html#aaa5e0c23dafc8d497d9421d188fb8b19":[6,0,0,411,1],
+"struct_acts_1_1_track_at_vertex.html#aaa5e0c23dafc8d497d9421d188fb8b19":[8,0,0,417,1],
+"struct_acts_1_1_track_density_vertex_finder_1_1_config.html":[6,0,0,413,0],
+"struct_acts_1_1_track_density_vertex_finder_1_1_config.html":[8,0,0,419,0]
 };

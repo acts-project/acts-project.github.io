@@ -150,14 +150,6 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>d0Max</b> = 3.0f * <
 <tr class="memitem:a899bbbaf2b159a693fa0007ca217792a" id="r_a899bbbaf2b159a693fa0007ca217792a"><td class="memItemLeft" align="right" valign="top"><a id="a899bbbaf2b159a693fa0007ca217792a" name="a899bbbaf2b159a693fa0007ca217792a"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>doubletFilterRZ</b> = true</td></tr>
 <tr class="memdesc:a899bbbaf2b159a693fa0007ca217792a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply RZ cuts on doublets. <br /></td></tr>
-<tr class="memitem:a75a8ffc9f77a794cdc04497e2c800d5e" id="r_a75a8ffc9f77a794cdc04497e2c800d5e"><td class="memItemLeft" align="right" valign="top"><a id="a75a8ffc9f77a794cdc04497e2c800d5e" name="a75a8ffc9f77a794cdc04497e2c800d5e"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>matchBeforeCreate</b> = false</td></tr>
-<tr class="memdesc:a75a8ffc9f77a794cdc04497e2c800d5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Match seeds before creating them. <br /></td></tr>
-<tr class="memitem:a5eb7d6c7cbbeff0313f3aeabf65dc8db" id="r_a5eb7d6c7cbbeff0313f3aeabf65dc8db"><td class="memItemLeft" align="right" valign="top">std::int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5eb7d6c7cbbeff0313f3aeabf65dc8db">matchBeforeCreateMaxBarrelOrder</a> = 1</td></tr>
-<tr class="memdesc:a5eb7d6c7cbbeff0313f3aeabf65dc8db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Highest pixel barrel layer, counted inside out, to which <span class="tt">matchBeforeCreate</span> applies when it is enabled.  <br /></td></tr>
-<tr class="memitem:a2658fd10a8726aecc35e32bd4c81b014" id="r_a2658fd10a8726aecc35e32bd4c81b014"><td class="memItemLeft" align="right" valign="top"><a id="a2658fd10a8726aecc35e32bd4c81b014" name="a2658fd10a8726aecc35e32bd4c81b014"></a>
-std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>matchBeforeCreateMaxEdges</b> = 2</td></tr>
-<tr class="memdesc:a2658fd10a8726aecc35e32bd4c81b014"><td class="mdescLeft">&#160;</td><td class="mdescRight">Incoming edge count below which a node is accepted without a tau match. <br /></td></tr>
 <tr class="memitem:a2b01c31818f824c5742e40fdeef28ac2" id="r_a2b01c31818f824c5742e40fdeef28ac2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b01c31818f824c5742e40fdeef28ac2">maxAbsTau</a> = 36.0f</td></tr>
 <tr class="memdesc:a2b01c31818f824c5742e40fdeef28ac2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest |cot(theta)| accepted for a doublet.  <br /></td></tr>
 <tr class="memitem:ae0f9ead8c3ccc24f55ae688fb9152f24" id="r_ae0f9ead8c3ccc24f55ae688fb9152f24"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0f9ead8c3ccc24f55ae688fb9152f24">maxCurvatureHighEta</a> = 4.75e-4f / <a class="el" href="namespace_acts_1_1_unit_constants.html#a44fb500abc41c8b4d2937824ad76f8bd">Acts::UnitConstants::mm</a></td></tr>
@@ -196,9 +188,6 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>sumRatioCutMax</b> =
 <tr class="memdesc:a6772cc332ba07598272d46e062b1b2ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Threshold of the summed ratios, between 1 (only one difference can use its full cut) and 3 (no effect beyond the individual cuts). <br /></td></tr>
 <tr class="memitem:a2de0c4245c6a017345336ed9a4f0e896" id="r_a2de0c4245c6a017345336ed9a4f0e896"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2de0c4245c6a017345336ed9a4f0e896">tauRatioCut</a> = 0.007f</td></tr>
 <tr class="memdesc:a2de0c4245c6a017345336ed9a4f0e896"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tau ratio scale of the <span class="tt">validateTriplets</span> high-pT check.  <br /></td></tr>
-<tr class="memitem:a78da6b28740994f8aa8e66c1df413d20" id="r_a78da6b28740994f8aa8e66c1df413d20"><td class="memItemLeft" align="right" valign="top"><a id="a78da6b28740994f8aa8e66c1df413d20" name="a78da6b28740994f8aa8e66c1df413d20"></a>
-float&#160;</td><td class="memItemRight" valign="bottom"><b>tauRatioPrecut</b> = 0.009f</td></tr>
-<tr class="memdesc:a78da6b28740994f8aa8e66c1df413d20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tau ratio precut threshold. <br /></td></tr>
 <tr class="memitem:aaa6f6ff83d8e94d19a2b4ff202e976de" id="r_aaa6f6ff83d8e94d19a2b4ff202e976de"><td class="memItemLeft" align="right" valign="top"><a id="aaa6f6ff83d8e94d19a2b4ff202e976de" name="aaa6f6ff83d8e94d19a2b4ff202e976de"></a>
 float&#160;</td><td class="memItemRight" valign="bottom"><b>tripletPtFraction</b> = 0.8f</td></tr>
 <tr class="memdesc:aaa6f6ff83d8e94d19a2b4ff202e976de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fraction of <span class="tt">minPt</span> a triplet may fall to, allowing for three-point pT resolution. <br /></td></tr>
@@ -237,23 +226,6 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>z0Resolution</b> = 2
 
 <p>Resolve a doublet's strip endpoints against its own direction before cutting on them. </p>
 <p>Nothing is written back; the correction belongs to the pair. </p>
-
-</div>
-</div>
-<a id="a5eb7d6c7cbbeff0313f3aeabf65dc8db" name="a5eb7d6c7cbbeff0313f3aeabf65dc8db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5eb7d6c7cbbeff0313f3aeabf65dc8db">&#9670;&#160;</a></span>matchBeforeCreateMaxBarrelOrder</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::int32_t Acts::Experimental::GbtsGraphBuilder::Config::matchBeforeCreateMaxBarrelOrder = 1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Highest pixel barrel layer, counted inside out, to which <span class="tt">matchBeforeCreate</span> applies when it is enabled. </p>
-<p>A negative value disables it. </p>
 
 </div>
 </div>

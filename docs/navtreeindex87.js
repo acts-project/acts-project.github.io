@@ -1,13 +1,5 @@
 var NAVTREEINDEX87 =
 {
-"structdetray_1_1actor_1_1parameter__updater__state.html#a9ed7d28850c0b4ba8af9655f230ab5c1":[8,0,3,0,7,3],
-"structdetray_1_1actor_1_1parameter__updater__state.html#aa9368c81ef740af37873f10728489223":[8,0,3,0,7,1],
-"structdetray_1_1actor_1_1parameter__updater__state.html#aff8a493ba267564bdb986ba12d3fafb6":[8,0,3,0,7,12],
-"structdetray_1_1actor_1_1pathlimit__aborter.html":[8,0,3,0,8],
-"structdetray_1_1actor_1_1pathlimit__aborter.html#a95554944324007532d1e4f0a9aa6eb85":[8,0,3,0,8,1],
-"structdetray_1_1actor_1_1pathlimit__aborter_1_1state.html":[8,0,3,0,8,0],
-"structdetray_1_1actor_1_1pathlimit__aborter_1_1state.html#a172516447ce4069812f7b8ab73f6a783":[8,0,3,0,8,0,0],
-"structdetray_1_1actor_1_1pathlimit__aborter_1_1state.html#a67f3c0626cc3d28d5ffeb6fb72d334d8":[8,0,3,0,8,0,2],
 "structdetray_1_1actor_1_1pathlimit__aborter_1_1state.html#ad165fa27730c9994f53cc9da16fc5927":[8,0,3,0,8,0,1],
 "structdetray_1_1actor_1_1pointwise__material__interactor.html":[8,0,3,0,9],
 "structdetray_1_1actor_1_1pointwise__material__interactor.html#a21a852eddf50b94dd5d80826913d2c72":[8,0,3,0,9,11],
@@ -249,5 +241,13 @@ var NAVTREEINDEX87 =
 "structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a4f69bb1109a448421e93129a6f5490cd":[8,0,3,1,4,0,0,11],
 "structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a507af176ba02f18bc0a3301d0ada8282":[8,0,3,1,4,0,0,12],
 "structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a541d9e0cd137674c72df9f654799eddb":[8,0,3,1,4,0,0,29],
-"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a5763b3ea68a57427e31db32a74bed8c4":[8,0,3,1,4,0,0,16]
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a5763b3ea68a57427e31db32a74bed8c4":[8,0,3,1,4,0,0,16],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a577f1675dadf0a31d60e9e421e146491":[8,0,3,1,4,0,0,4],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a5d0ad699cda4fa16fa688f9707e21fe1":[8,0,3,1,4,0,0,3],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a641eed1782dc257113973f74edd9ddee":[8,0,3,1,4,0,0,22],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a706e206ef0fb958fc4c73e2712ea76cd":[8,0,3,1,4,0,0,5],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a8b4b1b4f257ce2aa9610dcc3bfafd69b":[8,0,3,1,4,0,0,19],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a920d8c935be8603889339332db56df46":[8,0,3,1,4,0,0,25],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#a93cd0564268accc3f0e9972095b0a0bb":[8,0,3,1,4,0,0,23],
+"structdetray_1_1algebra_1_1generic_1_1math_1_1transform3.html#aa0fea7471500d70225933dff33e1cd80":[8,0,3,1,4,0,0,8]
 };

@@ -1,13 +1,5 @@
 var NAVTREEINDEX95 =
 {
-"structdetray_1_1io_1_1detector__writer__config.html#af5d42d5802bbdd38526d0c7d02aa98d9":[6,0,4,3,7,13],
-"structdetray_1_1io_1_1detector__writer__config.html#af5d42d5802bbdd38526d0c7d02aa98d9":[8,0,3,7,9,13],
-"structdetray_1_1io_1_1geometry__header__payload.html":[6,0,4,3,9],
-"structdetray_1_1io_1_1geometry__header__payload.html":[8,0,3,7,11],
-"structdetray_1_1io_1_1geometry__header__payload.html#a3c1f75f50c5b0517739e95a06900d429":[6,0,4,3,9,1],
-"structdetray_1_1io_1_1geometry__header__payload.html#a3c1f75f50c5b0517739e95a06900d429":[8,0,3,7,11,1],
-"structdetray_1_1io_1_1geometry__header__payload.html#a736c95d5fb8909fc6054e1778f8604ff":[6,0,4,3,9,0],
-"structdetray_1_1io_1_1geometry__header__payload.html#a736c95d5fb8909fc6054e1778f8604ff":[8,0,3,7,11,0],
 "structdetray_1_1io_1_1grid__bin__payload.html":[6,0,4,3,12],
 "structdetray_1_1io_1_1grid__bin__payload.html":[8,0,3,7,14],
 "structdetray_1_1io_1_1grid__bin__payload.html#a0db7e196480bce2e390967ee6bd90cf0":[6,0,4,3,12,0],
@@ -249,5 +241,13 @@ var NAVTREEINDEX95 =
 "structdetray_1_1material.html#ab5d24620e56468612c0ac17fe96f7b94":[6,0,4,116,19],
 "structdetray_1_1material.html#ab5d24620e56468612c0ac17fe96f7b94":[8,0,3,129,19],
 "structdetray_1_1material.html#abab1cbcb802a697d74de822239b897a9":[6,0,4,116,7],
-"structdetray_1_1material.html#abab1cbcb802a697d74de822239b897a9":[8,0,3,129,7]
+"structdetray_1_1material.html#abab1cbcb802a697d74de822239b897a9":[8,0,3,129,7],
+"structdetray_1_1material.html#abcff59fa5ee553018c7b8ae96826ff74":[6,0,4,116,8],
+"structdetray_1_1material.html#abcff59fa5ee553018c7b8ae96826ff74":[8,0,3,129,8],
+"structdetray_1_1material.html#ac2505d595925c82c434165b63f45aa35":[6,0,4,116,9],
+"structdetray_1_1material.html#ac2505d595925c82c434165b63f45aa35":[8,0,3,129,9],
+"structdetray_1_1material.html#acc7c8fff3a89692af0f530cb080f2a8e":[6,0,4,116,1],
+"structdetray_1_1material.html#acc7c8fff3a89692af0f530cb080f2a8e":[8,0,3,129,1],
+"structdetray_1_1material.html#acd50a34eef0f8309c144dd844e0ca2e3":[6,0,4,116,3],
+"structdetray_1_1material.html#acd50a34eef0f8309c144dd844e0ca2e3":[8,0,3,129,3]
 };

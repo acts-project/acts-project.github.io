@@ -1,13 +1,5 @@
 var NAVTREEINDEX97 =
 {
-"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[6,0,4,132,0],
-"structdetray_1_1oxygen__liquid.html#a0012c7bd5fd5fae868ec4226cd266fbb":[8,0,3,145,0],
-"structdetray_1_1pdg__particle.html":[6,0,4,133],
-"structdetray_1_1pdg__particle.html":[8,0,3,146],
-"structdetray_1_1pdg__particle.html#a12fa0ae7ef744dc6361016000639e671":[6,0,4,133,3],
-"structdetray_1_1pdg__particle.html#a12fa0ae7ef744dc6361016000639e671":[8,0,3,146,3],
-"structdetray_1_1pdg__particle.html#a2516121782fea777d968e33f9b7c1c35":[6,0,4,133,5],
-"structdetray_1_1pdg__particle.html#a2516121782fea777d968e33f9b7c1c35":[8,0,3,146,5],
 "structdetray_1_1pdg__particle.html#a38eebb49adb2794dc32385d18faa1fb4":[6,0,4,133,1],
 "structdetray_1_1pdg__particle.html#a38eebb49adb2794dc32385d18faa1fb4":[8,0,3,146,1],
 "structdetray_1_1pdg__particle.html#a683ba35c631ece42ae8788ac1065fedb":[6,0,4,133,4],
@@ -249,5 +241,13 @@ var NAVTREEINDEX97 =
 "structdetray_1_1propagator_1_1state__base.html#aa6dc02f8e462daa5535b8e46301c9a35":[8,0,3,157,0,17],
 "structdetray_1_1propagator_1_1state__base.html#aa7ec3d536844f2adfc74994c7fecdf93":[6,0,4,144,0,11],
 "structdetray_1_1propagator_1_1state__base.html#aa7ec3d536844f2adfc74994c7fecdf93":[8,0,3,157,0,11],
-"structdetray_1_1propagator_1_1state__base.html#aaa1c6b9e5ca9f5a85a3a9968e4a80a7b":[6,0,4,144,0,21]
+"structdetray_1_1propagator_1_1state__base.html#aaa1c6b9e5ca9f5a85a3a9968e4a80a7b":[6,0,4,144,0,21],
+"structdetray_1_1propagator_1_1state__base.html#aaa1c6b9e5ca9f5a85a3a9968e4a80a7b":[8,0,3,157,0,21],
+"structdetray_1_1propagator_1_1state__base.html#aac874a6b1b62ff2e93c3c14ce17b2215":[6,0,4,144,0,16],
+"structdetray_1_1propagator_1_1state__base.html#aac874a6b1b62ff2e93c3c14ce17b2215":[8,0,3,157,0,16],
+"structdetray_1_1propagator_1_1state__base.html#ab85a1acac67ca0844b8bd6d1e0af90ac":[6,0,4,144,0,3],
+"structdetray_1_1propagator_1_1state__base.html#ab85a1acac67ca0844b8bd6d1e0af90ac":[8,0,3,157,0,3],
+"structdetray_1_1propagator_1_1state__base.html#ad3a72c7c5b75404ae377c59e411df567":[6,0,4,144,0,14],
+"structdetray_1_1propagator_1_1state__base.html#ad3a72c7c5b75404ae377c59e411df567":[8,0,3,157,0,14],
+"structdetray_1_1propagator_1_1state__base.html#ad9000ec24b856daef90840cb2e9a3a57":[6,0,4,144,0,19]
 };

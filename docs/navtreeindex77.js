@@ -1,13 +1,5 @@
 var NAVTREEINDEX77 =
 {
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#a94505601e945a50a99b0de5ad5066806":[8,0,0,11,0,4],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#aa0954fa684b22f5606a2dfb1f99dec02":[8,0,0,11,0,7],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#aaa040163b118207defdf856c937623d1":[8,0,0,11,0,8],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ac10b44c3e812160d82bf82dd6eca85d7":[8,0,0,11,0,10],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ad5c3093b2432ca94921320359834c52b":[8,0,0,11,0,3],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#adadf65077d823e2562cf062dae00c7e9":[8,0,0,11,0,1],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ae14fcd6d4b1f27092379bd0f6127ed82":[8,0,0,11,0,6],
-"struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#ae9da1e35a604907e5a699fe9e1defc13":[8,0,0,11,0,2],
 "struct_acts_1_1_multi_trajectory_helpers_1_1_trajectory_state.html#af1fe7909b2f70fdc67ed51918d738866":[8,0,0,11,0,9],
 "struct_acts_1_1_multi_wire_volume_builder_1_1_config.html":[6,0,0,293,0],
 "struct_acts_1_1_multi_wire_volume_builder_1_1_config.html":[8,0,0,299,0],
@@ -249,5 +241,13 @@ var NAVTREEINDEX77 =
 "struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#aab7166149b4139ccc9f07c379e139fcd":[8,0,0,321,4],
 "struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ad0351df2835f7ae791b3f82746faef67":[6,0,0,315,3],
 "struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ad0351df2835f7ae791b3f82746faef67":[8,0,0,321,3],
-"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ae12bcb2f5966295669734baefe29dab1":[6,0,0,315,1]
+"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ae12bcb2f5966295669734baefe29dab1":[6,0,0,315,1],
+"struct_acts_1_1_outer_strip_space_point_calibration_details_derived.html#ae12bcb2f5966295669734baefe29dab1":[8,0,0,321,1],
+"struct_acts_1_1_particle_data.html":[6,0,0,320],
+"struct_acts_1_1_particle_data.html":[8,0,0,326],
+"struct_acts_1_1_particle_data.html#a1340a640ff69e7de70f51118ed44457c":[6,0,0,320,1],
+"struct_acts_1_1_particle_data.html#a1340a640ff69e7de70f51118ed44457c":[8,0,0,326,1],
+"struct_acts_1_1_particle_data.html#a52302036fe8ebf75a9a540b5710f1233":[6,0,0,320,0],
+"struct_acts_1_1_particle_data.html#a52302036fe8ebf75a9a540b5710f1233":[8,0,0,326,0],
+"struct_acts_1_1_particle_data.html#a5bc1dde2638a8ef882c941196298b61b":[6,0,0,320,2]
 };

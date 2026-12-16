@@ -1,13 +1,5 @@
 var NAVTREEINDEX82 =
 {
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2ab085da515e074758ee85d32396bbd8":[8,0,0,445,0,1],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2b53ee52ca5a8e67699a16f6a82fe150":[6,0,0,439,0,3],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a2b53ee52ca5a8e67699a16f6a82fe150":[8,0,0,445,0,3],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3222ca8e4e50ad639009caec135762e4":[6,0,0,439,0,10],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3222ca8e4e50ad639009caec135762e4":[8,0,0,445,0,10],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3689f281628a3346aa3df4afd061a200":[6,0,0,439,0,5],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3689f281628a3346aa3df4afd061a200":[8,0,0,445,0,5],
-"struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3a4fca5e415ebf06f46d5d8dd2fc3aa6":[6,0,0,439,0,9],
 "struct_acts_1_1_triplet_seed_finder_1_1_config.html#a3a4fca5e415ebf06f46d5d8dd2fc3aa6":[8,0,0,445,0,9],
 "struct_acts_1_1_triplet_seed_finder_1_1_config.html#a4de694714c9ab2d914f84d49724f3905":[6,0,0,439,0,7],
 "struct_acts_1_1_triplet_seed_finder_1_1_config.html#a4de694714c9ab2d914f84d49724f3905":[8,0,0,445,0,7],
@@ -249,5 +241,13 @@ var NAVTREEINDEX82 =
 "struct_acts_1_1_void_navigator_1_1_state.html#aa0faba3b001f5800dd702fdc7beeffbe":[8,0,0,467,2,3],
 "struct_acts_1_1_void_navigator_1_1_state.html#aa1b6b61623cd190e11fbfa0def7962d9":[6,0,0,461,2,5],
 "struct_acts_1_1_void_navigator_1_1_state.html#aa1b6b61623cd190e11fbfa0def7962d9":[8,0,0,467,2,5],
-"struct_acts_1_1_void_navigator_1_1_state.html#af924d03fa2a6cc964d14d16aafbfa3be":[6,0,0,461,2,1]
+"struct_acts_1_1_void_navigator_1_1_state.html#af924d03fa2a6cc964d14d16aafbfa3be":[6,0,0,461,2,1],
+"struct_acts_1_1_void_navigator_1_1_state.html#af924d03fa2a6cc964d14d16aafbfa3be":[8,0,0,467,2,1],
+"struct_acts_1_1_volume_config.html":[6,0,0,464],
+"struct_acts_1_1_volume_config.html":[8,0,0,470],
+"struct_acts_1_1_volume_config.html#a023c4036e883a02f335fe58099a1b0d1":[6,0,0,464,1],
+"struct_acts_1_1_volume_config.html#a023c4036e883a02f335fe58099a1b0d1":[8,0,0,470,1],
+"struct_acts_1_1_volume_config.html#a07be357611940804ca7e8ca6e0cffe78":[6,0,0,464,11],
+"struct_acts_1_1_volume_config.html#a07be357611940804ca7e8ca6e0cffe78":[8,0,0,470,11],
+"struct_acts_1_1_volume_config.html#a1b706bcdd2d0ba30e7ba17ab581f1ae3":[6,0,0,464,6]
 };
