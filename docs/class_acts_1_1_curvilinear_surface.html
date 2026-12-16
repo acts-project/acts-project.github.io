@@ -137,6 +137,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a493387769a1029c50d80854c333cb898"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with direction vector.  <br /></td></tr>
 <tr class="memitem:a0ffac9edab5fbb39b46183c6fcc4f3e3" id="r_a0ffac9edab5fbb39b46183c6fcc4f3e3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ffac9edab5fbb39b46183c6fcc4f3e3">CurvilinearSurface</a> (const <a class="el" href="group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5">Vector3</a> &amp;position, const <a class="el" href="group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5">Vector3</a> &amp;direction)</td></tr>
 <tr class="memdesc:a0ffac9edab5fbb39b46183c6fcc4f3e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with direction vector.  <br /></td></tr>
+<tr class="memitem:acc38d2abf2d72880fd71396023becdc4" id="r_acc38d2abf2d72880fd71396023becdc4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_bound_parametrization.html">BoundParametrization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc38d2abf2d72880fd71396023becdc4">boundParametrization</a> () const</td></tr>
+<tr class="memdesc:acc38d2abf2d72880fd71396023becdc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpretation shared with the synthesized plane surface.  <br /></td></tr>
 <tr class="memitem:aac3635c4f13f4ad44bbf60992c32a158" id="r_aac3635c4f13f4ad44bbf60992c32a158"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_acts.html#aa7db1d65428d10880cd7643f8e6eddb4">BoundToFreeMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac3635c4f13f4ad44bbf60992c32a158">boundToFreeJacobian</a> () const</td></tr>
 <tr class="memdesc:aac3635c4f13f4ad44bbf60992c32a158"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the jacobian from local to global which the surface knows best, hence the calculation is done here.  <br /></td></tr>
 <tr class="memitem:a8177b0408aa380476cee58f4df4f5976" id="r_a8177b0408aa380476cee58f4df4f5976"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5">Vector3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8177b0408aa380476cee58f4df4f5976">center</a> () const</td></tr>
@@ -229,6 +231,26 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="acc38d2abf2d72880fd71396023becdc4" name="acc38d2abf2d72880fd71396023becdc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc38d2abf2d72880fd71396023becdc4">&#9670;&#160;</a></span>boundParametrization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_bound_parametrization.html">BoundParametrization</a> Acts::CurvilinearSurface::boundParametrization </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Interpretation shared with the synthesized plane surface. </p>
+<dl class="section return"><dt>Returns</dt><dd>Canonical global-spherical parametrization, independent of the curvilinear position frame </dd></dl>
+
+</div>
+</div>
 <a id="aac3635c4f13f4ad44bbf60992c32a158" name="aac3635c4f13f4ad44bbf60992c32a158"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aac3635c4f13f4ad44bbf60992c32a158">&#9670;&#160;</a></span>boundToFreeJacobian()</h2>
 

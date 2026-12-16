@@ -14,6 +14,7 @@ var class_acts_1_1_surface =
     [ "assignThickness", "class_acts_1_1_surface.html#a12d207f653122d2d7045f679462389e4", null ],
     [ "associatedLayer", "class_acts_1_1_surface.html#ac900594dda62ce72431c6db2143b7611", null ],
     [ "associateLayer", "class_acts_1_1_surface.html#af63ca99fc18acd61dee8454d13940ed3", null ],
+    [ "boundParametrization", "class_acts_1_1_surface.html#a5b1b16ca596a915f56af5fd30f5d51f0", null ],
     [ "bounds", "class_acts_1_1_surface.html#ae229ee9770face305cc38703fa7409ff", null ],
     [ "boundToFreeJacobian", "class_acts_1_1_surface.html#aa86e26e4537287cce40df221284ff77a", null ],
     [ "center", "class_acts_1_1_surface.html#a2891f4e1034be2ff0824ee5b153b44dd", null ],

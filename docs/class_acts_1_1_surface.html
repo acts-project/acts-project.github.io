@@ -177,6 +177,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac900594dda62ce72431c6db2143b7611"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return method for the associated Layer in which the surface is embedded.  <br /></td></tr>
 <tr class="memitem:af63ca99fc18acd61dee8454d13940ed3" id="r_af63ca99fc18acd61dee8454d13940ed3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af63ca99fc18acd61dee8454d13940ed3">associateLayer</a> (const <a class="el" href="class_acts_1_1_layer.html">Layer</a> &amp;lay)</td></tr>
 <tr class="memdesc:af63ca99fc18acd61dee8454d13940ed3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set Associated Layer Many surfaces can be associated to a Layer, but it might not be known yet during construction of the layer, this can be set afterwards.  <br /></td></tr>
+<tr class="memitem:a5b1b16ca596a915f56af5fd30f5d51f0" id="r_a5b1b16ca596a915f56af5fd30f5d51f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_acts_1_1_bound_parametrization.html">BoundParametrization</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b1b16ca596a915f56af5fd30f5d51f0">boundParametrization</a> (const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;gctx) const</td></tr>
+<tr class="memdesc:a5b1b16ca596a915f56af5fd30f5d51f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve the interpretation of bound coordinates on this surface.  <br /></td></tr>
 <tr class="memitem:ae229ee9770face305cc38703fa7409ff" id="r_ae229ee9770face305cc38703fa7409ff"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="class_acts_1_1_surface_bounds.html">SurfaceBounds</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae229ee9770face305cc38703fa7409ff">bounds</a> () const =0</td></tr>
 <tr class="memdesc:ae229ee9770face305cc38703fa7409ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return method for SurfaceBounds.  <br /></td></tr>
 <tr class="memitem:aa86e26e4537287cce40df221284ff77a" id="r_aa86e26e4537287cce40df221284ff77a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespace_acts.html#aa7db1d65428d10880cd7643f8e6eddb4">BoundToFreeMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa86e26e4537287cce40df221284ff77a">boundToFreeJacobian</a> (const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;gctx, const <a class="el" href="group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5">Vector3</a> &amp;position, const <a class="el" href="group__algebra__types.html#ga49fabee4702da952f70b234a021e39c5">Vector3</a> &amp;direction) const</td></tr>
@@ -788,6 +790,33 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_swapMaterialAxes</b
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a5b1b16ca596a915f56af5fd30f5d51f0" name="a5b1b16ca596a915f56af5fd30f5d51f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b1b16ca596a915f56af5fd30f5d51f0">&#9670;&#160;</a></span>boundParametrization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_acts_1_1_bound_parametrization.html">BoundParametrization</a> Acts::Surface::boundParametrization </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_acts_1_1_geometry_context.html">GeometryContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>gctx</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Resolve the interpretation of bound coordinates on this surface. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">gctx</td><td>Geometry context for the interpretation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A self-contained, allocation-free parametrization value </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>All surfaces currently use the global-spherical convention. Surface placement and alignment do not rotate its direction axes. No chart state is added to the surface, and the returned value borrows no context. </dd></dl>
 
 </div>
 </div>

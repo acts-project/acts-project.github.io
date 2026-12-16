@@ -2,6 +2,7 @@ var class_acts_1_1_curvilinear_surface =
 [
     [ "CurvilinearSurface", "class_acts_1_1_curvilinear_surface.html#a493387769a1029c50d80854c333cb898", null ],
     [ "CurvilinearSurface", "class_acts_1_1_curvilinear_surface.html#a0ffac9edab5fbb39b46183c6fcc4f3e3", null ],
+    [ "boundParametrization", "class_acts_1_1_curvilinear_surface.html#acc38d2abf2d72880fd71396023becdc4", null ],
     [ "boundToFreeJacobian", "class_acts_1_1_curvilinear_surface.html#aac3635c4f13f4ad44bbf60992c32a158", null ],
     [ "center", "class_acts_1_1_curvilinear_surface.html#a8177b0408aa380476cee58f4df4f5976", null ],
     [ "freeToBoundJacobian", "class_acts_1_1_curvilinear_surface.html#a277aed2f44bcdbea4c2935e9ea81c170", null ],
