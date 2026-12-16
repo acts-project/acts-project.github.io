@@ -1,5 +1,7 @@
 var NAVTREEINDEX42 =
 {
+"class_acts_1_1_trapezoid_bounds.html#a1604a5d504d6597c005824974b068760":[8,0,0,441,9],
+"class_acts_1_1_trapezoid_bounds.html#a3c269e238076052e12fc8996ae5bfca3":[6,0,0,435,2],
 "class_acts_1_1_trapezoid_bounds.html#a3c269e238076052e12fc8996ae5bfca3":[8,0,0,441,2],
 "class_acts_1_1_trapezoid_bounds.html#a3f3633fdf970262c82f5d1ed543b1a12":[6,0,0,435,0],
 "class_acts_1_1_trapezoid_bounds.html#a3f3633fdf970262c82f5d1ed543b1a12":[8,0,0,441,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX42 =
 "class_acts_1_1_vertex.html#a2175988688b694b105ec8f66e1d6e9fe":[8,0,0,457,22],
 "class_acts_1_1_vertex.html#a377a16f45c481cb4d965de4efbf7a653":[6,0,0,451,2],
 "class_acts_1_1_vertex.html#a377a16f45c481cb4d965de4efbf7a653":[8,0,0,457,2],
-"class_acts_1_1_vertex.html#a3d82ec8ff0654263ed468d44114e1f04":[6,0,0,451,3],
-"class_acts_1_1_vertex.html#a3d82ec8ff0654263ed468d44114e1f04":[8,0,0,457,3],
-"class_acts_1_1_vertex.html#a3e99dccc6ea9f811bcdc988f74a03ef3":[6,0,0,451,0]
+"class_acts_1_1_vertex.html#a3d82ec8ff0654263ed468d44114e1f04":[6,0,0,451,3]
 };

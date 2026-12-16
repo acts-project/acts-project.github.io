@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"class_acts_fatras_1_1_particle.html#abc91ce31eb1875b85ec6fed2a6e42743":[8,0,1,27,16],
+"class_acts_fatras_1_1_particle.html#ac2d50661d3be6652d53ee16791f8bfce":[6,0,2,26,1],
 "class_acts_fatras_1_1_particle.html#ac2d50661d3be6652d53ee16791f8bfce":[8,0,1,27,1],
 "class_acts_fatras_1_1_particle.html#acebde053607b0607d64876fc19a693c4":[6,0,2,26,47],
 "class_acts_fatras_1_1_particle.html#acebde053607b0607d64876fc19a693c4":[8,0,1,27,47],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "class_acts_plugins_1_1_geo_model_detector_element.html#a60a2999ed655e708e54c23d7948c0025":[5,10,8,0,2],
 "class_acts_plugins_1_1_geo_model_detector_element.html#a6ff89776c324568970e8738cb89d1019":[5,10,8,0,7],
 "class_acts_plugins_1_1_geo_model_detector_element.html#a9672a642dc3ccffbb534df7bdddad67b":[5,10,8,0,9],
-"class_acts_plugins_1_1_geo_model_detector_element.html#aa8e9988fe99098bbdded9b18642475db":[5,10,8,0,5],
-"class_acts_plugins_1_1_geo_model_detector_element.html#ab298fced370c3ce866b8363dcf3e6436":[5,10,8,0,13],
-"class_acts_plugins_1_1_geo_model_detector_element.html#ae828be34a268c5a091b981a938fd6621":[5,10,8,0,3]
+"class_acts_plugins_1_1_geo_model_detector_element.html#aa8e9988fe99098bbdded9b18642475db":[5,10,8,0,5]
 };

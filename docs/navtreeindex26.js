@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"class_acts_1_1_multi_axis.html#ad4939da2c5e745f5b3e85ed0b9d8217d":[6,0,0,282,18],
+"class_acts_1_1_multi_axis.html#ad4939da2c5e745f5b3e85ed0b9d8217d":[8,0,0,288,18],
 "class_acts_1_1_multi_axis.html#ad52561ab43cf876b0f3c51f7c8c0bfcc":[6,0,0,282,19],
 "class_acts_1_1_multi_axis.html#ad52561ab43cf876b0f3c51f7c8c0bfcc":[8,0,0,288,19],
 "class_acts_1_1_multi_axis.html#ad7885027c2291f6f843c7cc359fc850c":[6,0,0,282,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "class_acts_1_1_multi_navigation_policy.html#ae907cff6d01d6edcda4df7d14956608b":[6,0,0,289,7],
 "class_acts_1_1_multi_navigation_policy.html#ae907cff6d01d6edcda4df7d14956608b":[8,0,0,295,7],
 "class_acts_1_1_multi_range_b_field.html":[5,3,1,5],
-"class_acts_1_1_multi_range_b_field.html":[5,11,0,5],
-"class_acts_1_1_multi_range_b_field.html#a4f42eddb2ba688d5553438213f249325":[5,3,1,5,5],
-"class_acts_1_1_multi_range_b_field.html#a4f42eddb2ba688d5553438213f249325":[5,11,0,5,5]
+"class_acts_1_1_multi_range_b_field.html":[5,11,0,5]
 };

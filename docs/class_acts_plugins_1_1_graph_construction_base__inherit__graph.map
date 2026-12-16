@@ -1,7 +1,9 @@
 <map id="ActsPlugins::GraphConstructionBase" name="ActsPlugins::GraphConstructionBase">
-<area shape="rect" id="Node000001" title="Base class for graph construction algorithms." alt="" coords="93,5,350,33"/>
-<area shape="rect" id="Node000002" href="$class_acts_plugins_1_1_module_map_cuda.html" title="CUDA&#45;based module map for graph construction." alt="" coords="5,90,219,117"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,42,131,91,128,87,189,43"/>
-<area shape="rect" id="Node000003" href="$class_acts_plugins_1_1_torch_metric_learning.html" title="Graph construction using PyTorch metric learning." alt="" coords="242,81,422,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,40,305,80,300,80,250,45"/>
+<area shape="rect" id="Node000001" title="Base class for graph construction algorithms." alt="" coords="5,65,263,93"/>
+<area shape="rect" id="Node000002" href="$class_acts_plugins_1_1_module_map_cuda.html" title="CUDA&#45;based module map for graph construction." alt="" coords="311,5,524,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,59,351,32,346,35,219,64"/>
+<area shape="rect" id="Node000003" href="$class_acts_plugins_1_1_module_map_cuda_mixed_precision.html" title="CUDA&#45;based module map graph construction with mixed&#45;precision cuts." alt="" coords="311,57,524,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="278,77,313,79,308,80,278,82"/>
+<area shape="rect" id="Node000004" href="$class_acts_plugins_1_1_torch_metric_learning.html" title="Graph construction using PyTorch metric learning." alt="" coords="328,126,507,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="209,95,330,126,325,127,208,100"/>
 </map>

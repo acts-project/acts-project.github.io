@@ -32,9 +32,11 @@ var group__track__finding =
       [ "createTrackStates", "class_acts_1_1_ckf_track_state_creator_base.html#aab93a81c4593f96351a689cfdda47bde", null ],
       [ "createTrackStatesFromRange", "class_acts_1_1_ckf_track_state_creator_base.html#a7f3d6522445ff99e055a0760388c905f", null ],
       [ "isMeasurementExpected", "class_acts_1_1_ckf_track_state_creator_base.html#a70e0d648ac5565245ae055ee68b5fa18", null ],
+      [ "neighbourSurfaces", "class_acts_1_1_ckf_track_state_creator_base.html#ae619a8ff2283a32fa717aaa1c745e8fd", null ],
       [ "postCalibrate", "class_acts_1_1_ckf_track_state_creator_base.html#a20f8b024b826f3255961e3e43b4c24b4", null ],
       [ "selectionCuts", "class_acts_1_1_ckf_track_state_creator_base.html#aef54c30e07dbd8aa048b1e4fbcdd6112", null ],
-      [ "selectMeasurements", "class_acts_1_1_ckf_track_state_creator_base.html#a651b18e6cac0a7422821e8a4a3ecf46b", null ]
+      [ "selectMeasurements", "class_acts_1_1_ckf_track_state_creator_base.html#a651b18e6cac0a7422821e8a4a3ecf46b", null ],
+      [ "transportToSurface", "class_acts_1_1_ckf_track_state_creator_base.html#ac979b8bed1e65448e5179f3e0f35214a", null ]
     ] ],
     [ "Acts::CkfTrackStateCreatorConfig", "struct_acts_1_1_ckf_track_state_creator_config.html", [
       [ "chi2CutOffMeasurement", "struct_acts_1_1_ckf_track_state_creator_config.html#a1f8e23d69fa8ada6af38b404766bb1ae", null ],

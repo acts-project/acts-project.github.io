@@ -1,5 +1,12 @@
 var NAVTREEINDEX71 =
 {
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#add0f8ea76ea7b9fa65d4ba33f92acffa":[6,0,0,1,27,0,16],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#add0f8ea76ea7b9fa65d4ba33f92acffa":[8,0,0,3,27,0,16],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#ade2d693079ebba057e702d40de1be920":[6,0,0,1,27,0,15],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#ade2d693079ebba057e702d40de1be920":[8,0,0,3,27,0,15],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#ae0f9ead8c3ccc24f55ae688fb9152f24":[6,0,0,1,27,0,6],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#ae0f9ead8c3ccc24f55ae688fb9152f24":[8,0,0,3,27,0,6],
+"struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#af2d0b04d26f79b2e0517942a3cd45702":[6,0,0,1,27,0,10],
 "struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#af2d0b04d26f79b2e0517942a3cd45702":[8,0,0,3,27,0,10],
 "struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#af7f8a53c2cb7c92a3a806b970a883bef":[6,0,0,1,27,0,18],
 "struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html#af7f8a53c2cb7c92a3a806b970a883bef":[8,0,0,3,27,0,18],
@@ -242,12 +249,5 @@ var NAVTREEINDEX71 =
 "struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#ae1a6e4a90896b432eb2b71371d2d9ff6":[6,0,0,1,52,0,7],
 "struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#ae1a6e4a90896b432eb2b71371d2d9ff6":[8,0,0,3,52,0,7],
 "struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#af9b763b7a19dbf771c4dab937fb46d6c":[6,0,0,1,52,0,5],
-"struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#af9b763b7a19dbf771c4dab937fb46d6c":[8,0,0,3,52,0,5],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html":[6,0,0,1,57],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html":[8,0,0,3,57],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a15c5d50d6be1ce8783d16490a75221ed":[6,0,0,1,57,4],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a15c5d50d6be1ce8783d16490a75221ed":[8,0,0,3,57,4],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a25846a8b9c79f1a27afd689c29230183":[6,0,0,1,57,1],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a25846a8b9c79f1a27afd689c29230183":[8,0,0,3,57,1],
-"struct_acts_1_1_experimental_1_1_reference_trajectory_builder_options.html#a2ebaa407dd136b3f57af5b86dd2d24de":[6,0,0,1,57,3]
+"struct_acts_1_1_experimental_1_1_multi_wire_volume_builder_1_1_config.html#af9b763b7a19dbf771c4dab937fb46d6c":[8,0,0,3,52,0,5]
 };

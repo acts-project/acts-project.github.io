@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"class_acts_1_1_proto_axis.html#aa6ec7a7550d378bb14bc53be56fe3762":[8,0,0,353,9],
+"class_acts_1_1_proto_axis.html#abc7ed6179edd0c682f0f597f9e34c673":[6,0,0,347,1],
 "class_acts_1_1_proto_axis.html#abc7ed6179edd0c682f0f597f9e34c673":[8,0,0,353,1],
 "class_acts_1_1_proto_axis.html#abf2546ad7e1dc870d89ab196da5995fa":[6,0,0,347,6],
 "class_acts_1_1_proto_axis.html#abf2546ad7e1dc870d89ab196da5995fa":[8,0,0,353,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "class_acts_1_1_regular_surface.html#a183bead3099eea3f8a5957ca6eb01a01":[6,0,0,359,8],
 "class_acts_1_1_regular_surface.html#a183bead3099eea3f8a5957ca6eb01a01":[8,0,0,365,8],
 "class_acts_1_1_regular_surface.html#a23179c0dd84645d168c2b506593afba9":[6,0,0,359,1],
-"class_acts_1_1_regular_surface.html#a23179c0dd84645d168c2b506593afba9":[8,0,0,365,1],
-"class_acts_1_1_regular_surface.html#a2ae67591c6ce6b42568881be16f29ddc":[6,0,0,359,12],
-"class_acts_1_1_regular_surface.html#a2ae67591c6ce6b42568881be16f29ddc":[8,0,0,365,12]
+"class_acts_1_1_regular_surface.html#a23179c0dd84645d168c2b506593afba9":[8,0,0,365,1]
 };

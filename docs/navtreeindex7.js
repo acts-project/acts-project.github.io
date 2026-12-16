@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"class_acts_1_1_cone_volume_bounds.html#a0c1a6016fa8abb95c631face17138108":[6,0,0,84,16],
+"class_acts_1_1_cone_volume_bounds.html#a0c1a6016fa8abb95c631face17138108":[8,0,0,90,16],
 "class_acts_1_1_cone_volume_bounds.html#a0f31871dde55fb69eb874a1587be54cd":[6,0,0,84,7],
 "class_acts_1_1_cone_volume_bounds.html#a0f31871dde55fb69eb874a1587be54cd":[8,0,0,90,7],
 "class_acts_1_1_cone_volume_bounds.html#a2f4ac800fbd4d00d0156feb388cccab2":[6,0,0,84,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "class_acts_1_1_cuboid_portal_shell.html#af42983d20ac61565948cd4d3aac08215":[8,0,0,101,2],
 "class_acts_1_1_cuboid_stack_portal_shell.html":[6,0,0,96],
 "class_acts_1_1_cuboid_stack_portal_shell.html":[8,0,0,102],
-"class_acts_1_1_cuboid_stack_portal_shell.html#a2e605e0af53c39ff0c36a08667aa5bd7":[6,0,0,96,3],
-"class_acts_1_1_cuboid_stack_portal_shell.html#a2e605e0af53c39ff0c36a08667aa5bd7":[8,0,0,102,3],
-"class_acts_1_1_cuboid_stack_portal_shell.html#a40832a7b38a59f5e4c73ea2f196d142b":[6,0,0,96,8]
+"class_acts_1_1_cuboid_stack_portal_shell.html#a2e605e0af53c39ff0c36a08667aa5bd7":[6,0,0,96,3]
 };

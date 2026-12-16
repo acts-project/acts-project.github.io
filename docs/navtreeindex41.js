@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"class_acts_1_1_tracking_geometry_json_converter.html#a67774e345885d59e5699cd315c2aad3a":[5,10,10,13,24],
+"class_acts_1_1_tracking_geometry_json_converter.html#a68aa2172299d3c29e9659b1fbd5842c8":[5,10,10,13,18],
 "class_acts_1_1_tracking_geometry_json_converter.html#a77628f57ad9ed50217337d65ec525c47":[5,10,10,13,29],
 "class_acts_1_1_tracking_geometry_json_converter.html#a7c1fa50097cd7722fc9fa46f1784e7e6":[5,10,10,13,31],
 "class_acts_1_1_tracking_geometry_json_converter.html#a8104a1bc22dce41f54b5be18dd2d9b19":[5,10,10,13,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "class_acts_1_1_trapezoid_bounds.html#a070ffd74c3ea76687c43a32f5a4a173d":[8,0,0,441,1],
 "class_acts_1_1_trapezoid_bounds.html#a0874661386df314ea25ca6176ce3486b":[6,0,0,435,11],
 "class_acts_1_1_trapezoid_bounds.html#a0874661386df314ea25ca6176ce3486b":[8,0,0,441,11],
-"class_acts_1_1_trapezoid_bounds.html#a1604a5d504d6597c005824974b068760":[6,0,0,435,9],
-"class_acts_1_1_trapezoid_bounds.html#a1604a5d504d6597c005824974b068760":[8,0,0,441,9],
-"class_acts_1_1_trapezoid_bounds.html#a3c269e238076052e12fc8996ae5bfca3":[6,0,0,435,2]
+"class_acts_1_1_trapezoid_bounds.html#a1604a5d504d6597c005824974b068760":[6,0,0,435,9]
 };

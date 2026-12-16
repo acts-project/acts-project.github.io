@@ -1,5 +1,7 @@
 var NAVTREEINDEX30 =
 {
+"class_acts_1_1_point_bounds.html#a82637fd00aa2a5b346a92fc7ab9a2e2c":[6,0,0,328,3],
+"class_acts_1_1_point_bounds.html#a82637fd00aa2a5b346a92fc7ab9a2e2c":[8,0,0,334,3],
 "class_acts_1_1_point_bounds.html#a89d8f0e16539dc48e0eeb7794db92057":[6,0,0,328,1],
 "class_acts_1_1_point_bounds.html#a89d8f0e16539dc48e0eeb7794db92057":[8,0,0,334,1],
 "class_acts_1_1_point_bounds.html#a8a4f29c1f5383ae69d2766f730440b1c":[6,0,0,328,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX30 =
 "class_acts_1_1_proto_axis.html#a6748da2664b8b426d677521f460ae441":[8,0,0,353,7],
 "class_acts_1_1_proto_axis.html#a95a0e6e605470004278bf72da55d2d9a":[6,0,0,347,10],
 "class_acts_1_1_proto_axis.html#a95a0e6e605470004278bf72da55d2d9a":[8,0,0,353,10],
-"class_acts_1_1_proto_axis.html#aa6ec7a7550d378bb14bc53be56fe3762":[6,0,0,347,9],
-"class_acts_1_1_proto_axis.html#aa6ec7a7550d378bb14bc53be56fe3762":[8,0,0,353,9],
-"class_acts_1_1_proto_axis.html#abc7ed6179edd0c682f0f597f9e34c673":[6,0,0,347,1]
+"class_acts_1_1_proto_axis.html#aa6ec7a7550d378bb14bc53be56fe3762":[6,0,0,347,9]
 };

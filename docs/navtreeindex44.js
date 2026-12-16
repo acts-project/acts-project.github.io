@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"class_acts_fatras_1_1_barcode.html#a27481c1bde721ca6b269fcb4b254fd2f":[8,0,1,3,22],
+"class_acts_fatras_1_1_barcode.html#a2bc7f38203f1c606c99870ce51f3acf5":[6,0,2,2,23],
 "class_acts_fatras_1_1_barcode.html#a2bc7f38203f1c606c99870ce51f3acf5":[8,0,1,3,23],
 "class_acts_fatras_1_1_barcode.html#a34fdec87c629a4e8e26a98017a17f6db":[6,0,2,2,10],
 "class_acts_fatras_1_1_barcode.html#a34fdec87c629a4e8e26a98017a17f6db":[8,0,1,3,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "class_acts_fatras_1_1_particle.html#ab7da5876ce5e779b32e789964eb7d45a":[8,0,1,27,54],
 "class_acts_fatras_1_1_particle.html#ab7e1b159d48b0fd710d79d029cfdd247":[6,0,2,26,18],
 "class_acts_fatras_1_1_particle.html#ab7e1b159d48b0fd710d79d029cfdd247":[8,0,1,27,18],
-"class_acts_fatras_1_1_particle.html#abc91ce31eb1875b85ec6fed2a6e42743":[6,0,2,26,16],
-"class_acts_fatras_1_1_particle.html#abc91ce31eb1875b85ec6fed2a6e42743":[8,0,1,27,16],
-"class_acts_fatras_1_1_particle.html#ac2d50661d3be6652d53ee16791f8bfce":[6,0,2,26,1]
+"class_acts_fatras_1_1_particle.html#abc91ce31eb1875b85ec6fed2a6e42743":[6,0,2,26,16]
 };

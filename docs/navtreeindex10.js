@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"class_acts_1_1_diamond_bounds.html#a12106d594c8315b632205a50fc2891e9":[8,0,0,125,5],
+"class_acts_1_1_diamond_bounds.html#a7e1fad89c49fc5b267b801ab2d198504":[6,0,0,119,2],
 "class_acts_1_1_diamond_bounds.html#a7e1fad89c49fc5b267b801ab2d198504":[8,0,0,125,2],
 "class_acts_1_1_diamond_bounds.html#a7f1addbbc3dc59e258bcaf7304509e19":[6,0,0,119,7],
 "class_acts_1_1_diamond_bounds.html#a7f1addbbc3dc59e258bcaf7304509e19":[8,0,0,125,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "class_acts_1_1_disc_surface.html#a7ddbbdf24c18569999f2af1531f07585":[8,0,0,133,15],
 "class_acts_1_1_disc_surface.html#a7f806e65cb66960f4b89665750694768":[6,0,0,127,7],
 "class_acts_1_1_disc_surface.html#a7f806e65cb66960f4b89665750694768":[8,0,0,133,7],
-"class_acts_1_1_disc_surface.html#a892421fcb7f5057a4643814f34807a12":[6,0,0,127,14],
-"class_acts_1_1_disc_surface.html#a892421fcb7f5057a4643814f34807a12":[8,0,0,133,14],
-"class_acts_1_1_disc_surface.html#a91dd337e282e7ae86bfce1f0648ee038":[6,0,0,127,17]
+"class_acts_1_1_disc_surface.html#a892421fcb7f5057a4643814f34807a12":[6,0,0,127,14]
 };

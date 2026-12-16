@@ -1,5 +1,12 @@
 var NAVTREEINDEX51 =
 {
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac4d5ebcefa8ec8dd2dd92299d3a0f8cc":[6,0,4,77,29],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac4d5ebcefa8ec8dd2dd92299d3a0f8cc":[8,0,3,90,29],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac662ea814e82713763b2facfdc146118":[6,0,4,77,5],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac662ea814e82713763b2facfdc146118":[8,0,3,90,5],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac9cff0fd62fc823dacfa08376f8c74e3":[6,0,4,77,1],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ac9cff0fd62fc823dacfa08376f8c74e3":[8,0,3,90,1],
+"classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ad0b959d387e6d672ad791bb61fca9ebd":[6,0,4,77,14],
 "classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ad0b959d387e6d672ad791bb61fca9ebd":[8,0,3,90,14],
 "classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ad8e1d21a5485c8f98325d51c16607193":[6,0,4,77,24],
 "classdetray_1_1grid__collection_3_01detray_1_1grid__impl_3_01axes__t_00_01bin__t_00_01serializer__t_01_4_01_4.html#ad8e1d21a5485c8f98325d51c16607193":[8,0,3,90,24],
@@ -242,12 +249,5 @@ var NAVTREEINDEX51 =
 "classdetray_1_1homogeneous__material__factory.html":[6,0,4,92],
 "classdetray_1_1homogeneous__material__factory.html":[8,0,3,105],
 "classdetray_1_1homogeneous__material__factory.html#a0bf7d966efe671902aa188320283a27e":[6,0,4,92,5],
-"classdetray_1_1homogeneous__material__factory.html#a0bf7d966efe671902aa188320283a27e":[8,0,3,105,5],
-"classdetray_1_1homogeneous__material__factory.html#a111aae4676c3b7f09760de6532402efd":[6,0,4,92,2],
-"classdetray_1_1homogeneous__material__factory.html#a111aae4676c3b7f09760de6532402efd":[8,0,3,105,2],
-"classdetray_1_1homogeneous__material__factory.html#a147464405fd7de0766b76e384560a4b2":[6,0,4,92,0],
-"classdetray_1_1homogeneous__material__factory.html#a147464405fd7de0766b76e384560a4b2":[8,0,3,105,0],
-"classdetray_1_1homogeneous__material__factory.html#a355bde9b3ff7f1e781d78bce5e90c735":[6,0,4,92,1],
-"classdetray_1_1homogeneous__material__factory.html#a355bde9b3ff7f1e781d78bce5e90c735":[8,0,3,105,1],
-"classdetray_1_1homogeneous__material__factory.html#a3ff0f844cb15cb614dd0a79fbc8422a9":[6,0,4,92,7]
+"classdetray_1_1homogeneous__material__factory.html#a0bf7d966efe671902aa188320283a27e":[8,0,3,105,5]
 };

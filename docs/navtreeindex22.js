@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"class_acts_1_1_i_multi_axis.html#ae92278807d649a38704501ed1698ebbd":[6,0,0,199,23],
+"class_acts_1_1_i_multi_axis.html#ae92278807d649a38704501ed1698ebbd":[8,0,0,205,23],
 "class_acts_1_1_i_multi_axis_1_1iterator.html":[6,0,0,199,0],
 "class_acts_1_1_i_multi_axis_1_1iterator.html":[8,0,0,205,0],
 "class_acts_1_1_i_multi_axis_1_1iterator.html#a16be3833bad5eb109c3b171880b5f070":[6,0,0,199,0,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "class_acts_1_1_i_volume_material_json_decorator.html#a81564b8c273bd4b9649635acaf43bfb6":[5,10,10,3,1],
 "class_acts_1_1_impact_point_estimator.html":[6,0,0,198],
 "class_acts_1_1_impact_point_estimator.html":[8,0,0,204],
-"class_acts_1_1_impact_point_estimator.html#a0766ce6aaaa592e21bb6b96b98ec86e5":[6,0,0,198,2],
-"class_acts_1_1_impact_point_estimator.html#a0766ce6aaaa592e21bb6b96b98ec86e5":[8,0,0,204,2],
-"class_acts_1_1_impact_point_estimator.html#a4b1112b1625c9360dc169b219285a11e":[6,0,0,198,9]
+"class_acts_1_1_impact_point_estimator.html#a0766ce6aaaa592e21bb6b96b98ec86e5":[6,0,0,198,2]
 };

@@ -780,6 +780,7 @@ var annotated_dup =
       [ "ITkIdentifier", "class_acts_plugins_1_1_i_tk_identifier.html", "class_acts_plugins_1_1_i_tk_identifier" ],
       [ "MLTrackClassifier", "class_acts_plugins_1_1_m_l_track_classifier.html", "class_acts_plugins_1_1_m_l_track_classifier" ],
       [ "ModuleMapCuda", "class_acts_plugins_1_1_module_map_cuda.html", "class_acts_plugins_1_1_module_map_cuda" ],
+      [ "ModuleMapCudaMixedPrecision", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html", "class_acts_plugins_1_1_module_map_cuda_mixed_precision" ],
       [ "MutablePodioTrackContainer", "class_acts_plugins_1_1_mutable_podio_track_container.html", "class_acts_plugins_1_1_mutable_podio_track_container" ],
       [ "MutablePodioTrackStateContainer", "class_acts_plugins_1_1_mutable_podio_track_state_container.html", "class_acts_plugins_1_1_mutable_podio_track_state_container" ],
       [ "NoEdgesError", "struct_acts_plugins_1_1_no_edges_error.html", null ],

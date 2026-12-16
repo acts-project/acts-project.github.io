@@ -1,5 +1,12 @@
 var NAVTREEINDEX48 =
 {
+"classdetray_1_1axis__aligned__bounding__volume.html#ad4cdeb78c505524ec4bf1540f49cc6a4":[8,0,3,31,21],
+"classdetray_1_1axis__aligned__bounding__volume.html#adee50de8ee792028705a2b8d2d8cd849":[6,0,4,18,3],
+"classdetray_1_1axis__aligned__bounding__volume.html#adee50de8ee792028705a2b8d2d8cd849":[8,0,3,31,3],
+"classdetray_1_1axis__aligned__bounding__volume.html#ae664ccda4d3f054192261cbb5414d19d":[6,0,4,18,7],
+"classdetray_1_1axis__aligned__bounding__volume.html#ae664ccda4d3f054192261cbb5414d19d":[8,0,3,31,7],
+"classdetray_1_1axis__aligned__bounding__volume.html#ae8d49cf42299de66e83b617af4e03897":[6,0,4,18,4],
+"classdetray_1_1axis__aligned__bounding__volume.html#ae8d49cf42299de66e83b617af4e03897":[8,0,3,31,4],
 "classdetray_1_1axis__aligned__bounding__volume.html#aecada609fa7958aa884a3caacc26d444":[6,0,4,18,19],
 "classdetray_1_1axis__aligned__bounding__volume.html#aecada609fa7958aa884a3caacc26d444":[8,0,3,31,19],
 "classdetray_1_1axis__aligned__bounding__volume.html#af8dd2107ba76b63896c8ee247b9d522d":[6,0,4,18,18],
@@ -242,12 +249,5 @@ var NAVTREEINDEX48 =
 "classdetray_1_1cuboid__portal__generator.html#af9d98cfa09d861538d150205f8cc0c05":[8,0,3,62,5],
 "classdetray_1_1cylinder2_d.html":[6,0,4,51],
 "classdetray_1_1cylinder2_d.html":[8,0,3,64],
-"classdetray_1_1cylinder2_d.html#a3745cb722e79d8329f5d5044cccc0762":[6,0,4,51,1],
-"classdetray_1_1cylinder2_d.html#a3745cb722e79d8329f5d5044cccc0762":[8,0,3,64,1],
-"classdetray_1_1cylinder2_d.html#a3c123ebc774fd91e8ec1a63fd6f270e2":[6,0,4,51,8],
-"classdetray_1_1cylinder2_d.html#a3c123ebc774fd91e8ec1a63fd6f270e2":[8,0,3,64,8],
-"classdetray_1_1cylinder2_d.html#a40f560c8838b170237c3b111af134967":[6,0,4,51,3],
-"classdetray_1_1cylinder2_d.html#a40f560c8838b170237c3b111af134967":[8,0,3,64,3],
-"classdetray_1_1cylinder2_d.html#a6723077c6d67aa883dfd2a428489c598":[6,0,4,51,7],
-"classdetray_1_1cylinder2_d.html#a6723077c6d67aa883dfd2a428489c598":[8,0,3,64,7]
+"classdetray_1_1cylinder2_d.html#a3745cb722e79d8329f5d5044cccc0762":[6,0,4,51,1]
 };

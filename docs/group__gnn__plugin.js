@@ -64,7 +64,7 @@ var group__gnn__plugin =
       [ "operator()", "class_acts_plugins_1_1_gnn_hook.html#ae27efd5d2785bab1c4c77d9d1d11f4b3", null ]
     ] ],
     [ "ActsPlugins::GnnPipeline", "class_acts_plugins_1_1_gnn_pipeline.html", [
-      [ "GnnPipeline", "class_acts_plugins_1_1_gnn_pipeline.html#a418b40b03a0fc7697dd2a8f580b19b89", null ],
+      [ "GnnPipeline", "class_acts_plugins_1_1_gnn_pipeline.html#aef3368b1dc8cf4b3fc003d488cc3c15f", null ],
       [ "run", "class_acts_plugins_1_1_gnn_pipeline.html#a3a2531b48802645e589e3b3e6bb3d042", null ]
     ] ],
     [ "ActsPlugins::GnnTiming", "struct_acts_plugins_1_1_gnn_timing.html", [
@@ -95,6 +95,23 @@ var group__gnn__plugin =
       [ "ModuleMapCuda", "class_acts_plugins_1_1_module_map_cuda.html#a35a93c082cefb8fe5b018276cfb8dee3", null ],
       [ "config", "class_acts_plugins_1_1_module_map_cuda.html#a3070dc5e352f43b07c1222939f5d8646", null ],
       [ "operator()", "class_acts_plugins_1_1_module_map_cuda.html#ac503115229d12e7574c2f3e7d264bfa7", null ]
+    ] ],
+    [ "ActsPlugins::ModuleMapCudaMixedPrecision", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html", [
+      [ "Config", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html", [
+        [ "epsilon", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#aa41bd324f89095fd31254185a52cdd2a", null ],
+        [ "etaScale", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a06ccdc74f6fc3e851b7d55583969f3dc", null ],
+        [ "gpuBlocks", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a57c1c42739db9d6001e9d1462186c827", null ],
+        [ "gpuDevice", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a1e44ef03638f69139b928318e27658ee", null ],
+        [ "moduleMapPath", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a462d512bda20c7f5fd0490de13b6f9ce", null ],
+        [ "phiScale", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a3fb6effd68067ac917e3ea1781556893", null ],
+        [ "rScale", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a237edff4ab9ab6bae277c2d22ab374a1", null ],
+        [ "syncForStepTimings", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a5c80a8d9a5d12fc5bb56e28788df75ae", null ],
+        [ "zScale", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html#a9b804c09718e4cfc044b27661f765107", null ]
+      ] ],
+      [ "ModuleMapCudaMixedPrecision", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html#abcdf6bd6f229f167ac211a4bf5f631f7", null ],
+      [ "config", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html#af1fc00ca2be5d63f235148ba683785f3", null ],
+      [ "operator()", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html#a1d1f3b4855833dd9247f0af00cba54d6", null ],
+      [ "s_maxGpuBlocks", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html#a6dabfb775502d32d0bc03d6ba7784b4c", null ]
     ] ],
     [ "ActsPlugins::NoEdgesError", "struct_acts_plugins_1_1_no_edges_error.html", null ],
     [ "ActsPlugins::OnnxEdgeClassifier", "class_acts_plugins_1_1_onnx_edge_classifier.html", [

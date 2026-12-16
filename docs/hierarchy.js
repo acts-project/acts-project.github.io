@@ -1106,6 +1106,7 @@ var hierarchy =
     [ "ActsPlugins::GnnTiming", "struct_acts_plugins_1_1_gnn_timing.html", null ],
     [ "ActsPlugins::GraphConstructionBase", "class_acts_plugins_1_1_graph_construction_base.html", [
       [ "ActsPlugins::ModuleMapCuda", "class_acts_plugins_1_1_module_map_cuda.html", null ],
+      [ "ActsPlugins::ModuleMapCudaMixedPrecision", "class_acts_plugins_1_1_module_map_cuda_mixed_precision.html", null ],
       [ "ActsPlugins::TorchMetricLearning", "class_acts_plugins_1_1_torch_metric_learning.html", null ]
     ] ],
     [ "ActsPlugins::IGeant4PhysicalVolumeSelector", "class_acts_plugins_1_1_i_geant4_physical_volume_selector.html", [
@@ -1120,6 +1121,7 @@ var hierarchy =
     [ "ActsPlugins::ITGeoIdentifierProvider", "class_acts_plugins_1_1_i_t_geo_identifier_provider.html", null ],
     [ "ActsPlugins::ITkIdentifier", "class_acts_plugins_1_1_i_tk_identifier.html", null ],
     [ "ActsPlugins::ModuleMapCuda::Config", "struct_acts_plugins_1_1_module_map_cuda_1_1_config.html", null ],
+    [ "ActsPlugins::ModuleMapCudaMixedPrecision::Config", "struct_acts_plugins_1_1_module_map_cuda_mixed_precision_1_1_config.html", null ],
     [ "ActsPlugins::OnnxEdgeClassifier::Config", "struct_acts_plugins_1_1_onnx_edge_classifier_1_1_config.html", null ],
     [ "ActsPlugins::OnnxRuntimeBase", "class_acts_plugins_1_1_onnx_runtime_base.html", [
       [ "ActsPlugins::MLTrackClassifier", "class_acts_plugins_1_1_m_l_track_classifier.html", null ]

@@ -1,5 +1,7 @@
 var NAVTREEINDEX23 =
 {
+"class_acts_1_1_impact_point_estimator.html#a0766ce6aaaa592e21bb6b96b98ec86e5":[8,0,0,204,2],
+"class_acts_1_1_impact_point_estimator.html#a4b1112b1625c9360dc169b219285a11e":[6,0,0,198,9],
 "class_acts_1_1_impact_point_estimator.html#a4b1112b1625c9360dc169b219285a11e":[8,0,0,204,9],
 "class_acts_1_1_impact_point_estimator.html#a4e59c09176077dcac5922385401d0e02":[6,0,0,198,3],
 "class_acts_1_1_impact_point_estimator.html#a4e59c09176077dcac5922385401d0e02":[8,0,0,204,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX23 =
 "class_acts_1_1_kalman_fitter.html":[5,13,16],
 "class_acts_1_1_kalman_fitter.html#a649173e847c828a73c735f1da4edffb2":[5,13,16,0],
 "class_acts_1_1_kalman_fitter.html#a6efde90854e8a07967e6cf01ebb908dd":[5,13,16,1],
-"class_acts_1_1_kalman_fitter.html#ade19e36306d4c2ec20863e97a1e32111":[5,13,16,2],
-"class_acts_1_1_layer.html":[6,0,0,254],
-"class_acts_1_1_layer.html":[8,0,0,260]
+"class_acts_1_1_kalman_fitter.html#ade19e36306d4c2ec20863e97a1e32111":[5,13,16,2]
 };

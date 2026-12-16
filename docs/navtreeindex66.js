@@ -1,5 +1,12 @@
 var NAVTREEINDEX66 =
 {
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_cache.html#aff171c88f5a09bb596b6672595c71d6f":[8,0,0,23,0,1],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html":[6,0,0,17,1],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html":[8,0,0,23,1],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a16fe6513398ec81853d014a157a883af":[6,0,0,17,1,10],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a16fe6513398ec81853d014a157a883af":[8,0,0,23,1,10],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a489a19155aa8b42d5efffeaf9d9a0dff":[6,0,0,17,1,1],
+"struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a489a19155aa8b42d5efffeaf9d9a0dff":[8,0,0,23,1,1],
 "struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a6829855a08dc2750db944131db7ec59a":[6,0,0,17,1,2],
 "struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a6829855a08dc2750db944131db7ec59a":[8,0,0,23,1,2],
 "struct_acts_1_1_adaptive_multi_vertex_fitter_1_1_config.html#a839c078b8dc508206a3830902fb074d7":[6,0,0,17,1,5],
@@ -242,12 +249,5 @@ var NAVTREEINDEX66 =
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#abe97235047e893378a27f53b82f89d04":[6,0,0,65,1,1],
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#abe97235047e893378a27f53b82f89d04":[8,0,0,71,1,1],
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acb77a87dc9ffd6cc92451d5c826c3222":[6,0,0,65,1,0],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acb77a87dc9ffd6cc92451d5c826c3222":[8,0,0,71,1,0],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acd4f816bf4d9dfd0c302bb62affea0ab":[6,0,0,65,1,3],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acd4f816bf4d9dfd0c302bb62affea0ab":[8,0,0,71,1,3],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#af562859ccdbf6f716a8f8eb83c07898a":[6,0,0,65,1,6],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#af562859ccdbf6f716a8f8eb83c07898a":[8,0,0,71,1,6],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#afdcd1baa091ea25ac605febdc028c5f9":[6,0,0,65,1,15],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#afdcd1baa091ea25ac605febdc028c5f9":[8,0,0,71,1,15],
-"struct_acts_1_1_broad_triplet_seed_filter_1_1_state.html":[6,0,0,65,2]
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acb77a87dc9ffd6cc92451d5c826c3222":[8,0,0,71,1,0]
 };

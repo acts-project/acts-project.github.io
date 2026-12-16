@@ -1,5 +1,12 @@
 var NAVTREEINDEX54 =
 {
+"classdetray_1_1material__map__factory.html#ad44abee9a65c9cb3693e3020509191c1":[6,0,4,120,0],
+"classdetray_1_1material__map__factory.html#ad44abee9a65c9cb3693e3020509191c1":[8,0,3,133,0],
+"classdetray_1_1material__map__factory.html#ad7a5eecfac9bbf8ff06d0b818de1b37b":[6,0,4,120,9],
+"classdetray_1_1material__map__factory.html#ad7a5eecfac9bbf8ff06d0b818de1b37b":[8,0,3,133,9],
+"classdetray_1_1material__map__factory.html#ae9686014a9b59541aa29833f7b9015f2":[6,0,4,120,10],
+"classdetray_1_1material__map__factory.html#ae9686014a9b59541aa29833f7b9015f2":[8,0,3,133,10],
+"classdetray_1_1material__map__factory.html#af33b1c22b5d27a45c468a57db02635d3":[6,0,4,120,4],
 "classdetray_1_1material__map__factory.html#af33b1c22b5d27a45c468a57db02635d3":[8,0,3,133,4],
 "classdetray_1_1material__map__factory.html#afee5cca8e3c91d7eacab518772b4ceed":[6,0,4,120,3],
 "classdetray_1_1material__map__factory.html#afee5cca8e3c91d7eacab518772b4ceed":[8,0,3,133,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX54 =
 "classdetray_1_1ranges_1_1pointer__view.html#a6beb3e1ac581dcd600c2807746238c45":[8,0,3,12,10,5],
 "classdetray_1_1ranges_1_1pointer__view.html#aa8769e2233eac19801ce41d41b8216c7":[8,0,3,12,10,6],
 "classdetray_1_1ranges_1_1pointer__view.html#ab1ebb44d6a4ab200250a2f28ae8fee48":[8,0,3,12,10,0],
-"classdetray_1_1ranges_1_1pointer__view.html#abb7a8e357c29ddc8424391046646701f":[8,0,3,12,10,3],
-"classdetray_1_1ranges_1_1pointer__view.html#ae8e3482a8016b20c29c5bd5b60b956bf":[8,0,3,12,10,4],
-"classdetray_1_1ranges_1_1pointer__view.html#af14e0a437557284d75be8b769c60a68e":[8,0,3,12,10,9],
-"classdetray_1_1ranges_1_1single__view.html":[8,0,3,12,11],
-"classdetray_1_1ranges_1_1single__view.html#a01caccde6fa9406da744df4824a6ceb8":[8,0,3,12,11,10],
-"classdetray_1_1ranges_1_1single__view.html#a0ac2d840a3ae7c9be4a2ebc3033af12c":[8,0,3,12,11,9],
-"classdetray_1_1ranges_1_1single__view.html#a20194e7a5f5ab344604ab453bec6522f":[8,0,3,12,11,3],
-"classdetray_1_1ranges_1_1single__view.html#a394b785355a6812305d879d9c766a8ce":[8,0,3,12,11,14]
+"classdetray_1_1ranges_1_1pointer__view.html#abb7a8e357c29ddc8424391046646701f":[8,0,3,12,10,3]
 };

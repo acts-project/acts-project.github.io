@@ -1,5 +1,12 @@
 var NAVTREEINDEX67 =
 {
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acd4f816bf4d9dfd0c302bb62affea0ab":[6,0,0,65,1,3],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#acd4f816bf4d9dfd0c302bb62affea0ab":[8,0,0,71,1,3],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#af562859ccdbf6f716a8f8eb83c07898a":[6,0,0,65,1,6],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#af562859ccdbf6f716a8f8eb83c07898a":[8,0,0,71,1,6],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#afdcd1baa091ea25ac605febdc028c5f9":[6,0,0,65,1,15],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_config.html#afdcd1baa091ea25ac605febdc028c5f9":[8,0,0,71,1,15],
+"struct_acts_1_1_broad_triplet_seed_filter_1_1_state.html":[6,0,0,65,2],
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_state.html":[8,0,0,71,2],
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_state.html#a452b436a1e5a03bfaeb53d316bc387ec":[6,0,0,65,2,0],
 "struct_acts_1_1_broad_triplet_seed_filter_1_1_state.html#a452b436a1e5a03bfaeb53d316bc387ec":[8,0,0,71,2,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX67 =
 "struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#aaedfa42634aec6086960a258040526ca":[6,0,0,98,3,3],
 "struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#aaedfa42634aec6086960a258040526ca":[8,0,0,104,3,3],
 "struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#ab6955f021c02a5f22d16f74d82fee170":[6,0,0,98,3,2],
-"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#ab6955f021c02a5f22d16f74d82fee170":[8,0,0,104,3,2],
-"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#aca8d7b10382861e417a46d50c7d34bd2":[6,0,0,98,3,5],
-"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#aca8d7b10382861e417a46d50c7d34bd2":[8,0,0,104,3,5],
-"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#afc8f82913ae419fea66e9ca1a0101596":[6,0,0,98,3,8],
-"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#afc8f82913ae419fea66e9ca1a0101596":[8,0,0,104,3,8],
-"struct_acts_1_1_cylinder_volume_builder_1_1_config.html":[6,0,0,110,0],
-"struct_acts_1_1_cylinder_volume_builder_1_1_config.html":[8,0,0,116,0],
-"struct_acts_1_1_cylinder_volume_builder_1_1_config.html#a32c08eeb7ed4303b6b3dfbf2907afc96":[6,0,0,110,0,5]
+"struct_acts_1_1_cuboid_volume_builder_1_1_volume_config.html#ab6955f021c02a5f22d16f74d82fee170":[8,0,0,104,3,2]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX59 =
 {
+"conceptdetray_1_1concepts_1_1arithmetic__cvref.html":[7,1,0,8],
+"conceptdetray_1_1concepts_1_1axis.html":[6,0,4,1,9],
+"conceptdetray_1_1concepts_1_1axis.html":[7,1,0,9],
+"conceptdetray_1_1concepts_1_1column__matrix.html":[6,0,4,1,10],
+"conceptdetray_1_1concepts_1_1column__matrix.html":[7,1,0,10],
+"conceptdetray_1_1concepts_1_1column__matrix3_d.html":[6,0,4,1,11],
+"conceptdetray_1_1concepts_1_1column__matrix3_d.html":[7,1,0,11],
 "conceptdetray_1_1concepts_1_1composite__actor.html":[6,0,4,1,12],
 "conceptdetray_1_1concepts_1_1composite__actor.html":[7,1,0,12],
 "conceptdetray_1_1concepts_1_1coordinate__frame.html":[6,0,4,1,13],
@@ -242,12 +249,5 @@ var NAVTREEINDEX59 =
 "functions_type_c.html":[8,2,3,2],
 "functions_type_d.html":[8,2,3,3],
 "functions_type_e.html":[8,2,3,4],
-"functions_type_f.html":[8,2,3,5],
-"functions_type_g.html":[8,2,3,6],
-"functions_type_h.html":[8,2,3,7],
-"functions_type_i.html":[8,2,3,8],
-"functions_type_j.html":[8,2,3,9],
-"functions_type_l.html":[8,2,3,10],
-"functions_type_m.html":[8,2,3,11],
-"functions_type_n.html":[8,2,3,12]
+"functions_type_f.html":[8,2,3,5]
 };

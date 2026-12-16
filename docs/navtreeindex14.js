@@ -1,5 +1,7 @@
 var NAVTREEINDEX14 =
 {
+"class_acts_1_1_experimental_1_1_efficiency.html#ac8001723b8e3a117f5e3dfc6b99581bf":[8,0,0,3,15,9],
+"class_acts_1_1_experimental_1_1_efficiency.html#add5765d95192559c8b7354bc900e3195":[6,0,0,1,15,10],
 "class_acts_1_1_experimental_1_1_efficiency.html#add5765d95192559c8b7354bc900e3195":[8,0,0,3,15,10],
 "class_acts_1_1_experimental_1_1_element_layer_assembler.html":[6,0,0,1,16],
 "class_acts_1_1_experimental_1_1_element_layer_assembler.html":[8,0,0,3,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX14 =
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a7690b788d1b4f9f8bbb540614aadf6a7":[6,0,0,1,47,6],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a7690b788d1b4f9f8bbb540614aadf6a7":[8,0,0,3,47,6],
 "class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a76e6877770741d4435192492e5bb31f1":[6,0,0,1,47,23],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a76e6877770741d4435192492e5bb31f1":[8,0,0,3,47,23],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a805a382c2c442de66ad71269f22d8d13":[6,0,0,1,47,21],
-"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a805a382c2c442de66ad71269f22d8d13":[8,0,0,3,47,21]
+"class_acts_1_1_experimental_1_1_hough_accumulator_section.html#a76e6877770741d4435192492e5bb31f1":[8,0,0,3,47,23]
 };

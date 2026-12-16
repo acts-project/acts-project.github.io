@@ -1,5 +1,7 @@
 var NAVTREEINDEX17 =
 {
+"class_acts_1_1_extent.html#a373873dc84e0a7384c66c2c0649d5ec9":[6,0,0,146,8],
+"class_acts_1_1_extent.html#a373873dc84e0a7384c66c2c0649d5ec9":[8,0,0,152,8],
 "class_acts_1_1_extent.html#a3dd316acd285378d7368c2445ef553f7":[6,0,0,146,10],
 "class_acts_1_1_extent.html#a3dd316acd285378d7368c2445ef553f7":[8,0,0,152,10],
 "class_acts_1_1_extent.html#a4ca5b3add1b6338f3213dc92143695c2":[6,0,0,146,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX17 =
 "class_acts_1_1_gaussian_track_density.html#a0c4b8a4a7a5670dc175fce3c48fe1c27":[8,0,0,164,3],
 "class_acts_1_1_gaussian_track_density.html#aac656c631f00ce79884bd7e66de28e52":[6,0,0,158,5],
 "class_acts_1_1_gaussian_track_density.html#aac656c631f00ce79884bd7e66de28e52":[8,0,0,164,5],
-"class_acts_1_1_gaussian_track_density.html#ab8794dc81a04000b09b2eac56873ef93":[6,0,0,158,4],
-"class_acts_1_1_gaussian_track_density.html#ab8794dc81a04000b09b2eac56873ef93":[8,0,0,164,4],
-"class_acts_1_1_generic_approach_descriptor.html":[6,0,0,159]
+"class_acts_1_1_gaussian_track_density.html#ab8794dc81a04000b09b2eac56873ef93":[6,0,0,158,4]
 };

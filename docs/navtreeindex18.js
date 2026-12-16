@@ -1,5 +1,7 @@
 var NAVTREEINDEX18 =
 {
+"class_acts_1_1_gaussian_track_density.html#ab8794dc81a04000b09b2eac56873ef93":[8,0,0,164,4],
+"class_acts_1_1_generic_approach_descriptor.html":[6,0,0,159],
 "class_acts_1_1_generic_approach_descriptor.html":[8,0,0,165],
 "class_acts_1_1_generic_approach_descriptor.html#a36d4c67d87b23c8896c16b9709c66381":[6,0,0,159,4],
 "class_acts_1_1_generic_approach_descriptor.html#a36d4c67d87b23c8896c16b9709c66381":[8,0,0,165,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX18 =
 "class_acts_1_1_geometry_identifier_blueprint_node.html#ad73c880011994e4985b9fab8780518aa":[8,0,0,173,4],
 "class_acts_1_1_geometry_identifier_blueprint_node.html#ae0f88c6c13865d2ca50d25539b6c0653":[6,0,0,167,6],
 "class_acts_1_1_geometry_identifier_blueprint_node.html#ae0f88c6c13865d2ca50d25539b6c0653":[8,0,0,173,6],
-"class_acts_1_1_geometry_identifier_blueprint_node.html#af61fbe669f4dccb8962c33a1e56c9022":[6,0,0,167,3],
-"class_acts_1_1_geometry_identifier_blueprint_node.html#af61fbe669f4dccb8962c33a1e56c9022":[8,0,0,173,3],
-"class_acts_1_1_geometry_identifier_blueprint_node.html#afff8482d9d49aeee1ea74074b79bde68":[6,0,0,167,10]
+"class_acts_1_1_geometry_identifier_blueprint_node.html#af61fbe669f4dccb8962c33a1e56c9022":[6,0,0,167,3]
 };
