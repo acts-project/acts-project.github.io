@@ -212,7 +212,7 @@ The algorithm on a surface</h2>
 <div class="line">    <span class="keywordflow">continue</span>;</div>
 <div class="line">  }</div>
 <div class="line"> </div>
-<div class="line">  weights.at(tip) *= factor;</div>
+<div class="line">  weights.at(tip) *= factor;  <span class="comment">// MARK: fpeMask(FLTUND, 1, #6712)</span></div>
 <div class="line">}</div>
 </div><!-- fragment --></li>
 <li>Apply the <b>Bethe–Heitler</b> convolution of <a class="el" href="#gsf-bethe-heitler">Bethe–Heitler energy loss as a mixture</a> to every component, expanding the mixture.</li>
@@ -319,7 +319,7 @@ Multi-component transport</h2>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="gsf-passes"></a>
 Forward/backward passes and output</h2>
 <p><a class="el" href="struct_acts_1_1_gaussian_sum_fitter.html">Acts::GaussianSumFitter</a> is constructed from a propagator, a shared Bethe–Heitler approximation and a logger, and exposes two <span class="tt">fit</span> overloads: one for the standard <a class="el" href="class_acts_1_1_navigator.html">Acts::Navigator</a>, and one taking an explicit surface sequence for use with the <a class="el" href="class_acts_1_1_direct_navigator.html">Acts::DirectNavigator</a> — the latter is the re-fitting entry point used in the electron workflow above.</p>
-<p>A fit runs a forward pass from the start parameters, then a backward pass that starts from the last measurement with its covariance inflated by <span class="tt">reverseFilteringCovarianceScaling</span> (default 100) and targets the reference surface. Measurement surfaces that were seen going forward but not on the way back are flagged as outliers. The multi-component state is merged (<a class="el" href="#gsf-merging">Mixture merging</a>) into the single set of parameters that downstream algorithms expect; the full final mixture can optionally be attached to the track.</p>
+<p>A fit runs a forward pass from the start parameters, then a backward pass that starts from the last measurement with its covariance inflated by <span class="tt">reverseFilteringCovarianceScaling</span> (default 100), filters that measurement again, and targets the reference surface. Measurement surfaces that were seen going forward but not on the way back are flagged as outliers. The multi-component state is merged (<a class="el" href="#gsf-merging">Mixture merging</a>) into the single set of parameters that downstream algorithms expect; the full final mixture can optionally be attached to the track.</p>
 <dl class="section note"><dt>Note</dt><dd>The current implementation stores only the <b>means</b> of the per-surface states in the <a class="el" href="class_acts_1_1_multi_trajectory.html">Acts::MultiTrajectory</a>, so it performs <b>no</b> dedicated component smoothing of the kind originally described for the GSF — the backward pass plays the role of the smoother.</dd></dl>
 <h2 class="doxsection"><a class="anchor" id="gsf-configuration"></a>
 Configuration and tuning</h2>

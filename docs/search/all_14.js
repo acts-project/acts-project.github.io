@@ -12,7 +12,7 @@ var searchData=
   ['kalmanfittererror_9',['KalmanFitterError',['../group__errors.html#gac3f65a46059b0f9516370f5bdcb9bddd',1,'Acts']]],
   ['kalmanfitterextensions_10',['KalmanFitterExtensions',['../struct_acts_1_1_kalman_fitter_extensions.html',1,'Acts::KalmanFitterExtensions&lt; traj_t &gt;'],['../struct_acts_1_1_kalman_fitter_extensions.html#a9e35b7e9c4e6a43611916de2dc4d289e',1,'Acts::KalmanFitterExtensions::KalmanFitterExtensions()']]],
   ['kalmanfitterextensions_3c_20trackstatecontainerbackend_20_3e_11',['KalmanFitterExtensions&lt; TrackStateContainerBackend &gt;',['../struct_acts_1_1_kalman_fitter_extensions.html',1,'Acts']]],
-  ['kalmanfitteroptions_12',['KalmanFitterOptions',['../struct_acts_1_1_kalman_fitter_options.html',1,'Acts::KalmanFitterOptions&lt; traj_t &gt;'],['../struct_acts_1_1_kalman_fitter_options.html#a698fb837d25303ee3ef4d3fbf41328ce',1,'Acts::KalmanFitterOptions::KalmanFitterOptions()']]],
+  ['kalmanfitteroptions_12',['KalmanFitterOptions',['../struct_acts_1_1_kalman_fitter_options.html',1,'Acts::KalmanFitterOptions&lt; traj_t &gt;'],['../struct_acts_1_1_kalman_fitter_options.html#acab2f53d1bdd01418c8e7870b2f5c3c8',1,'Acts::KalmanFitterOptions::KalmanFitterOptions()']]],
   ['kalmanfitterresult_13',['KalmanFitterResult',['../struct_acts_1_1_kalman_fitter_result.html',1,'Acts']]],
   ['kaon_14',['kaon',['../class_acts_1_1_particle_hypothesis.html#a1da4c1eabacf0fee85fa20963e0735d6',1,'Acts::ParticleHypothesis']]],
   ['kavogadro_15',['kAvogadro',['../namespace_acts_1_1_physical_constants.html#a12b5502912ba5d0b3dd7d3825f8784db',1,'Acts::PhysicalConstants']]],
