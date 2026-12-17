@@ -1,0 +1,22 @@
+<map id="Acts::IterativeVertexFinder::Config" name="Acts::IterativeVertexFinder::Config">
+<area shape="rect" id="Node000001" title="Configuration struct." alt="" coords="1126,211,1320,255"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="676,5,844,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="859,28,918,35,981,47,1044,66,1103,95,1138,120,1168,151,1211,211,1206,209,1164,155,1134,124,1101,99,1042,71,979,52,917,40,860,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="28,70,184,98"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="178,64,230,54,351,41,473,33,678,27,673,30,473,38,352,46,231,60,181,68"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="680,75,841,119"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="199,83,680,93,678,98,200,88"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="650,144,871,189"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="142,103,185,125,231,142,341,162,453,172,558,175,652,174,647,176,558,180,452,178,340,168,230,147,183,130,143,108"/>
+<area shape="rect" id="Node000004" href="$class_acts_1_1_delegate.html" title=" " alt="" coords="571,213,950,325"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="965,250,1128,240,1123,241,966,256"/>
+<area shape="rect" id="Node000005" href="$class_acts_1_1_delegate.html" title=" " alt="" coords="5,347,207,391"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="222,357,376,341,546,316,573,314,568,315,547,322,377,346,223,362"/>
+<area shape="rect" id="Node000008" href="$class_acts_1_1_delegate.html" title=" " alt="" coords="642,349,878,394"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="183,394,231,404,319,415,388,417,546,404,640,395,645,394,547,410,388,422,319,420,230,410,183,399"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="856,104,976,125,1040,141,1103,161,1150,183,1192,211,1187,210,1147,188,1101,166,1039,146,975,130,857,109"/>
+<area shape="rect" id="Node000007" href="$class_acts_1_1_impact_point_estimator.html" title="Estimator for impact point calculations A description of the underlying mathematics can be found here..." alt="" coords="661,418,860,446"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="875,424,930,417,988,404,1047,384,1101,357,1132,333,1161,306,1204,257,1209,254,1165,309,1136,337,1103,362,1049,389,990,409,931,422,875,430"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="893,348,949,334,1026,310,1101,280,1165,257,1170,255,1103,284,1028,315,951,340,894,353"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="887,179,1102,209,1128,215,1123,216,1102,214,887,184"/>
+</map>

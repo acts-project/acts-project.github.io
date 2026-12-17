@@ -1,0 +1,5 @@
+<map id="detray::detail::type_list_to_tuple&lt; tuple_t, type_list_t &gt;" name="detray::detail::type_list_to_tuple&lt; tuple_t, type_list_t &gt;">
+<area shape="rect" id="Node000001" title="Convert a type list into the supplied tuple template." alt="" coords="5,5,162,67"/>
+<area shape="rect" id="Node000002" href="$structdetray_1_1detail_1_1type__list__to__tuple_3_01tuple__t_00_01detray_1_1types_1_1list_3_01_args_8_8_8_01_4_01_4.html" title="Instantiate the tuple template with the list&#39;s element types in order." alt="" coords="5,162,162,241"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,81,86,162,81,162,82,84"/>
+</map>

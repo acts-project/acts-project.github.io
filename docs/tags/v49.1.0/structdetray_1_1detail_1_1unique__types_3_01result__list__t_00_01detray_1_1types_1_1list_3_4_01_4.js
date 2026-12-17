@@ -1,0 +1,4 @@
+var structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4 =
+[
+    [ "type", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4.html#a3b8cef680ed9849e9b3ae15ce8f60b0e", null ]
+];

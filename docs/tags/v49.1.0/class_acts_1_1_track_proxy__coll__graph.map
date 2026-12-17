@@ -1,0 +1,5 @@
+<map id="Acts::TrackProxy&lt; track_container_t, trajectory_t, holder_t, read_only &gt;" name="Acts::TrackProxy&lt; track_container_t, trajectory_t, holder_t, read_only &gt;">
+<area shape="rect" id="Node000001" title="Proxy class representing a single track." alt="" coords="8,81,190,143"/>
+<area shape="rect" id="Node000002" href="$class_acts_1_1_track_proxy_common.html" title="Shared accessors for concrete and type&#45;erased track proxies." alt="" coords="5,5,193,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,47,102,81,96,80,97,51"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="detray::detail::unique_type&lt; tuple_t &gt;" name="detray::detail::unique_type&lt; tuple_t &gt;">
+<area shape="rect" id="Node000001" title="Remove repeated tuple types while retaining their first occurrence." alt="" coords="27,5,187,50"/>
+<area shape="rect" id="Node000002" href="$structdetray_1_1detail_1_1unique__type_3_01tuple__t_3_01_args_8_8_8_01_4_01_4.html" title="Preserve the original tuple template when collecting unique types." alt="" coords="5,123,209,168"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,64,110,123,104,122,105,68"/>
+</map>

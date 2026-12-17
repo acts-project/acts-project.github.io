@@ -1,0 +1,25 @@
+<map id="Acts::TrackProxyCommon" name="Acts::TrackProxyCommon">
+<area shape="rect" id="Node000001" title="Shared accessors for concrete and type&#45;erased track proxies." alt="" coords="5,219,193,247"/>
+<area shape="rect" id="Node000002" href="$class_acts_1_1_any_track_proxy.html" title=" " alt="" coords="653,12,806,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,204,133,170,162,130,198,91,241,60,292,36,346,20,402,10,458,4,564,6,655,18,650,20,564,11,458,10,402,15,347,25,294,41,243,65,202,95,166,134,138,173,117,206"/>
+<area shape="rect" id="Node000003" href="$class_acts_1_1_any_track_proxy.html" title=" " alt="" coords="653,113,806,158"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="180,213,216,206,455,169,655,143,650,146,455,174,217,212,183,218"/>
+<area shape="rect" id="Node000004" href="$class_acts_1_1_track_proxy.html" title=" " alt="" coords="641,333,818,394"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,234,452,245,558,254,618,265,632,275,643,287,694,332,689,332,639,291,628,279,616,270,557,260,452,251,209,239"/>
+<area shape="rect" id="Node000005" href="$class_acts_1_1_track_proxy.html" title=" " alt="" coords="641,215,818,277"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="207,225,399,221,509,222,618,228,644,232,639,233,617,233,508,228,399,226,209,230"/>
+<area shape="rect" id="Node000006" href="$class_acts_1_1_track_proxy.html" title=" " alt="" coords="641,611,818,673"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="102,260,112,335,134,431,152,482,176,531,206,576,244,613,288,643,338,663,390,675,444,681,498,681,549,677,638,665,644,665,550,683,498,686,444,686,389,680,336,668,286,647,240,618,202,579,171,533,147,484,129,433,107,336,101,265"/>
+<area shape="rect" id="Node000007" href="$class_acts_1_1_track_proxy.html" title=" " alt="" coords="641,495,818,557"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="113,258,159,338,191,389,230,443,276,496,328,545,385,587,448,618,494,633,532,638,570,633,616,619,629,610,639,598,688,558,693,556,643,601,632,614,619,623,571,639,532,644,493,639,446,623,382,592,324,549,272,499,226,446,187,392,154,341,113,263"/>
+<area shape="rect" id="Node000008" href="$class_acts_1_1_any_track_proxy.html" title="Type&#45;erased track object This class provides a type&#45;erased interface to track proxies without requiri..." alt="" coords="256,75,409,119"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="123,207,165,171,215,136,258,118,255,122,218,141,168,175,127,210"/>
+<area shape="rect" id="Node000009" href="$class_acts_1_1_track_proxy.html" title="Proxy class representing a single track." alt="" coords="242,365,423,426"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="134,253,289,363,285,366,133,259"/>
+<area shape="poly" id="edge8_Node000008_Node000002" title=" " alt="" coords="424,82,617,53,655,48,650,50,618,58,426,87"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="423,106,448,109,655,128,650,131,447,114,425,111"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="438,399,526,398,617,391,643,389,638,390,618,396,526,404,439,404"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="416,356,446,344,643,274,639,277,448,349,419,361"/>
+<area shape="poly" id="edge13_Node000009_Node000006" title=" " alt="" coords="348,439,365,478,386,519,414,559,449,591,494,615,544,631,594,640,644,646,638,646,593,645,542,636,492,620,446,595,410,562,381,522,360,480,346,444"/>
+<area shape="poly" id="edge14_Node000009_Node000007" title=" " alt="" coords="381,434,414,456,448,475,496,492,547,504,644,521,639,522,546,509,495,497,446,480,411,461,380,439"/>
+</map>

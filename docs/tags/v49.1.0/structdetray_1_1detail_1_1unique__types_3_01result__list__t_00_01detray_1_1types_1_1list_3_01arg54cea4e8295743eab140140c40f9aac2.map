@@ -1,0 +1,5 @@
+<map id="detray::detail::unique_types&lt; result_list_t, detray::types::list&lt; arg_t, input_args... &gt; &gt;" name="detray::detail::unique_types&lt; result_list_t, detray::types::list&lt; arg_t, input_args... &gt; &gt;">
+<area shape="rect" id="Node000001" title="Append a previously unseen type and continue with the remaining inputs." alt="" coords="5,185,180,263"/>
+<area shape="rect" id="Node000002" href="$structdetray_1_1detail_1_1unique__types.html" title="Collect the first occurrence of each input type in order." alt="" coords="13,5,172,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,81,95,185,90,184,90,85"/>
+</map>

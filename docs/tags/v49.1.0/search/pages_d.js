@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['ecamelcase_0',['N.6: Enum values use eCamelCase',['../codeguide.html#autotoc_md147',1,'']]],
+  ['edit_20the_20config_1',['1c. Edit the config',['../material_mapping_howto.html#autotoc_md189',1,'']]],
+  ['editable_20config_2',['1b. Reduce it to an editable config',['../material_mapping_howto.html#autotoc_md188',1,'']]],
+  ['edm_20backends_3',['Track EDM backends',['../group__eventdata__tracks.html#edm_track_backends',1,'']]],
+  ['effects_4',['Material effects',['../tracking.html#material-eff',1,'']]],
+  ['energy_20loss_5',['Energy loss',['../group__kf__material__effects.html#kf-material-eloss',1,'']]],
+  ['energy_20loss_20as_20a_20mixture_6',['Bethe–Heitler energy loss as a mixture',['../group__gsf.html#gsf-bethe-heitler',1,'']]],
+  ['enum_20pattern_7',['Error Enum Pattern',['../group__errors.html#autotoc_md26',1,'']]],
+  ['enum_20values_20to_20access_20vector_20matrix_20components_8',['A.indices: Always use enum values to access vector/matrix components',['../codeguide.html#autotoc_md140',1,'']]],
+  ['enum_20values_20use_20ecamelcase_9',['N.6: Enum values use eCamelCase',['../codeguide.html#autotoc_md147',1,'']]],
+  ['equations_20of_20motion_10',['The equations of motion',['../group__sympy__codegen.html#autotoc_md87',1,'']]],
+  ['error_20enum_20pattern_11',['Error Enum Pattern',['../group__errors.html#autotoc_md26',1,'']]],
+  ['error_20handling_12',['Error handling',['../group__geometry__module__loading.html#autotoc_md15',1,'']]],
+  ['error_20handling_20in_20acts_13',['Error Handling in ACTS',['../group__errors.html#autotoc_md24',1,'']]],
+  ['event_20data_20input_20and_20output_14',['Event data input and output',['../group__python__data__io.html#autotoc_md71',1,'']]],
+  ['event_20data_20model_15',['High-level Track Event Data Model',['../group__eventdata__tracks.html#edm_Tracks',1,'']]],
+  ['event_20files_16',['HepMC3 event files',['../group__python__data__io.html#autotoc_md73',1,'']]],
+  ['example_17',['Example',['../class_acts_fatras_1_1_barcode.html#autotoc_md223',1,'']]],
+  ['example_20and_20the_20tests_20that_20guard_20this_18',['Worked example, and the tests that guard this',['../material_mapping_howto.html#autotoc_md202',1,'']]],
+  ['existing_20plugins_20for_203d_20geometry_20libraries_19',['Existing plugins for 3D geometry libraries',['../group__legacy__geometry__building.html#autotoc_md2',1,'']]],
+  ['expressions_20to_20c_20',['From expressions to C++',['../codegen_sympy_jac.html#autotoc_md102',1,'']]],
+  ['extra_20context_21',['Plain module (no extra context)',['../group__geometry__module__loading.html#autotoc_md9',1,'']]],
+  ['extraction_22',['Seed extraction',['../group__gbts.html#gbts-extraction',1,'']]]
+];
