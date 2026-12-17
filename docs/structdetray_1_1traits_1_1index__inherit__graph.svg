@@ -67,7 +67,7 @@ var sectionId = 'dynsection-0';
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__with__g393d212020fa38440c616b1533f4a9df.html" target="_top" xlink:title="Matrix index type for transport Jacobians that include gradients.">
+<g id="a_Node000002"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="516.88,-446.62 344.88,-446.62 344.88,-387.62 516.88,-387.62 516.88,-446.62"/>
 <text xml:space="preserve" text-anchor="start" x="352.88" y="-433.12" font-family="Helvetica,sans-Serif" font-size="10.00">detray::traits::index</text>
 <text xml:space="preserve" text-anchor="start" x="352.88" y="-420.38" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; ::detray::detail::transport</text>
@@ -92,7 +92,7 @@ var sectionId = 'dynsection-0';
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__without5776e3e0873b6c86f8172cdac75b9c35.html" target="_top" xlink:title="Matrix index type for transport Jacobians without gradients.">
+<g id="a_Node000003"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="524.75,-354.62 337,-354.62 337,-295.62 524.75,-295.62 524.75,-354.62"/>
 <text xml:space="preserve" text-anchor="start" x="345" y="-341.12" font-family="Helvetica,sans-Serif" font-size="10.00">detray::traits::index</text>
 <text xml:space="preserve" text-anchor="start" x="345" y="-328.38" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; ::detray::detail::transport</text>

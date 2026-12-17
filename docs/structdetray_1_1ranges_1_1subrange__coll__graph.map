@@ -1,6 +1,6 @@
 <map id="detray::ranges::subrange&lt; range_t, index_range_t &gt;" name="detray::ranges::subrange&lt; range_t, index_range_t &gt;">
 <area shape="rect" id="Node000001" title="interface type to construct a subrange_view with CTAD" alt="" coords="8,427,209,472"/>
-<area shape="rect" id="Node000002" href="$classdetray_1_1ranges_1_1detail_1_1subrange__view.html" title="Implements a subrange by providing start and end iterators on another range." alt="" coords="5,333,212,378"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,333,212,378"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,392,111,428,106,426,107,396"/>
 <area shape="rect" id="Node000003" href="$classdetray_1_1ranges_1_1view__interface.html" title=" " alt="" coords="28,222,189,284"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,297,111,334,106,332,107,302"/>

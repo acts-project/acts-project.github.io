@@ -55,7 +55,6 @@ var annotated_dup =
         [ "GbtsLayerDescription", "struct_acts_1_1_experimental_1_1_gbts_layer_description.html", "struct_acts_1_1_experimental_1_1_gbts_layer_description" ],
         [ "GbtsLayerInfo", "struct_acts_1_1_experimental_1_1_gbts_layer_info.html", "struct_acts_1_1_experimental_1_1_gbts_layer_info" ],
         [ "GbtsNodeStorage", "class_acts_1_1_experimental_1_1_gbts_node_storage.html", "class_acts_1_1_experimental_1_1_gbts_node_storage" ],
-        [ "GbtsRoiDescriptor", "class_acts_1_1_experimental_1_1_gbts_roi_descriptor.html", "class_acts_1_1_experimental_1_1_gbts_roi_descriptor" ],
         [ "GbtsSeedFit", "struct_acts_1_1_experimental_1_1_gbts_seed_fit.html", "struct_acts_1_1_experimental_1_1_gbts_seed_fit" ],
         [ "GbtsTauBounds", "struct_acts_1_1_experimental_1_1_gbts_tau_bounds.html", "struct_acts_1_1_experimental_1_1_gbts_tau_bounds" ],
         [ "GbtsTrackingFilter", "class_acts_1_1_experimental_1_1_gbts_tracking_filter.html", "class_acts_1_1_experimental_1_1_gbts_tracking_filter" ],
@@ -837,10 +836,6 @@ var annotated_dup =
             [ "element_getter", "structdetray_1_1algebra_1_1array_1_1storage_1_1element__getter.html", "structdetray_1_1algebra_1_1array_1_1storage_1_1element__getter" ]
           ] ]
         ] ],
-        [ "detail", null, [
-          [ "is_storage_vector", "structdetray_1_1algebra_1_1detail_1_1is__storage__vector.html", null ],
-          [ "is_storage_vector&lt; algebra::storage::vector&lt; N, scalar_t, array_t &gt; &gt;", "structdetray_1_1algebra_1_1detail_1_1is__storage__vector_3_01algebra_1_1storage_1_1vector_3_01_n027cad9010c0ab5572d1cf93e6954355.html", null ]
-        ] ],
         [ "eigen", null, [
           [ "math", null, [
             [ "transform3", "structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3.html", "structdetray_1_1algebra_1_1eigen_1_1math_1_1transform3" ]
@@ -912,10 +907,6 @@ var annotated_dup =
         ] ]
       ] ],
       [ "axis", null, [
-        [ "detail", null, [
-          [ "multi_axis_assembler", "structdetray_1_1axis_1_1detail_1_1multi__axis__assembler.html", null ],
-          [ "multi_axis_assembler&lt; is_owning, containers, local_frame, types::list&lt; axis_bounds... &gt;, types::list&lt; binning_ts... &gt; &gt;", "structdetray_1_1axis_1_1detail_1_1multi__axis__assembler_3_01is__owning_00_01containers_00_01loc52a4f96b81461d24643e211f69a32574.html", "structdetray_1_1axis_1_1detail_1_1multi__axis__assembler_3_01is__owning_00_01containers_00_01loc52a4f96b81461d24643e211f69a32574" ]
-        ] ],
         [ "multi_axis", "classdetray_1_1axis_1_1multi__axis.html", "classdetray_1_1axis_1_1multi__axis" ],
         [ "multi_bin", "structdetray_1_1axis_1_1multi__bin.html", "structdetray_1_1axis_1_1multi__bin" ],
         [ "multi_bin_range", "structdetray_1_1axis_1_1multi__bin__range.html", "structdetray_1_1axis_1_1multi__bin__range" ],
@@ -925,55 +916,6 @@ var annotated_dup =
         [ "dynamic_array", "classdetray_1_1bins_1_1dynamic__array.html", "classdetray_1_1bins_1_1dynamic__array" ],
         [ "single", "classdetray_1_1bins_1_1single.html", "classdetray_1_1bins_1_1single" ],
         [ "static_array", "classdetray_1_1bins_1_1static__array.html", "classdetray_1_1bins_1_1static__array" ]
-      ] ],
-      [ "detail", null, [
-        [ "add_sf_material_map", "structdetray_1_1detail_1_1add__sf__material__map.html", "structdetray_1_1detail_1_1add__sf__material__map" ],
-        [ "bit_encoder", "classdetray_1_1detail_1_1bit__encoder.html", "classdetray_1_1detail_1_1bit__encoder" ],
-        [ "detector", "classdetray_1_1detail_1_1detector.html", "classdetray_1_1detail_1_1detector" ],
-        [ "extent2D", "structdetray_1_1detail_1_1extent2_d.html", "structdetray_1_1detail_1_1extent2_d" ],
-        [ "first_idx", "structdetray_1_1detail_1_1first__idx.html", "structdetray_1_1detail_1_1first__idx" ],
-        [ "first_type", "structdetray_1_1detail_1_1first__type.html", "structdetray_1_1detail_1_1first__type" ],
-        [ "get_type_pos", "structdetray_1_1detail_1_1get__type__pos.html", "structdetray_1_1detail_1_1get__type__pos" ],
-        [ "get_value_type", "structdetray_1_1detail_1_1get__value__type.html", "structdetray_1_1detail_1_1get__value__type" ],
-        [ "get_value_type&lt; container_t &gt;", "structdetray_1_1detail_1_1get__value__type_3_01container__t_01_4.html", "structdetray_1_1detail_1_1get__value__type_3_01container__t_01_4" ],
-        [ "get_value_type&lt; T * &gt;", "structdetray_1_1detail_1_1get__value__type_3_01_t_01_5_01_4.html", "structdetray_1_1detail_1_1get__value__type_3_01_t_01_5_01_4" ],
-        [ "has_reserve", "structdetray_1_1detail_1_1has__reserve.html", "structdetray_1_1detail_1_1has__reserve" ],
-        [ "has_type", "structdetray_1_1detail_1_1has__type.html", null ],
-        [ "has_type&lt; T, detray::dtuple&lt; T, Ts... &gt; &gt;", "structdetray_1_1detail_1_1has__type_3_01_t_00_01detray_1_1dtuple_3_01_t_00_01_ts_8_8_8_01_4_01_4.html", null ],
-        [ "has_type&lt; T, detray::dtuple&lt; U, Ts... &gt; &gt;", "structdetray_1_1detail_1_1has__type_3_01_t_00_01detray_1_1dtuple_3_01_u_00_01_ts_8_8_8_01_4_01_4.html", null ],
-        [ "has_type&lt; T, detray::dtuple&lt;&gt; &gt;", "structdetray_1_1detail_1_1has__type_3_01_t_00_01detray_1_1dtuple_3_4_01_4.html", null ],
-        [ "helix", "classdetray_1_1detail_1_1helix.html", "classdetray_1_1detail_1_1helix" ],
-        [ "is_permutation", "structdetray_1_1detail_1_1is__permutation.html", null ],
-        [ "is_permutation&lt; detray::dtuple&lt; Args1... &gt;, detray::dtuple&lt; Args2... &gt; &gt;", "structdetray_1_1detail_1_1is__permutation_3_01detray_1_1dtuple_3_01_args1_8_8_8_01_4_00_01detray38333a8cbf7bb66120bf99d406e36e64.html", "structdetray_1_1detail_1_1is__permutation_3_01detray_1_1dtuple_3_01_args1_8_8_8_01_4_00_01detray38333a8cbf7bb66120bf99d406e36e64" ],
-        [ "is_permutation&lt; detray::dtuple&lt;&gt;, detray::dtuple&lt;&gt; &gt;", "structdetray_1_1detail_1_1is__permutation_3_01detray_1_1dtuple_3_4_00_01detray_1_1dtuple_3_4_01_4.html", null ],
-        [ "mask_index_update", "structdetray_1_1detail_1_1mask__index__update.html", "structdetray_1_1detail_1_1mask__index__update" ],
-        [ "material_checker", "structdetray_1_1detail_1_1material__checker.html", "structdetray_1_1detail_1_1material__checker" ],
-        [ "quadratic_equation", "classdetray_1_1detail_1_1quadratic__equation.html", null ],
-        [ "quadratic_equation&lt; scalar_t &gt;", "classdetray_1_1detail_1_1quadratic__equation_3_01scalar__t_01_4.html", "classdetray_1_1detail_1_1quadratic__equation_3_01scalar__t_01_4" ],
-        [ "random_numbers", "structdetray_1_1detail_1_1random__numbers.html", "structdetray_1_1detail_1_1random__numbers" ],
-        [ "ray", "classdetray_1_1detail_1_1ray.html", "classdetray_1_1detail_1_1ray" ],
-        [ "surface_checker", "structdetray_1_1detail_1_1surface__checker.html", "structdetray_1_1detail_1_1surface__checker" ],
-        [ "tuple_all", "structdetray_1_1detail_1_1tuple__all.html", null ],
-        [ "tuple_all&lt; trait, detray::dtuple&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1tuple__all_3_01trait_00_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__all_3_01trait_00_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4" ],
-        [ "tuple_any", "structdetray_1_1detail_1_1tuple__any.html", null ],
-        [ "tuple_any&lt; trait, detray::dtuple&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1tuple__any_3_01trait_00_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__any_3_01trait_00_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4" ],
-        [ "tuple_cat_type", "structdetray_1_1detail_1_1tuple__cat__type.html", null ],
-        [ "tuple_cat_type&lt; detray::dtuple&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1tuple__cat__type_3_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__cat__type_3_01detray_1_1dtuple_3_01_args_8_8_8_01_4_01_4" ],
-        [ "tuple_cat_type&lt; detray::dtuple&lt; Args1... &gt;, detray::dtuple&lt; Args2... &gt;, tuple_ts... &gt;", "structdetray_1_1detail_1_1tuple__cat__type_3_01detray_1_1dtuple_3_01_args1_8_8_8_01_4_00_01detrac524e7a5d90224302591146964a59080.html", "structdetray_1_1detail_1_1tuple__cat__type_3_01detray_1_1dtuple_3_01_args1_8_8_8_01_4_00_01detrac524e7a5d90224302591146964a59080" ],
-        [ "tuple_element", "structdetray_1_1detail_1_1tuple__element.html", null ],
-        [ "tuple_element&lt; N, detray::dtuple&lt; value_types... &gt; &gt;", "structdetray_1_1detail_1_1tuple__element_3_01_n_00_01detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__element_3_01_n_00_01detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4" ],
-        [ "tuple_size", "structdetray_1_1detail_1_1tuple__size.html", null ],
-        [ "tuple_size&lt;::detray::dtuple&lt; value_types... &gt; &gt;", "structdetray_1_1detail_1_1tuple__size_3_1_1detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__size_3_1_1detray_1_1dtuple_3_01value__types_8_8_8_01_4_01_4" ],
-        [ "tuple_to_type_list", "structdetray_1_1detail_1_1tuple__to__type__list.html", null ],
-        [ "tuple_to_type_list&lt; tuple_t&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1tuple__to__type__list_3_01tuple__t_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1tuple__to__type__list_3_01tuple__t_3_01_args_8_8_8_01_4_01_4" ],
-        [ "type_list_to_tuple", "structdetray_1_1detail_1_1type__list__to__tuple.html", null ],
-        [ "type_list_to_tuple&lt; tuple_t, detray::types::list&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1type__list__to__tuple_3_01tuple__t_00_01detray_1_1types_1_1list_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1type__list__to__tuple_3_01tuple__t_00_01detray_1_1types_1_1list_3_01_args_8_8_8_01_4_01_4" ],
-        [ "unique_type", "structdetray_1_1detail_1_1unique__type.html", null ],
-        [ "unique_type&lt; tuple_t&lt; Args... &gt; &gt;", "structdetray_1_1detail_1_1unique__type_3_01tuple__t_3_01_args_8_8_8_01_4_01_4.html", "structdetray_1_1detail_1_1unique__type_3_01tuple__t_3_01_args_8_8_8_01_4_01_4" ],
-        [ "unique_types", "structdetray_1_1detail_1_1unique__types.html", null ],
-        [ "unique_types&lt; result_list_t, detray::types::list&lt; arg_t, input_args... &gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_01argee38e3ab3c65db364468a3d734c9d18d.html", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_01argee38e3ab3c65db364468a3d734c9d18d" ],
-        [ "unique_types&lt; result_list_t, detray::types::list&lt;&gt; &gt;", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4.html", "structdetray_1_1detail_1_1unique__types_3_01result__list__t_00_01detray_1_1types_1_1list_3_4_01_4" ],
-        [ "unwrap_refwrapper", "structdetray_1_1detail_1_1unwrap__refwrapper.html", "structdetray_1_1detail_1_1unwrap__refwrapper" ]
       ] ],
       [ "geometry", null, [
         [ "identifier", "classdetray_1_1geometry_1_1identifier.html", "classdetray_1_1geometry_1_1identifier" ],
@@ -987,9 +929,6 @@ var annotated_dup =
           [ "bound_track_parameters", "structdetray_1_1io_1_1csv_1_1bound__track__parameters.html", "structdetray_1_1io_1_1csv_1_1bound__track__parameters" ],
           [ "free_track_parameters", "structdetray_1_1io_1_1csv_1_1free__track__parameters.html", "structdetray_1_1io_1_1csv_1_1free__track__parameters" ],
           [ "intersection2D", "structdetray_1_1io_1_1csv_1_1intersection2_d.html", "structdetray_1_1io_1_1csv_1_1intersection2_d" ]
-        ] ],
-        [ "detail", null, [
-          [ "write_switch", "structdetray_1_1io_1_1detail_1_1write__switch.html", "structdetray_1_1io_1_1detail_1_1write__switch" ]
         ] ],
         [ "axis_payload", "structdetray_1_1io_1_1axis__payload.html", "structdetray_1_1io_1_1axis__payload" ],
         [ "common_header_payload", "structdetray_1_1io_1_1common__header__payload.html", "structdetray_1_1io_1_1common__header__payload" ],
@@ -1056,12 +995,6 @@ var annotated_dup =
         [ "config", "structdetray_1_1propagation_1_1config.html", "structdetray_1_1propagation_1_1config" ]
       ] ],
       [ "ranges", null, [
-        [ "detail", null, [
-          [ "cartesian_product_iterator", "structdetray_1_1ranges_1_1detail_1_1cartesian__product__iterator.html", "structdetray_1_1ranges_1_1detail_1_1cartesian__product__iterator" ],
-          [ "join_iterator", "structdetray_1_1ranges_1_1detail_1_1join__iterator.html", "structdetray_1_1ranges_1_1detail_1_1join__iterator" ],
-          [ "static_join_iterator", "structdetray_1_1ranges_1_1detail_1_1static__join__iterator.html", "structdetray_1_1ranges_1_1detail_1_1static__join__iterator" ],
-          [ "subrange_view", "classdetray_1_1ranges_1_1detail_1_1subrange__view.html", "classdetray_1_1ranges_1_1detail_1_1subrange__view" ]
-        ] ],
         [ "views", null, [
           [ "cartesian_product", "structdetray_1_1ranges_1_1views_1_1cartesian__product.html", "structdetray_1_1ranges_1_1views_1_1cartesian__product" ],
           [ "enumerate", "structdetray_1_1ranges_1_1views_1_1enumerate.html", "structdetray_1_1ranges_1_1views_1_1enumerate" ],
@@ -1093,10 +1026,6 @@ var annotated_dup =
       ] ],
       [ "svgtools", null, [
         [ "conversion", null, [
-          [ "detail", null, [
-            [ "bin_association_getter", "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1bin__association__getter.html", "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1bin__association__getter" ],
-            [ "type_and_edge_getter", "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1type__and__edge__getter.html", "structdetray_1_1svgtools_1_1conversion_1_1detail_1_1type__and__edge__getter" ]
-          ] ],
           [ "material_converter", "structdetray_1_1svgtools_1_1conversion_1_1material__converter.html", "structdetray_1_1svgtools_1_1conversion_1_1material__converter" ],
           [ "surface_converter", "structdetray_1_1svgtools_1_1conversion_1_1surface__converter.html", "structdetray_1_1svgtools_1_1conversion_1_1surface__converter" ]
         ] ],
@@ -1141,8 +1070,6 @@ var annotated_dup =
         [ "block_getter", "structdetray_1_1traits_1_1block__getter.html", null ],
         [ "block_getter&lt; Eigen::MatrixBase&lt; derived_t &gt; &gt;", "structdetray_1_1traits_1_1block__getter_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html", "structdetray_1_1traits_1_1block__getter_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4" ],
         [ "dimensions", "structdetray_1_1traits_1_1dimensions.html", "structdetray_1_1traits_1_1dimensions" ],
-        [ "dimensions&lt; ::detray::detail::transport_jacobian_matrix_with_gradient&lt; algebra_t &gt; &gt;", "structdetray_1_1traits_1_1dimensions_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__wi8654d0679de679bd6fe00100dfb629d0.html", "structdetray_1_1traits_1_1dimensions_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__wi8654d0679de679bd6fe00100dfb629d0" ],
-        [ "dimensions&lt; ::detray::detail::transport_jacobian_matrix_without_gradient&lt; algebra_t &gt; &gt;", "structdetray_1_1traits_1_1dimensions_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__wia041cfc26452957c631af3fe24724a97.html", "structdetray_1_1traits_1_1dimensions_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__wia041cfc26452957c631af3fe24724a97" ],
         [ "dimensions&lt; algebra::vc_aos::storage_type&lt; T, N &gt; &gt;", "structdetray_1_1traits_1_1dimensions_3_01algebra_1_1vc__aos_1_1storage__type_3_01_t_00_01_n_01_4_01_4.html", "structdetray_1_1traits_1_1dimensions_3_01algebra_1_1vc__aos_1_1storage__type_3_01_t_00_01_n_01_4_01_4" ],
         [ "dimensions&lt; algebra::vc_soa::storage_type&lt; T, N &gt; &gt;", "structdetray_1_1traits_1_1dimensions_3_01algebra_1_1vc__soa_1_1storage__type_3_01_t_00_01_n_01_4_01_4.html", "structdetray_1_1traits_1_1dimensions_3_01algebra_1_1vc__soa_1_1storage__type_3_01_t_00_01_n_01_4_01_4" ],
         [ "dimensions&lt; Eigen::Block&lt; Eigen::Matrix&lt; T, ROWS, COLS, OPT, ROWS, COLS &gt;, bROWS, bCOLS, false &gt; &gt;", "structdetray_1_1traits_1_1dimensions_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o1a600e9cfba2a6f029e4058f02cee5d9.html", "structdetray_1_1traits_1_1dimensions_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o1a600e9cfba2a6f029e4058f02cee5d9" ],
@@ -1156,8 +1083,6 @@ var annotated_dup =
         [ "get_algebra&lt; A &gt;", "structdetray_1_1traits_1_1get__algebra_3_01_a_01_4.html", "structdetray_1_1traits_1_1get__algebra_3_01_a_01_4" ],
         [ "get_algebra&lt; A&lt; V &gt;, W &gt;", "structdetray_1_1traits_1_1get__algebra_3_01_a_3_01_v_01_4_00_01_w_01_4.html", "structdetray_1_1traits_1_1get__algebra_3_01_a_3_01_v_01_4_00_01_w_01_4" ],
         [ "index", "structdetray_1_1traits_1_1index.html", null ],
-        [ "index&lt; ::detray::detail::transport_jacobian_matrix_with_gradient&lt; algebra_t &gt; &gt;", "structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__with__g393d212020fa38440c616b1533f4a9df.html", "structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__with__g393d212020fa38440c616b1533f4a9df" ],
-        [ "index&lt; ::detray::detail::transport_jacobian_matrix_without_gradient&lt; algebra_t &gt; &gt;", "structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__without5776e3e0873b6c86f8172cdac75b9c35.html", "structdetray_1_1traits_1_1index_3_01_1_1detray_1_1detail_1_1transport__jacobian__matrix__without5776e3e0873b6c86f8172cdac75b9c35" ],
         [ "index&lt; algebra::vc_aos::storage_type&lt; T, N &gt; &gt;", "structdetray_1_1traits_1_1index_3_01algebra_1_1vc__aos_1_1storage__type_3_01_t_00_01_n_01_4_01_4.html", "structdetray_1_1traits_1_1index_3_01algebra_1_1vc__aos_1_1storage__type_3_01_t_00_01_n_01_4_01_4" ],
         [ "index&lt; Eigen::Block&lt; Eigen::Matrix&lt; T, ROWS, COLS, OPT, ROWS, COLS &gt;, bROWS, bCOLS, false &gt; &gt;", "structdetray_1_1traits_1_1index_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o_w_s_510373b27aa54ba888a8db335b026fd1.html", "structdetray_1_1traits_1_1index_3_01_eigen_1_1_block_3_01_eigen_1_1_matrix_3_01_t_00_01_r_o_w_s_510373b27aa54ba888a8db335b026fd1" ],
         [ "index&lt; Eigen::MatrixBase&lt; derived_t &gt; &gt;", "structdetray_1_1traits_1_1index_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html", "structdetray_1_1traits_1_1index_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4" ],
@@ -1179,10 +1104,6 @@ var annotated_dup =
         [ "vector&lt; Eigen::MatrixBase&lt; derived_t &gt; &gt;", "structdetray_1_1traits_1_1vector_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4.html", "structdetray_1_1traits_1_1vector_3_01_eigen_1_1_matrix_base_3_01derived__t_01_4_01_4" ]
       ] ],
       [ "types", null, [
-        [ "detail", "namespacedetray_1_1types_1_1detail.html", [
-          [ "is_type_list", "structdetray_1_1types_1_1detail_1_1is__type__list.html", null ],
-          [ "is_type_list&lt; types::list&lt; Ts... &gt; &gt;", "structdetray_1_1types_1_1detail_1_1is__type__list_3_01types_1_1list_3_01_ts_8_8_8_01_4_01_4.html", null ]
-        ] ],
         [ "cast_impl_id", "structdetray_1_1types_1_1cast__impl__id.html", null ],
         [ "cast_impl_id&lt; I, mapped_registry&lt; R, S &gt; &gt;", "structdetray_1_1types_1_1cast__impl__id_3_01_i_00_01mapped__registry_3_01_r_00_01_s_01_4_01_4.html", "structdetray_1_1types_1_1cast__impl__id_3_01_i_00_01mapped__registry_3_01_r_00_01_s_01_4_01_4" ],
         [ "cast_impl_id&lt; I, registry&lt; ID, Ts... &gt; &gt;", "structdetray_1_1types_1_1cast__impl__id_3_01_i_00_01registry_3_01_i_d_00_01_ts_8_8_8_01_4_01_4.html", "structdetray_1_1types_1_1cast__impl__id_3_01_i_00_01registry_3_01_i_d_00_01_ts_8_8_8_01_4_01_4" ],
@@ -1225,10 +1146,6 @@ var annotated_dup =
         [ "registry", "classdetray_1_1types_1_1registry.html", "classdetray_1_1types_1_1registry" ]
       ] ],
       [ "utils", null, [
-        [ "detail", null, [
-          [ "accelerator_printer", "structdetray_1_1utils_1_1detail_1_1accelerator__printer.html", "structdetray_1_1utils_1_1detail_1_1accelerator__printer" ],
-          [ "material_printer", "structdetray_1_1utils_1_1detail_1_1material__printer.html", "structdetray_1_1utils_1_1detail_1_1material__printer" ]
-        ] ],
         [ "string_view_concat2", "structdetray_1_1utils_1_1string__view__concat2.html", "structdetray_1_1utils_1_1string__view__concat2" ]
       ] ],
       [ "actor_chain", "classdetray_1_1actor__chain.html", "classdetray_1_1actor__chain" ],
@@ -1285,7 +1202,6 @@ var annotated_dup =
       [ "default_hash", "structdetray_1_1default__hash.html", "structdetray_1_1default__hash" ],
       [ "detector_builder", "classdetray_1_1detector__builder.html", "classdetray_1_1detector__builder" ],
       [ "detector_traits", "structdetray_1_1detector__traits.html", null ],
-      [ "detector_traits&lt; detail::detector&lt; metadata_t, container_t &gt; &gt;", "structdetray_1_1detector__traits_3_01detail_1_1detector_3_01metadata__t_00_01container__t_01_4_01_4.html", "structdetray_1_1detector__traits_3_01detail_1_1detector_3_01metadata__t_00_01container__t_01_4_01_4" ],
       [ "detector_traits&lt; metadata_t &gt;", "structdetray_1_1detector__traits_3_01metadata__t_01_4.html", "structdetray_1_1detector__traits_3_01metadata__t_01_4" ],
       [ "direct_navigator", "classdetray_1_1direct__navigator.html", "classdetray_1_1direct__navigator" ],
       [ "eigen", "structdetray_1_1eigen.html", "structdetray_1_1eigen" ],

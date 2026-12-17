@@ -139,15 +139,14 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a92d51ea74ee97150df513343b17921dd" id="r_a92d51ea74ee97150df513343b17921dd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92d51ea74ee97150df513343b17921dd">GbtsGraphBuilder</a> (const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html">Config</a> &amp;<a class="el" href="#af67c0d16d1dc8dcb09ba53a4e8a506c1">config</a>, std::shared_ptr&lt; const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_geometry.html">GbtsGeometry</a> &gt; geometry, std::unique_ptr&lt; const <a class="el" href="class_acts_1_1_logger.html">Acts::Logger</a> &gt; logger=<a class="el" href="namespace_acts.html#a9b4dee934b0b193d57604b19bc8cd527">Acts::getDefaultLogger</a>(&quot;GbtsGraphBuilder&quot;, <a class="el" href="group__logging.html#gga9b12dd924a4bd3aed921a33779ece95ba003d450a1d7eb775ce93a8374ca21260">Acts::Logging::Level::INFO</a>))</td></tr>
-<tr class="memitem:a6e30bac855d58263d98d464ac5fc7013" id="r_a6e30bac855d58263d98d464ac5fc7013"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph.html">GbtsGraph</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e30bac855d58263d98d464ac5fc7013">buildTheGraph</a> (const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_roi_descriptor.html">GbtsRoiDescriptor</a> &amp;roi, <a class="el" href="class_acts_1_1_experimental_1_1_gbts_node_storage.html">GbtsNodeStorage</a> &amp;nodeStorage, float bFieldInZ, detail::GbtsProfiler::Record *profile=nullptr) const</td></tr>
-<tr class="memdesc:a6e30bac855d58263d98d464ac5fc7013"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build doublet graph from nodes.  <br /></td></tr>
+<tr class="memitem:abf8a5316c52c070dd553a40c78c46027" id="r_abf8a5316c52c070dd553a40c78c46027"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph.html">GbtsGraph</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf8a5316c52c070dd553a40c78c46027">buildTheGraph</a> (<a class="el" href="class_acts_1_1_experimental_1_1_gbts_node_storage.html">GbtsNodeStorage</a> &amp;nodeStorage, float bFieldInZ, detail::GbtsProfiler::Record *profile=nullptr) const</td></tr>
+<tr class="memdesc:abf8a5316c52c070dd553a40c78c46027"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build doublet graph from nodes.  <br /></td></tr>
 <tr class="memitem:af67c0d16d1dc8dcb09ba53a4e8a506c1" id="r_af67c0d16d1dc8dcb09ba53a4e8a506c1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph_builder_1_1_config.html">Config</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af67c0d16d1dc8dcb09ba53a4e8a506c1">config</a> () const</td></tr>
 <tr class="memdesc:af67c0d16d1dc8dcb09ba53a4e8a506c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access the configuration.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Builds the doublet graph of the GBTS workflow. </p>
-<p>Turns a finalized <span class="tt">GbtsNodeStorage</span> into a graph whose edges are doublets and whose links are the doublet pairs that a triplet cut accepted. <span class="tt">GraphBasedTrackSeeder</span> follows the best fitted path along those links from every edge to produce seeds.</p>
-<p>The phi binning is the node storage's, so the sliding windows and the indexing they slide over cannot disagree. </p>
+<p>Turns a finalized <span class="tt">GbtsNodeStorage</span> into a graph whose edges are doublets and whose links are the doublet pairs that a triplet cut accepted. <span class="tt">GraphBasedTrackSeeder</span> follows the best fitted path along those links from every edge to produce seeds. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a92d51ea74ee97150df513343b17921dd" name="a92d51ea74ee97150df513343b17921dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a92d51ea74ee97150df513343b17921dd">&#9670;&#160;</a></span>GbtsGraphBuilder()</h2>
@@ -184,8 +183,8 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a6e30bac855d58263d98d464ac5fc7013" name="a6e30bac855d58263d98d464ac5fc7013"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e30bac855d58263d98d464ac5fc7013">&#9670;&#160;</a></span>buildTheGraph()</h2>
+<a id="abf8a5316c52c070dd553a40c78c46027" name="abf8a5316c52c070dd553a40c78c46027"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf8a5316c52c070dd553a40c78c46027">&#9670;&#160;</a></span>buildTheGraph()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -193,11 +192,6 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="struct_acts_1_1_experimental_1_1_gbts_graph.html">GbtsGraph</a> Acts::Experimental::GbtsGraphBuilder::buildTheGraph </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="class_acts_1_1_experimental_1_1_gbts_roi_descriptor.html">GbtsRoiDescriptor</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>roi</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype"><a class="el" href="class_acts_1_1_experimental_1_1_gbts_node_storage.html">GbtsNodeStorage</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>nodeStorage</em></span>, </td>
         </tr>
         <tr>
@@ -216,7 +210,6 @@ Public Member Functions</h2></td></tr>
 <p>Build doublet graph from nodes. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">roi</td><td>Region of interest descriptor </td></tr>
     <tr><td class="paramname">nodeStorage</td><td>Data storage containing nodes </td></tr>
     <tr><td class="paramname">bFieldInZ</td><td>Magnetic field in z, in GeV/(e*mm) </td></tr>
     <tr><td class="paramname">profile</td><td>Records the doublets and triplets accepted and rejected, if not null </td></tr>

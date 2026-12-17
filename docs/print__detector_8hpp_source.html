@@ -142,29 +142,21 @@ $(function(){initNavTree('print__detector_8hpp_source.html','',''); });
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">namespace </span>detail {</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
-<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html">   26</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html">accelerator_printer</a> {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">struct </span>accelerator_printer {</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> accel_coll_t, <span class="keyword">typename</span> index_t&gt;</div>
-<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html#a7f1bdc3db7f06b969ee82f423f074cc5">   33</a></span>  DETRAY_HOST <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html#a7f1bdc3db7f06b969ee82f423f074cc5">operator()</a>(<span class="keyword">const</span> accel_coll_t &amp;accel_coll, <span class="keyword">const</span> index_t idx,</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  DETRAY_HOST <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> accel_coll_t &amp;accel_coll, <span class="keyword">const</span> index_t idx,</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                              std::stringstream &amp;os)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    os &lt;&lt; accel_coll[idx];</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  }</div>
-</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
-</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
-<div class="foldopen" id="foldopen00040" data-start="{" data-end="};">
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="structdetray_1_1utils_1_1detail_1_1material__printer.html">   40</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1utils_1_1detail_1_1material__printer.html">material_printer</a> {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">struct </span>material_printer {</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> material_coll_t, <span class="keyword">typename</span> index_t&gt;</div>
-<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structdetray_1_1utils_1_1detail_1_1material__printer.html#acb04d8c5cbd11d672baaa6cfbfcaeab6">   47</a></span>  DETRAY_HOST <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1utils_1_1detail_1_1material__printer.html#acb04d8c5cbd11d672baaa6cfbfcaeab6">operator()</a>(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  DETRAY_HOST <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                              <span class="keyword">const</span> index_t idx, std::stringstream &amp;os)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    os &lt;&lt; material_coll[idx] &lt;&lt; std::endl;</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  }</div>
-</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
-</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}  <span class="comment">// namespace detail</span></div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
@@ -214,10 +206,6 @@ $(function(){initNavTree('print__detector_8hpp_source.html','',''); });
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>}</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>}  <span class="comment">// namespace detray::utils</span></div>
-<div class="ttc" id="astructdetray_1_1utils_1_1detail_1_1accelerator__printer_html"><div class="ttname"><a href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html">detray::utils::detail::accelerator_printer</a></div><div class="ttdoc">A functor that retrieves an acceleration struct and prints it.</div><div class="ttdef"><b>Definition</b> print_detector.hpp:26</div></div>
-<div class="ttc" id="astructdetray_1_1utils_1_1detail_1_1accelerator__printer_html_a7f1bdc3db7f06b969ee82f423f074cc5"><div class="ttname"><a href="structdetray_1_1utils_1_1detail_1_1accelerator__printer.html#a7f1bdc3db7f06b969ee82f423f074cc5">detray::utils::detail::accelerator_printer::operator()</a></div><div class="ttdeci">void operator()(const accel_coll_t &amp;accel_coll, const index_t idx, std::stringstream &amp;os) const</div><div class="ttdoc">Print an acceleration structure.</div><div class="ttdef"><b>Definition</b> print_detector.hpp:33</div></div>
-<div class="ttc" id="astructdetray_1_1utils_1_1detail_1_1material__printer_html"><div class="ttname"><a href="structdetray_1_1utils_1_1detail_1_1material__printer.html">detray::utils::detail::material_printer</a></div><div class="ttdoc">A functor that retrieves material and prints it.</div><div class="ttdef"><b>Definition</b> print_detector.hpp:40</div></div>
-<div class="ttc" id="astructdetray_1_1utils_1_1detail_1_1material__printer_html_acb04d8c5cbd11d672baaa6cfbfcaeab6"><div class="ttname"><a href="structdetray_1_1utils_1_1detail_1_1material__printer.html#acb04d8c5cbd11d672baaa6cfbfcaeab6">detray::utils::detail::material_printer::operator()</a></div><div class="ttdeci">void operator()(const material_coll_t &amp;material_coll, const index_t idx, std::stringstream &amp;os) const</div><div class="ttdoc">Print material.</div><div class="ttdef"><b>Definition</b> print_detector.hpp:47</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

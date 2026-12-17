@@ -1,8 +1,8 @@
 var searchData=
 [
   ['10_20column_0',['The \\(q/p\\) column',['../group__sympy__codegen.html#autotoc_md90',1,'']]],
-  ['134_20—_20the_20transported_20bound_20to_20free_20jacobian_1',['\\(M\\) — the transported bound-to-free Jacobian',['../codegen_sympy_jac.html#autotoc_md96',1,'']]],
-  ['178_20—_20free_20to_20bound_20at_20the_20target_20surface_2',['\\(J_{fb}\\) — free to bound at the target surface',['../codegen_sympy_jac.html#autotoc_md97',1,'']]],
+  ['140_20—_20the_20transported_20bound_20to_20free_20jacobian_1',['\\(M\\) — the transported bound-to-free Jacobian',['../codegen_sympy_jac.html#autotoc_md96',1,'']]],
+  ['184_20—_20free_20to_20bound_20at_20the_20target_20surface_2',['\\(J_{fb}\\) — free to bound at the target surface',['../codegen_sympy_jac.html#autotoc_md97',1,'']]],
   ['1_3a_20designate_20which_20surfaces_20carry_20material_3',['Step 1: designate which surfaces carry material',['../material_mapping_howto.html#autotoc_md186',1,'']]],
   ['1_3a_20namespaces_20use_20camelcase_4',['N.1: Namespaces use CamelCase',['../codeguide.html#autotoc_md142',1,'']]],
   ['1_3a_20update_20the_20release_20branch_5',['Step 1: Update the release branch',['../howto_release.html#autotoc_md169',1,'']]],

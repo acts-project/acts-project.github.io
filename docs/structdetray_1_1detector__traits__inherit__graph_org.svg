@@ -20,7 +20,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="structdetray_1_1detector__traits_3_01detail_1_1detector_3_01metadata__t_00_01container__t_01_4_01_4.html" target="_top" xlink:title="Unified interface to detector types &#45; from any detector type.">
+<g id="a_Node000002"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="511.25,-97.88 351.25,-97.88 351.25,-51.62 511.25,-51.62 511.25,-97.88"/>
 <text xml:space="preserve" text-anchor="start" x="359.25" y="-84.38" font-family="Helvetica,sans-Serif" font-size="10.00">detray::detector_traits</text>
 <text xml:space="preserve" text-anchor="start" x="359.25" y="-71.62" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; detail::detector&lt; metadata</text>

@@ -166,7 +166,7 @@ requires std::is_same_v&lt; typename shape::template local_frame_type&lt;algebra
 <tr class="memdesc:a9795798f1b5eae46aea66dc537952140"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transform the local minimum bounds into global Cartesian coordinates.  <br /></td></tr>
 <tr class="memitem:a5007fa9e08a303dab1ca007c72f40a2d" id="r_a5007fa9e08a303dab1ca007c72f40a2d"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5007fa9e08a303dab1ca007c72f40a2d">id</a> () const -&gt; std::size_t</td></tr>
 <tr class="memdesc:a5007fa9e08a303dab1ca007c72f40a2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the volume identifier.  <br /></td></tr>
-<tr class="memitem:abfe34117c411fc41711ef091c2677408" id="r_abfe34117c411fc41711ef091c2677408"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfe34117c411fc41711ef091c2677408">intersect</a> (const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> t=std::numeric_limits&lt; <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> &gt;::epsilon()) const</td></tr>
+<tr class="memitem:abfe34117c411fc41711ef091c2677408" id="r_abfe34117c411fc41711ef091c2677408"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfe34117c411fc41711ef091c2677408">intersect</a> (const detail::ray&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> t=std::numeric_limits&lt; <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> &gt;::epsilon()) const</td></tr>
 <tr class="memdesc:abfe34117c411fc41711ef091c2677408"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect the box with a ray.  <br /></td></tr>
 <tr class="memitem:a0c29e8e9dc7443ce16d192cf28294cfb" id="r_a0c29e8e9dc7443ce16d192cf28294cfb"><td class="memTemplParams" colspan="2">template&lt;concepts::point point_t&gt; </td></tr>
 <tr class="memitem:a0c29e8e9dc7443ce16d192cf28294cfb template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c29e8e9dc7443ce16d192cf28294cfb">is_inside</a> (const point_t &amp;loc_p, const <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> t=std::numeric_limits&lt; <a class="el" href="#a98ccd23860794aa9f116a262c03d9d49">scalar_t</a> &gt;::epsilon()) const</td></tr>
@@ -562,7 +562,7 @@ template&lt;typename shape_t, concepts::algebra algebra_t&gt; </div>
         <tr>
           <td class="memname">bool <a class="el" href="classdetray_1_1axis__aligned__bounding__volume.html">detray::axis_aligned_bounding_volume</a>&lt; shape_t, algebra_t &gt;::intersect </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+          <td class="paramtype">const detail::ray&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

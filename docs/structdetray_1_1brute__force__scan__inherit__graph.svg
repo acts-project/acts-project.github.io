@@ -32,7 +32,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="structdetray_1_1brute__force__scan.html" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="394.25,-110.25 281.5,-110.25 281.5,-64 394.25,-64 394.25,-110.25"/>
 <text xml:space="preserve" text-anchor="start" x="289.5" y="-96.75" font-family="Helvetica,sans-Serif" font-size="10.00">detray::brute_force</text>
 <text xml:space="preserve" text-anchor="start" x="289.5" y="-84" font-family="Helvetica,sans-Serif" font-size="10.00">_scan&lt; detail::ray&lt;</text>
@@ -54,7 +54,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="structdetray_1_1brute__force__scan.html" target="_top" xlink:title=" ">
+<g id="a_Node000003"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="394.25,-46.25 281.5,-46.25 281.5,0 394.25,0 394.25,-46.25"/>
 <text xml:space="preserve" text-anchor="start" x="289.5" y="-32.75" font-family="Helvetica,sans-Serif" font-size="10.00">detray::brute_force</text>
 <text xml:space="preserve" text-anchor="start" x="289.5" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">_scan&lt; detail::helix</text>

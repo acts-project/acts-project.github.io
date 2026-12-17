@@ -198,8 +198,7 @@ $(function(){initNavTree('containers_8hpp_source.html','',''); });
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="keyword">using </span>std::get;</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="foldopen" id="foldopen00094" data-start="{" data-end="};">
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1has__reserve.html">   94</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1detail_1_1has__reserve.html">has_reserve</a> {</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="keyword">struct </span>has_reserve {</div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> <span class="keyword">private</span>:</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> C&gt;</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keyword">auto</span> check(C*) -&gt;</div>
@@ -212,18 +211,17 @@ $(function(){initNavTree('containers_8hpp_source.html','',''); });
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  <span class="keyword">using </span>type = <span class="keyword">decltype</span>(check&lt;T&gt;(<span class="keyword">nullptr</span>));</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1has__reserve.html#ad0f6e8e806f3c011ae4aa13152f2e3a3">  113</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structdetray_1_1detail_1_1has__reserve.html#ad0f6e8e806f3c011ae4aa13152f2e3a3">value</a> = type::value;</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> value = type::value;</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>};</div>
-</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keyword">requires</span> <a class="code hl_variable" href="structdetray_1_1detail_1_1has__reserve.html#ad0f6e8e806f3c011ae4aa13152f2e3a3">has_reserve&lt;T&gt;::value</a></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keyword">requires</span> has_reserve&lt;T&gt;::value</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>DETRAY_HOST_DEVICE <span class="keywordtype">void</span> call_reserve(T&amp; obj, std::size_t newsize) {</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  obj.reserve(newsize);</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>}</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
 <div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="keyword">requires</span>(!<a class="code hl_variable" href="structdetray_1_1detail_1_1has__reserve.html#ad0f6e8e806f3c011ae4aa13152f2e3a3">has_reserve&lt;T&gt;::value</a>)</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="keyword">requires</span>(!has_reserve&lt;T&gt;::value)</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>DETRAY_HOST_DEVICE <span class="keywordtype">void</span> call_reserve(T&amp; <span class="comment">/*obj*/</span>, std::size_t <span class="comment">/*newsize*/</span>) {</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>  <span class="comment">/*Not defined*/</span></div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>}</div>
@@ -247,8 +245,6 @@ $(function(){initNavTree('containers_8hpp_source.html','',''); });
 <div class="ttc" id="astructdetray_1_1container__types_html_a5cc7d63eed82a4b2d157bf298dc456ce"><div class="ttname"><a href="structdetray_1_1container__types.html#a5cc7d63eed82a4b2d157bf298dc456ce">detray::container_types::vector_type</a></div><div class="ttdeci">vector_t&lt; T &gt; vector_type</div><div class="ttdoc">Vector template selected for this container policy.</div><div class="ttdef"><b>Definition</b> containers.hpp:53</div></div>
 <div class="ttc" id="astructdetray_1_1container__types_html_a64e8655f16d1b5f2a8b9894981828395"><div class="ttname"><a href="structdetray_1_1container__types.html#a64e8655f16d1b5f2a8b9894981828395">detray::container_types::tuple_type</a></div><div class="ttdeci">dtuple&lt; T... &gt; tuple_type</div><div class="ttdoc">Tuple template used to combine component types.</div><div class="ttdef"><b>Definition</b> containers.hpp:57</div></div>
 <div class="ttc" id="astructdetray_1_1container__types_html_ac18e6ac654e8273122bebe163e04f541"><div class="ttname"><a href="structdetray_1_1container__types.html#ac18e6ac654e8273122bebe163e04f541">detray::container_types::array_type</a></div><div class="ttdeci">darray&lt; T, kDIM &gt; array_type</div><div class="ttdoc">Fixed-size array template used for inline collections.</div><div class="ttdef"><b>Definition</b> containers.hpp:61</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1has__reserve_html"><div class="ttname"><a href="structdetray_1_1detail_1_1has__reserve.html">detray::detail::has_reserve</a></div><div class="ttdoc">Trait class to figure out if a given type has a reserve(...) function.</div><div class="ttdef"><b>Definition</b> containers.hpp:94</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1has__reserve_html_ad0f6e8e806f3c011ae4aa13152f2e3a3"><div class="ttname"><a href="structdetray_1_1detail_1_1has__reserve.html#ad0f6e8e806f3c011ae4aa13152f2e3a3">detray::detail::has_reserve::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdoc">Value of the check.</div><div class="ttdef"><b>Definition</b> containers.hpp:113</div></div>
 <div class="ttc" id="astructdetray_1_1tuple_html"><div class="ttname"><a href="structdetray_1_1tuple.html">detray::tuple</a></div><div class="ttdoc">Default tuple type.</div><div class="ttdef"><b>Definition</b> tuple.hpp:26</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

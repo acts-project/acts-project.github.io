@@ -174,8 +174,7 @@ var menudata={children:[
 {text:"t",url:"functions_enum.html#index_t"}]},
 {text:"Enumerator",url:"functions_eval.html"},
 {text:"Related Symbols",url:"functions_rela.html",children:[
-{text:"o",url:"functions_rela.html#index_o"},
-{text:"s",url:"functions_rela.html#index_s"}]}]}]},
+{text:"o",url:"functions_rela.html#index_o"}]}]}]},
 {text:"White papers",url:"white_papers.html"},
 {text:"Bibliography",url:"citelist.html"},
 {text:"Deprecated",url:"deprecated.html"},

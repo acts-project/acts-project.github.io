@@ -42,7 +42,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="classdetray_1_1ranges_1_1detail_1_1subrange__view.html" target="_top" xlink:title="Implements a subrange by providing start and end iterators on another range.">
+<g id="a_Node000003"><a xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="805.5,-57.5 650.75,-57.5 650.75,-24 805.5,-24 805.5,-57.5"/>
 <text xml:space="preserve" text-anchor="start" x="658.75" y="-44" font-family="Helvetica,sans-Serif" font-size="10.00">detray::ranges::detail</text>
 <text xml:space="preserve" text-anchor="middle" x="728.12" y="-31.25" font-family="Helvetica,sans-Serif" font-size="10.00">::subrange_view&lt; range_t &gt;</text>

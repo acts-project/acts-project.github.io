@@ -155,27 +155,27 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>transform3_type</b> 
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aac4646903221ce808e1599bd1a8700f0" id="r_aac4646903221ce808e1599bd1a8700f0"><td class="memTemplParams" colspan="2">template&lt;typename surface_descr_t, typename mask_t&gt; </td></tr>
-<tr class="memitem:aac4646903221ce808e1599bd1a8700f0 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac4646903221ce808e1599bd1a8700f0">operator()</a> (const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;h, const surface_descr_t &amp;sf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="structdetray_1_1intersection_1_1config.html">intersection::config</a> &amp;cfg={}, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
+<tr class="memitem:aac4646903221ce808e1599bd1a8700f0 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac4646903221ce808e1599bd1a8700f0">operator()</a> (const detail::helix&lt; algebra_t &gt; &amp;h, const surface_descr_t &amp;sf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="structdetray_1_1intersection_1_1config.html">intersection::config</a> &amp;cfg={}, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
 <tr class="memdesc:aac4646903221ce808e1599bd1a8700f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve a helix intersection against the surface mask.  <br /></td></tr>
 <tr class="memitem:a7583f094948c20a24298cfa8469780c5" id="r_a7583f094948c20a24298cfa8469780c5"><td class="memTemplParams" colspan="2">template&lt;typename surface_descr_t, typename mask_t&gt; </td></tr>
-<tr class="memitem:a7583f094948c20a24298cfa8469780c5 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7583f094948c20a24298cfa8469780c5">operator()</a> (const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;ray, const surface_descr_t &amp;sf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="structdetray_1_1intersection_1_1config.html">intersection::config</a> &amp;cfg={}, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> external_mask_tol=0.f) const</td></tr>
+<tr class="memitem:a7583f094948c20a24298cfa8469780c5 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7583f094948c20a24298cfa8469780c5">operator()</a> (const detail::ray&lt; algebra_t &gt; &amp;ray, const surface_descr_t &amp;sf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="structdetray_1_1intersection_1_1config.html">intersection::config</a> &amp;cfg={}, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> external_mask_tol=0.f) const</td></tr>
 <tr class="memdesc:a7583f094948c20a24298cfa8469780c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve a ray intersection against the surface mask.  <br /></td></tr>
 <tr id="pub-methods-0" class="groupHeader"><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:a462afd8106c7a594a7432f8af3d17f2b" id="r_a462afd8106c7a594a7432f8af3d17f2b"><td class="memTemplParams" colspan="2">template&lt;typename S = shape_t&gt; <br />
 requires (!concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68bcbf446838ba4c782e">algebra_type</a>&gt;)</td></tr>
-<tr class="memitem:a462afd8106c7a594a7432f8af3d17f2b template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a462afd8106c7a594a7432f8af3d17f2b">point_of_intersection</a> (const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> overstep_tol=0.f) const</td></tr>
+<tr class="memitem:a462afd8106c7a594a7432f8af3d17f2b template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a462afd8106c7a594a7432f8af3d17f2b">point_of_intersection</a> (const detail::ray&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> overstep_tol=0.f) const</td></tr>
 <tr class="memdesc:a462afd8106c7a594a7432f8af3d17f2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Operator function to find intersections between ray and planar mask.  <br /></td></tr>
 <tr class="memitem:aa35b85a58a0260dcf4a23eef6c6a26f3" id="r_aa35b85a58a0260dcf4a23eef6c6a26f3"><td class="memTemplParams" colspan="2">template&lt;typename mask_t, typename S = shape_t&gt; <br />
 requires concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68bcbf446838ba4c782e">algebra_type</a>&gt;</td></tr>
-<tr class="memitem:aa35b85a58a0260dcf4a23eef6c6a26f3 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa35b85a58a0260dcf4a23eef6c6a26f3">point_of_intersection</a> (const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> overstep_tol=0.f) const</td></tr>
+<tr class="memitem:aa35b85a58a0260dcf4a23eef6c6a26f3 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa35b85a58a0260dcf4a23eef6c6a26f3">point_of_intersection</a> (const detail::ray&lt; algebra_t &gt; &amp;ray, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a> overstep_tol=0.f) const</td></tr>
 <tr class="memdesc:aa35b85a58a0260dcf4a23eef6c6a26f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect a ray with a cylindrical surface using its radius mask.  <br /></td></tr>
 <tr class="memitem:ae53232a2c94996c8181dbe6654a987da" id="r_ae53232a2c94996c8181dbe6654a987da"><td class="memTemplParams" colspan="2">template&lt;typename S = shape_t&gt; <br />
 requires (!concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68bcbf446838ba4c782e">algebra_type</a>&gt;)</td></tr>
-<tr class="memitem:ae53232a2c94996c8181dbe6654a987da template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae53232a2c94996c8181dbe6654a987da">point_of_intersection</a> (const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;h, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
+<tr class="memitem:ae53232a2c94996c8181dbe6654a987da template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae53232a2c94996c8181dbe6654a987da">point_of_intersection</a> (const detail::helix&lt; algebra_t &gt; &amp;h, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
 <tr class="memdesc:ae53232a2c94996c8181dbe6654a987da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect a helix with a planar or line surface.  <br /></td></tr>
 <tr class="memitem:ada263d1bbc0dfa889bfdef79c36e49f9" id="r_ada263d1bbc0dfa889bfdef79c36e49f9"><td class="memTemplParams" colspan="2">template&lt;typename mask_t, typename S = shape_t&gt; <br />
 requires concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68bcbf446838ba4c782e">algebra_type</a>&gt;</td></tr>
-<tr class="memitem:ada263d1bbc0dfa889bfdef79c36e49f9 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada263d1bbc0dfa889bfdef79c36e49f9">point_of_intersection</a> (const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;h, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
+<tr class="memitem:ada263d1bbc0dfa889bfdef79c36e49f9 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada263d1bbc0dfa889bfdef79c36e49f9">point_of_intersection</a> (const detail::helix&lt; algebra_t &gt; &amp;h, const <a class="el" href="#a51be450161b587661f1ca417fd69719f">transform3_type</a> &amp;trf, const mask_t &amp;<a class="el" href="classdetray_1_1mask.html">mask</a>, const <a class="el" href="#a7a7d6b899dcf4ba92403f919495eb6f9">scalar_type</a>=0.f) const</td></tr>
 <tr class="memdesc:ada263d1bbc0dfa889bfdef79c36e49f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect a helix with a cylindrical surface using its radius mask.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
@@ -201,7 +201,7 @@ template&lt;typename surface_descr_t, typename mask_t&gt; </div>
         <tr>
           <td class="memname">decltype(auto) <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::operator() </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+          <td class="paramtype">const detail::helix&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -259,7 +259,7 @@ template&lt;typename surface_descr_t, typename mask_t&gt; </div>
         <tr>
           <td class="memname">decltype(auto) <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::operator() </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+          <td class="paramtype">const detail::ray&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -322,7 +322,7 @@ requires concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68b
         <tr>
           <td class="memname"><a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a> <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::point_of_intersection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+          <td class="paramtype">const detail::helix&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -377,7 +377,7 @@ requires (!concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee6
         <tr>
           <td class="memname"><a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a> <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::point_of_intersection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1helix.html">detail::helix</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+          <td class="paramtype">const detail::helix&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -426,7 +426,7 @@ requires concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee68b
         <tr>
           <td class="memname"><a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a> <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::point_of_intersection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+          <td class="paramtype">const detail::ray&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -482,7 +482,7 @@ requires (!concepts::cylindrical_shape&lt;S, <a class="el" href="#ab94212d49bee6
         <tr>
           <td class="memname"><a class="el" href="#a3e5745bcc755b9ac746e735f249a5111">result_type</a> <a class="el" href="structdetray_1_1intersector.html">detray::intersector</a>&lt; shape_t, algebra_t, resolve_pos &gt;::point_of_intersection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classdetray_1_1detail_1_1ray.html">detail::ray</a>&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+          <td class="paramtype">const detail::ray&lt; algebra_t &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

@@ -146,7 +146,7 @@ $(function(){initNavTree('volume__builder_8hpp_source.html','',''); });
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">namespace </span>detail {</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1detail_1_1mask__index__update.html">mask_index_update</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">struct </span>mask_index_update;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}  <span class="comment">// namespace detail</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
@@ -432,18 +432,14 @@ $(function(){initNavTree('volume__builder_8hpp_source.html','',''); });
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span> </div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span><span class="keyword">namespace </span>detail {</div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span></div>
-<div class="foldopen" id="foldopen00344" data-start="{" data-end="};">
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1mask__index__update.html">  344</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1detail_1_1mask__index__update.html">mask_index_update</a> {</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span><span class="keyword">struct </span>mask_index_update {</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> group_t, <span class="keyword">typename</span> index_t, <span class="keyword">typename</span> surface_t&gt;</div>
-<div class="foldopen" id="foldopen00349" data-start="{" data-end="}">
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1mask__index__update.html#a5d1f6718b6851923ca5b7beb6c0feeb8">  349</a></span>  DETRAY_HOST <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1mask__index__update.html#a5d1f6718b6851923ca5b7beb6c0feeb8">operator()</a>(<span class="keyword">const</span> group_t&amp; group,</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>  DETRAY_HOST <span class="keyword">inline</span> <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> group_t&amp; group,</div>
 <div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>                                     <span class="keyword">const</span> index_t&amp; <span class="comment">/*index*/</span>,</div>
 <div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>                                     surface_t&amp; sf)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>    sf.update_mask(<span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">dindex</a><span class="keyword">&gt;</span>(std::size(group)));</div>
 <div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>  }</div>
-</div>
 <div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>};</div>
-</div>
 <div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span> </div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>}  <span class="comment">// namespace detail</span></div>
 <div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span> </div>
@@ -478,8 +474,6 @@ $(function(){initNavTree('volume__builder_8hpp_source.html','',''); });
 <div class="ttc" id="anamespacedetray_html_a3622614888b24c246e000c62d1833da4"><div class="ttname"><a href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">detray::dindex</a></div><div class="ttdeci">unsigned int dindex</div><div class="ttdoc">Default index type.</div><div class="ttdef"><b>Definition</b> indexing.hpp:18</div></div>
 <div class="ttc" id="anamespacedetray_html_a4acd0b976198d508f4a3c4e9aa6e7c92"><div class="ttname"><a href="namespacedetray.html#a4acd0b976198d508f4a3c4e9aa6e7c92">detray::dindex_invalid</a></div><div class="ttdeci">constexpr dindex dindex_invalid</div><div class="ttdoc">Global invalid index definition.</div><div class="ttdef"><b>Definition</b> indexing.hpp:21</div></div>
 <div class="ttc" id="anamespacedetray_html_a72646e056a2bdfcc8cb0f640243a6044"><div class="ttname"><a href="namespacedetray.html#a72646e056a2bdfcc8cb0f640243a6044">detray::n_portals</a></div><div class="ttdeci">std::size_t n_portals(const detector_t &amp;det)</div><div class="ttdef"><b>Definition</b> detector_statistics.hpp:24</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1mask__index__update_html"><div class="ttname"><a href="structdetray_1_1detail_1_1mask__index__update.html">detray::detail::mask_index_update</a></div><div class="ttdoc">A functor to update the mask index in surface objects.</div><div class="ttdef"><b>Definition</b> volume_builder.hpp:344</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1mask__index__update_html_a5d1f6718b6851923ca5b7beb6c0feeb8"><div class="ttname"><a href="structdetray_1_1detail_1_1mask__index__update.html#a5d1f6718b6851923ca5b7beb6c0feeb8">detray::detail::mask_index_update::operator()</a></div><div class="ttdeci">void operator()(const group_t &amp;group, const index_t &amp;, surface_t &amp;sf) const</div><div class="ttdoc">Update a surface&#39;s mask index after mask groups are appended.</div><div class="ttdef"><b>Definition</b> volume_builder.hpp:349</div></div>
 <div class="ttc" id="astructdetray_1_1volume__builder__options_html"><div class="ttname"><a href="structdetray_1_1volume__builder__options.html">detray::volume_builder_options</a></div><div class="ttdoc">Options for the volume builder classes.</div><div class="ttdef"><b>Definition</b> volume_builder_interface.hpp:29</div></div>
 <div class="ttc" id="astructdetray_1_1volume__builder__options_html_a9d2286c565e98b8398c80140c28f4366"><div class="ttname"><a href="structdetray_1_1volume__builder__options.html#a9d2286c565e98b8398c80140c28f4366">detray::volume_builder_options::deduplicate</a></div><div class="ttdeci">constexpr bool deduplicate() const</div><div class="ttdoc">Getters.</div><div class="ttdef"><b>Definition</b> volume_builder_interface.hpp:40</div></div>
 </div><!-- fragment --></div><!-- contents -->

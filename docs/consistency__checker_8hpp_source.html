@@ -164,15 +164,13 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>   ...);</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
-<div class="foldopen" id="foldopen00050" data-start="{" data-end="};">
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1surface__checker.html">   50</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1detail_1_1surface__checker.html">surface_checker</a> {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">struct </span>surface_checker {</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keyword">template</span> &lt;concepts::detector detector_t&gt;</div>
-<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1surface__checker.html#ab3cbe537df279657b38f2d38a558682e">   57</a></span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1surface__checker.html#ab3cbe537df279657b38f2d38a558682e">operator()</a>(</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> operator()(</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>      <span class="keyword">const</span> <span class="keyword">typename</span> detector_t::surface_type &amp;sf_descr, <span class="keyword">const</span> detector_t &amp;det,</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>      <span class="keyword">const</span> <a class="code hl_typedef" href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">dindex</a> vol_idx, <span class="keyword">const</span> <span class="keyword">typename</span> detector_t::name_map &amp;names)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">const</span> <span class="keyword">auto</span> sf = <a class="code hl_class" href="classdetray_1_1geometry_1_1surface.html">geometry::surface</a>{det, sf_descr};</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">const</span> <span class="keyword">auto</span> vol = <a class="code hl_class" href="classdetray_1_1tracking__volume.html">tracking_volume</a>{det, vol_idx};</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">const</span> <span class="keyword">auto</span> sf = geometry::surface{det, sf_descr};</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">const</span> <span class="keyword">auto</span> vol = tracking_volume{det, vol_idx};</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    std::stringstream err_stream{};</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    err_stream &lt;&lt; <span class="stringliteral">&quot;Volume \&quot;&quot;</span> &lt;&lt; vol.name(names) &lt;&lt; <span class="stringliteral">&quot;\&quot;:\n&quot;</span>;</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
@@ -213,7 +211,7 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="comment">// Check that the same surface is registered in the detector surface</span></div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="comment">// lookup</span></div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">const</span> <span class="keyword">auto</span> sf_from_lkp =</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        <a class="code hl_class" href="classdetray_1_1geometry_1_1surface.html">geometry::surface</a>{det, det.surface(sf.identifier())};</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        geometry::surface{det, det.surface(sf.identifier())};</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keywordflow">if</span> (sf_from_lkp != sf) {</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>      err_stream &lt;&lt; <span class="stringliteral">&quot;Surfaces in volume and detector lookups &quot;</span></div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                 &lt;&lt; <span class="stringliteral">&quot;differ:\n In volume: &quot;</span> &lt;&lt; vol</div>
@@ -223,11 +221,9 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>      <span class="keywordflow">throw</span> std::runtime_error(err_stream.str());</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    }</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  }</div>
-</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span></div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> sf_descr_t, <span class="keyword">typename</span> sf_source_descr_t&gt;</div>
-<div class="foldopen" id="foldopen00120" data-start="{" data-end="}">
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1surface__checker.html#ae569eae774ce964c76c7b7c74eb57667">  120</a></span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1surface__checker.html#ae569eae774ce964c76c7b7c74eb57667">operator()</a>(<span class="keyword">const</span> sf_descr_t &amp;ref_descr,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> sf_descr_t &amp;ref_descr,</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>                                     <span class="keyword">const</span> sf_source_descr_t &amp;check_descr,</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>                                     <span class="keywordtype">bool</span> &amp;success)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="comment">// Check that the other surfaces in the acceleration structure belong</span></div>
@@ -248,15 +244,11 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>      success = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    }</div>
 <div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>  }</div>
-</div>
 <div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>};</div>
-</div>
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span></div>
-<div class="foldopen" id="foldopen00144" data-start="{" data-end="};">
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1material__checker.html">  144</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structdetray_1_1detail_1_1material__checker.html">material_checker</a> {</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="keyword">struct </span>material_checker {</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> material_t&gt;</div>
-<div class="foldopen" id="foldopen00150" data-start="{" data-end="}">
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1material__checker.html#af451422d82bbe010cf9d3d75d280d347">  150</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1material__checker.html#af451422d82bbe010cf9d3d75d280d347">throw_material_error</a>(<span class="keyword">const</span> std::string &amp;type, <span class="keyword">const</span> <a class="code hl_typedef" href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">dindex</a> idx,</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>  <span class="keywordtype">void</span> throw_material_error(<span class="keyword">const</span> std::string &amp;type, <span class="keyword">const</span> <a class="code hl_typedef" href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">dindex</a> idx,</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>                            <span class="keyword">const</span> material_t &amp;mat)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    std::stringstream err_stream{};</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    err_stream &lt;&lt; <span class="stringliteral">&quot;Invalid material found in: &quot;</span> &lt;&lt; type &lt;&lt; <span class="stringliteral">&quot; at index &quot;</span> &lt;&lt; idx</div>
@@ -264,12 +256,10 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    DETRAY_FATAL_HOST(err_stream.str());</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    <span class="keywordflow">throw</span> std::invalid_argument(err_stream.str());</div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>  }</div>
-</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span></div>
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> material_coll_t, <span class="keyword">typename</span> index_t, <span class="keyword">typename</span> <span class="keywordtype">id</span>_t&gt;</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keyword">requires</span> <a class="code hl_concept" href="conceptdetray_1_1concepts_1_1material__map.html">concepts::material_map&lt;typename material_coll_t::value_type&gt;</a></div>
-<div class="foldopen" id="foldopen00166" data-start="{" data-end="}">
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1material__checker.html#a976bdc3dfeed6e51df48603c11005db1">  166</a></span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1material__checker.html#a976bdc3dfeed6e51df48603c11005db1">operator()</a>(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keyword">requires</span> concepts::material_map&lt;typename material_coll_t::value_type&gt;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>                                     <span class="keyword">const</span> index_t idx, <span class="keyword">const</span> id_t <span class="keywordtype">id</span>)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <span class="keywordflow">try</span> {</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>      <span class="keyword">const</span> <span class="keyword">auto</span> mat_map = material_coll.at(idx);</div>
@@ -300,13 +290,11 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>      <span class="keywordflow">throw</span> std::invalid_argument(err_stream.str());</div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    }</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  }</div>
-</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span></div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> material_coll_t, <span class="keyword">typename</span> index_t, <span class="keyword">typename</span> <span class="keywordtype">id</span>_t&gt;</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keyword">requires</span> <a class="code hl_concept" href="conceptdetray_1_1concepts_1_1homogeneous__material.html">concepts::homogeneous_material</a>&lt;</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keyword">requires</span> concepts::homogeneous_material&lt;</div>
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>        <span class="keyword">typename</span> material_coll_t::value_type&gt;</div>
-<div class="foldopen" id="foldopen00205" data-start="{" data-end="}">
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno"><a class="line" href="structdetray_1_1detail_1_1material__checker.html#ae64142dee798c8dd6d2975cc72ff7a7d">  205</a></span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> <a class="code hl_function" href="structdetray_1_1detail_1_1material__checker.html#ae64142dee798c8dd6d2975cc72ff7a7d">operator()</a>(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>  DETRAY_HOST_DEVICE <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> material_coll_t &amp;material_coll,</div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>                                     <span class="keyword">const</span> index_t idx,</div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>                                     <span class="keyword">const</span> id_t <span class="comment">/*unused*/</span>)<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <span class="keyword">using </span>material_t = <span class="keyword">typename</span> material_coll_t::value_type;</div>
@@ -316,15 +304,15 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>      <span class="keyword">const</span> material_t &amp;mat = material_coll.at(idx);</div>
 <div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span> </div>
 <div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>      <span class="comment">// Homogeneous volume material</span></div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_concept" href="conceptdetray_1_1concepts_1_1material__params.html">concepts::material_params&lt;material_t&gt;</a>) {</div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>        <span class="keywordflow">if</span> (mat == <a class="code hl_struct" href="structdetray_1_1vacuum.html">detray::vacuum&lt;scalar_t&gt;</a>{}) {</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>          <a class="code hl_function" href="structdetray_1_1detail_1_1material__checker.html#af451422d82bbe010cf9d3d75d280d347">throw_material_error</a>(<span class="stringliteral">&quot;homogeneous volume material&quot;</span>, idx, mat);</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (concepts::material_params&lt;material_t&gt;) {</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>        <span class="keywordflow">if</span> (mat == detray::vacuum&lt;scalar_t&gt;{}) {</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>          throw_material_error(<span class="stringliteral">&quot;homogeneous volume material&quot;</span>, idx, mat);</div>
 <div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        }</div>
 <div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span> </div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>      } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>        <span class="comment">// Material slabs and rods</span></div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>        <span class="keywordflow">if</span> (!mat.is_valid()) {</div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>          <a class="code hl_function" href="structdetray_1_1detail_1_1material__checker.html#af451422d82bbe010cf9d3d75d280d347">throw_material_error</a>(<span class="stringliteral">&quot;homogeneous surface material&quot;</span>, idx, mat);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>          throw_material_error(<span class="stringliteral">&quot;homogeneous surface material&quot;</span>, idx, mat);</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        }</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>      }</div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    } <span class="keywordflow">catch</span> (std::out_of_range &amp; <span class="comment">/*unused*/</span>) {</div>
@@ -335,9 +323,7 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>      <span class="keywordflow">throw</span> std::invalid_argument(err_stream.str());</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>    }</div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>  }</div>
-</div>
 <div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>};</div>
-</div>
 <div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span></div>
 <div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="keyword">template</span> &lt;concepts::detector detector_t&gt;</div>
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span><span class="keyword">inline</span> <span class="keywordtype">void</span> check_empty(<span class="keyword">const</span> detector_t &amp;det, <span class="keyword">const</span> <span class="keywordtype">bool</span> verbose) {</div>
@@ -576,20 +562,7 @@ $(function(){initNavTree('consistency__checker_8hpp_source.html','',''); });
 <div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>}</div>
 <div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span> </div>
 <div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>}  <span class="comment">// namespace detray::detail</span></div>
-<div class="ttc" id="aclassdetray_1_1geometry_1_1surface_html"><div class="ttname"><a href="classdetray_1_1geometry_1_1surface.html">detray::geometry::surface</a></div><div class="ttdoc">Facade for a detray detector surface.</div><div class="ttdef"><b>Definition</b> surface.hpp:36</div></div>
-<div class="ttc" id="aclassdetray_1_1tracking__volume_html"><div class="ttname"><a href="classdetray_1_1tracking__volume.html">detray::tracking_volume</a></div><div class="ttdoc">Facade for a detray detector volume.</div><div class="ttdef"><b>Definition</b> tracking_volume.hpp:44</div></div>
-<div class="ttc" id="aconceptdetray_1_1concepts_1_1homogeneous__material_html"><div class="ttname"><a href="conceptdetray_1_1concepts_1_1homogeneous__material.html">detray::concepts::homogeneous_material</a></div><div class="ttdoc">Homogeneous material.</div><div class="ttdef"><b>Definition</b> concepts.hpp:98</div></div>
-<div class="ttc" id="aconceptdetray_1_1concepts_1_1material__map_html"><div class="ttname"><a href="conceptdetray_1_1concepts_1_1material__map.html">detray::concepts::material_map</a></div><div class="ttdoc">Material map concept: Material grid.</div><div class="ttdef"><b>Definition</b> concepts.hpp:104</div></div>
-<div class="ttc" id="aconceptdetray_1_1concepts_1_1material__params_html"><div class="ttname"><a href="conceptdetray_1_1concepts_1_1material__params.html">detray::concepts::material_params</a></div><div class="ttdoc">Material parameters.</div><div class="ttdef"><b>Definition</b> concepts.hpp:19</div></div>
 <div class="ttc" id="anamespacedetray_html_a3622614888b24c246e000c62d1833da4"><div class="ttname"><a href="namespacedetray.html#a3622614888b24c246e000c62d1833da4">detray::dindex</a></div><div class="ttdeci">unsigned int dindex</div><div class="ttdoc">Default index type.</div><div class="ttdef"><b>Definition</b> indexing.hpp:18</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1material__checker_html"><div class="ttname"><a href="structdetray_1_1detail_1_1material__checker.html">detray::detail::material_checker</a></div><div class="ttdoc">A functor that checks the material parametrization for a surface/volume.</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:144</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1material__checker_html_a976bdc3dfeed6e51df48603c11005db1"><div class="ttname"><a href="structdetray_1_1detail_1_1material__checker.html#a976bdc3dfeed6e51df48603c11005db1">detray::detail::material_checker::operator()</a></div><div class="ttdeci">void operator()(const material_coll_t &amp;material_coll, const index_t idx, const id_t id) const</div><div class="ttdoc">Test whether a given material map contains invalid material.</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:166</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1material__checker_html_ae64142dee798c8dd6d2975cc72ff7a7d"><div class="ttname"><a href="structdetray_1_1detail_1_1material__checker.html#ae64142dee798c8dd6d2975cc72ff7a7d">detray::detail::material_checker::operator()</a></div><div class="ttdeci">void operator()(const material_coll_t &amp;material_coll, const index_t idx, const id_t) const</div><div class="ttdoc">Test whether a given collection of material contains invalid material.</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:205</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1material__checker_html_af451422d82bbe010cf9d3d75d280d347"><div class="ttname"><a href="structdetray_1_1detail_1_1material__checker.html#af451422d82bbe010cf9d3d75d280d347">detray::detail::material_checker::throw_material_error</a></div><div class="ttdeci">void throw_material_error(const std::string &amp;type, const dindex idx, const material_t &amp;mat) const</div><div class="ttdoc">Error message for material consistency check.</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:150</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1surface__checker_html"><div class="ttname"><a href="structdetray_1_1detail_1_1surface__checker.html">detray::detail::surface_checker</a></div><div class="ttdoc">A functor that checks the surface descriptor and correct volume index in every acceleration data stru...</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:50</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1surface__checker_html_ab3cbe537df279657b38f2d38a558682e"><div class="ttname"><a href="structdetray_1_1detail_1_1surface__checker.html#ab3cbe537df279657b38f2d38a558682e">detray::detail::surface_checker::operator()</a></div><div class="ttdeci">void operator()(const typename detector_t::surface_type &amp;sf_descr, const detector_t &amp;det, const dindex vol_idx, const typename detector_t::name_map &amp;names) const</div><div class="ttdoc">Test the contained surfaces for consistency.</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:57</div></div>
-<div class="ttc" id="astructdetray_1_1detail_1_1surface__checker_html_ae569eae774ce964c76c7b7c74eb57667"><div class="ttname"><a href="structdetray_1_1detail_1_1surface__checker.html#ae569eae774ce964c76c7b7c74eb57667">detray::detail::surface_checker::operator()</a></div><div class="ttdeci">void operator()(const sf_descr_t &amp;ref_descr, const sf_source_descr_t &amp;check_descr, bool &amp;success) const</div><div class="ttdoc">Test whether a given surface check_desc is properly registered at least once in one of the volume acc...</div><div class="ttdef"><b>Definition</b> consistency_checker.hpp:120</div></div>
-<div class="ttc" id="astructdetray_1_1vacuum_html"><div class="ttname"><a href="structdetray_1_1vacuum.html">detray::vacuum</a></div><div class="ttdoc">Elements Declaration.</div><div class="ttdef"><b>Definition</b> predefined_materials.hpp:33</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

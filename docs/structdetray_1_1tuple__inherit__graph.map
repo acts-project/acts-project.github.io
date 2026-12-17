@@ -1,33 +1,31 @@
 <map id="detray::tuple&lt; Ts &gt;" name="detray::tuple&lt; Ts &gt;">
-<area shape="rect" id="Node000001" title="Default tuple type." alt="" coords="5,512,152,540"/>
-<area shape="rect" id="Node000002" href="$structdetray_1_1tuple.html" title=" " alt="" coords="286,428,467,456"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,502,175,477,230,461,288,452,283,455,231,467,177,482,120,506"/>
-<area shape="rect" id="Node000014" href="$structdetray_1_1tuple.html" title=" " alt="" coords="290,484,463,512"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="166,515,291,504,287,508,168,520"/>
-<area shape="rect" id="Node000015" href="$structdetray_1_1tuple.html" title=" " alt="" coords="297,540,456,568"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="152,541,176,544,299,553,295,556,175,549,154,546"/>
-<area shape="rect" id="Node000016" href="$structdetray_1_1tuple_3_01_t_00_01_ts_8_8_8_01_4.html" title="Recursive tuple node holding one value and the remaining tuple tail." alt="" coords="289,596,464,624"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="110,546,142,566,177,582,233,596,291,606,286,608,232,601,175,587,140,570,111,551"/>
-<area shape="rect" id="Node000003" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,27,892,72"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="374,411,377,342,392,250,407,202,427,156,454,113,489,77,516,59,544,46,606,31,668,28,727,33,723,35,668,33,607,36,546,51,518,64,493,81,458,116,432,158,412,204,397,251,383,343,379,413"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="724,96,893,158"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="377,412,386,357,404,287,419,251,438,216,461,185,489,158,507,149,530,141,590,131,726,125,722,128,591,136,532,147,509,154,493,163,465,189,442,219,424,253,409,289,391,358,382,414"/>
-<area shape="rect" id="Node000005" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,182,892,227"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="382,412,395,371,416,321,447,273,467,251,490,233,517,218,546,206,608,192,669,188,728,191,723,193,669,193,609,197,548,211,519,222,492,237,470,255,451,276,421,324,400,373,387,415"/>
-<area shape="rect" id="Node000006" href="$structdetray_1_1tuple.html" title=" " alt="" coords="707,251,910,278"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="388,412,404,382,426,349,455,316,490,290,528,277,583,269,709,263,704,266,583,274,529,283,492,295,459,320,431,352,408,385,392,415"/>
-<area shape="rect" id="Node000007" href="$structdetray_1_1tuple.html" title=" " alt="" coords="708,303,909,365"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="405,416,444,391,490,369,530,359,585,351,711,340,706,342,585,356,531,364,492,374,447,395,409,421"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="710,389,907,468"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="482,441,683,438,712,438,707,440,683,443,483,447"/>
-<area shape="rect" id="Node000009" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,491,892,536"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="435,458,492,472,614,492,728,507,723,508,613,498,490,477,436,463"/>
-<area shape="rect" id="Node000010" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,561,892,605"/>
-<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="455,461,469,471,479,487,481,503,483,518,493,532,518,549,546,563,607,581,669,588,728,591,722,592,668,593,606,586,545,568,516,554,489,535,478,520,476,504,474,489,465,474,455,466"/>
-<area shape="rect" id="Node000011" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,630,892,675"/>
-<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="459,462,469,471,481,491,485,511,480,549,475,586,480,603,493,620,517,638,545,652,574,662,605,668,667,672,728,669,723,670,667,677,604,673,573,667,543,657,514,643,489,623,475,605,470,586,474,549,479,511,476,493,465,474,459,467"/>
-<area shape="rect" id="Node000012" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,699,892,744"/>
-<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="459,462,469,471,478,492,482,521,480,590,479,658,483,685,493,702,517,721,544,734,574,743,604,748,667,749,722,744,727,743,667,754,604,753,572,748,542,739,514,725,489,706,478,686,473,659,474,590,476,521,473,493,465,474,459,467"/>
-<area shape="rect" id="Node000013" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,769,892,813"/>
-<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="459,462,469,471,481,499,484,537,479,630,475,722,480,757,493,781,518,800,547,813,577,821,609,825,674,822,731,814,736,814,675,828,609,830,576,827,545,818,515,805,489,785,475,759,469,722,473,630,479,537,476,500,465,474,459,467"/>
+<area shape="rect" id="Node000001" title="Default tuple type." alt="" coords="5,459,152,487"/>
+<area shape="rect" id="Node000002" href="$structdetray_1_1tuple.html" title=" " alt="" coords="286,375,467,403"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,449,175,424,230,408,288,399,283,402,231,414,177,429,120,453"/>
+<area shape="rect" id="Node000013" href="$structdetray_1_1tuple.html" title=" " alt="" coords="290,431,463,459"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="166,462,291,451,287,455,168,467"/>
+<area shape="rect" id="Node000014" href="$structdetray_1_1tuple.html" title=" " alt="" coords="297,487,456,515"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="152,488,176,491,299,500,295,503,175,496,154,493"/>
+<area shape="rect" id="Node000015" href="$structdetray_1_1tuple_3_01_t_00_01_ts_8_8_8_01_4.html" title="Recursive tuple node holding one value and the remaining tuple tail." alt="" coords="289,543,464,571"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="110,493,142,513,177,529,233,543,291,552,286,555,232,548,175,534,140,517,111,498"/>
+<area shape="rect" id="Node000003" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,26,892,71"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,358,382,298,400,220,414,180,434,141,458,106,489,76,516,59,545,46,606,31,668,28,727,33,723,35,668,33,607,37,547,51,518,64,493,80,462,109,438,144,419,182,405,222,388,299,381,360"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="724,95,893,157"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="380,358,392,313,413,258,445,203,465,179,490,158,531,142,591,132,726,125,722,128,591,137,532,147,492,163,469,183,449,206,418,260,397,315,385,361"/>
+<area shape="rect" id="Node000005" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,181,892,226"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="387,359,403,328,425,292,454,258,490,230,547,206,609,193,670,189,728,192,723,194,670,194,610,199,549,211,492,235,458,262,429,295,407,330,391,362"/>
+<area shape="rect" id="Node000006" href="$structdetray_1_1tuple.html" title=" " alt="" coords="707,250,910,277"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="397,362,437,323,462,305,490,290,544,273,600,262,655,256,709,257,704,258,655,262,601,267,545,278,492,295,465,309,440,328,401,366"/>
+<area shape="rect" id="Node000007" href="$structdetray_1_1tuple.html" title=" " alt="" coords="708,305,909,366"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="463,369,491,365,710,342,706,345,491,370,466,374"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="710,391,907,469"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="442,406,468,417,480,427,492,435,546,447,603,452,658,451,712,448,707,450,658,456,603,457,545,452,490,440,477,431,466,422,443,411"/>
+<area shape="rect" id="Node000009" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,493,892,538"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="456,408,469,418,479,436,481,453,482,469,493,484,518,500,546,513,607,527,668,531,728,530,722,531,668,536,606,533,545,518,516,505,489,488,477,471,475,454,474,437,465,421,456,413"/>
+<area shape="rect" id="Node000010" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,562,892,607"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="459,409,469,418,481,437,484,457,479,494,475,530,480,546,493,562,517,581,545,594,574,603,605,608,667,609,728,605,722,605,667,614,604,613,573,608,543,599,515,585,489,566,475,549,470,530,474,494,479,457,476,439,465,421,458,414"/>
+<area shape="rect" id="Node000011" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,632,892,676"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="459,409,469,418,478,438,481,466,480,533,479,599,483,624,493,641,518,660,546,673,576,681,607,685,671,684,727,677,732,677,671,689,607,691,575,686,544,678,515,664,489,645,478,626,474,599,474,533,476,466,473,440,465,421,459,414"/>
+<area shape="rect" id="Node000012" href="$structdetray_1_1tuple.html" title=" " alt="" coords="726,701,892,746"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="459,409,469,418,480,445,484,482,479,572,475,660,480,694,493,717,519,736,548,749,580,757,612,760,678,756,736,747,741,746,679,761,612,765,579,762,546,754,516,741,489,721,475,696,470,661,473,572,479,482,475,446,465,421,459,414"/>
 </map>

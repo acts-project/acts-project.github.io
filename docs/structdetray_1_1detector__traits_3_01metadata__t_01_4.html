@@ -143,7 +143,7 @@ Collaboration diagram for detray::detector_traits&lt; metadata_t &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:a03b5dc465c96a65f3b7ec986b60cb436" id="r_a03b5dc465c96a65f3b7ec986b60cb436"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03b5dc465c96a65f3b7ec986b60cb436">buffer</a> = typename <a class="el" href="classdetray_1_1detail_1_1detector.html#a5f4805f052ee9ebcaf64876a71b4c314">host::buffer_type</a></td></tr>
+<tr class="memitem:a03b5dc465c96a65f3b7ec986b60cb436" id="r_a03b5dc465c96a65f3b7ec986b60cb436"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03b5dc465c96a65f3b7ec986b60cb436">buffer</a> = typename host::buffer_type</td></tr>
 <tr class="memdesc:a03b5dc465c96a65f3b7ec986b60cb436"><td class="mdescLeft">&#160;</td><td class="mdescRight">Buffer for a detector's data.  <br /></td></tr>
 <tr class="memitem:a5b58a879270b3be8ec42089feefa8f4b" id="r_a5b58a879270b3be8ec42089feefa8f4b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b58a879270b3be8ec42089feefa8f4b">device</a> = detray::device::detector&lt;<a class="el" href="#a352274d560bab7b8061ad850b1e24ea7">metadata_type</a>&gt;</td></tr>
 <tr class="memdesc:a5b58a879270b3be8ec42089feefa8f4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Device type of the detector.  <br /></td></tr>
@@ -151,7 +151,7 @@ Public Types</h2></td></tr>
 <tr class="memdesc:a521629631751d1c0cd84dd62b5b3d2ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Host type of the detector.  <br /></td></tr>
 <tr class="memitem:a352274d560bab7b8061ad850b1e24ea7" id="r_a352274d560bab7b8061ad850b1e24ea7"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a352274d560bab7b8061ad850b1e24ea7">metadata_type</a> = metadata_t</td></tr>
 <tr class="memdesc:a352274d560bab7b8061ad850b1e24ea7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Metadata type of the detector.  <br /></td></tr>
-<tr class="memitem:a8391b613f794d31677589da8734ba1a6" id="r_a8391b613f794d31677589da8734ba1a6"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8391b613f794d31677589da8734ba1a6">view</a> = typename <a class="el" href="classdetray_1_1detail_1_1detector.html#a3181631417d3ee1371809e0ab7d3e51f">host::const_view_type</a></td></tr>
+<tr class="memitem:a8391b613f794d31677589da8734ba1a6" id="r_a8391b613f794d31677589da8734ba1a6"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8391b613f794d31677589da8734ba1a6">view</a> = typename host::const_view_type</td></tr>
 <tr class="memdesc:a8391b613f794d31677589da8734ba1a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">View of the detector.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -167,7 +167,7 @@ struct detray::detector_traits&lt; metadata_t &gt;</div><p>Unified interface to 
 template&lt;concepts::metadata metadata_t&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="structdetray_1_1detector__traits.html">detray::detector_traits</a>&lt; metadata_t &gt;::buffer = typename <a class="el" href="classdetray_1_1detail_1_1detector.html#a5f4805f052ee9ebcaf64876a71b4c314">host::buffer_type</a></td>
+          <td class="memname">using <a class="el" href="structdetray_1_1detector__traits.html">detray::detector_traits</a>&lt; metadata_t &gt;::buffer = typename host::buffer_type</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -243,7 +243,7 @@ template&lt;concepts::metadata metadata_t&gt; </div>
 template&lt;concepts::metadata metadata_t&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="structdetray_1_1detector__traits.html">detray::detector_traits</a>&lt; metadata_t &gt;::view = typename <a class="el" href="classdetray_1_1detail_1_1detector.html#a3181631417d3ee1371809e0ab7d3e51f">host::const_view_type</a></td>
+          <td class="memname">using <a class="el" href="structdetray_1_1detector__traits.html">detray::detector_traits</a>&lt; metadata_t &gt;::view = typename host::const_view_type</td>
         </tr>
       </table>
 </div><div class="memdoc">

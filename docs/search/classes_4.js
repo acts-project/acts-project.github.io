@@ -79,8 +79,7 @@ var searchData=
   ['expsafelimit_3c_20float_20_3e_76',['ExpSafeLimit&lt; float &gt;',['../struct_acts_1_1_exp_safe_limit_3_01float_01_4.html',1,'Acts']]],
   ['extendedsurface_77',['ExtendedSurface',['../struct_acts_1_1_extended_surface.html',1,'Acts']]],
   ['extent_78',['Extent',['../class_acts_1_1_extent.html',1,'Acts']]],
-  ['extent2d_79',['extent2D',['../structdetray_1_1detail_1_1extent2_d.html',1,'detray::detail']]],
-  ['extentenvelope_80',['ExtentEnvelope',['../struct_acts_1_1_extent_envelope.html',1,'Acts']]],
-  ['external_5fsurface_81',['external_surface',['../classdetray_1_1external__surface.html',1,'detray']]],
-  ['external_5fsurface_3c_20algebra_5ftype_2c_20line_5fcircular_2c_20material_5frod_3c_20scalar_5ftype_20_3e_2c_20nav_5flink_5ft_20_3e_82',['external_surface&lt; algebra_type, line_circular, material_rod&lt; scalar_type &gt;, nav_link_t &gt;',['../classdetray_1_1external__surface.html',1,'detray']]]
+  ['extentenvelope_79',['ExtentEnvelope',['../struct_acts_1_1_extent_envelope.html',1,'Acts']]],
+  ['external_5fsurface_80',['external_surface',['../classdetray_1_1external__surface.html',1,'detray']]],
+  ['external_5fsurface_3c_20algebra_5ftype_2c_20line_5fcircular_2c_20material_5frod_3c_20scalar_5ftype_20_3e_2c_20nav_5flink_5ft_20_3e_81',['external_surface&lt; algebra_type, line_circular, material_rod&lt; scalar_type &gt;, nav_link_t &gt;',['../classdetray_1_1external__surface.html',1,'detray']]]
 ];

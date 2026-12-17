@@ -186,7 +186,7 @@ $(function(){initNavTree('detector__scanner_8hpp_source.html','',''); });
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_typedef" href="structdetray_1_1brute__force__scan.html#ad1089d70f6e28f539c78cb1cd4307ed4">intersection_trace_type&lt;detector_t&gt;</a> intersection_trace{};</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;trf_store = detector.<a class="code hl_function" href="classdetray_1_1detail_1_1detector.html#a8765615170495426919c333d8f2406c8">transform_store</a>();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;trf_store = detector.transform_store();</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(p &gt; 0.f);</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keyword">const</span> scalar_t q{p * traj.qop()};</div>
@@ -195,7 +195,7 @@ $(function(){initNavTree('detector__scanner_8hpp_source.html','',''); });
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    intersections.reserve(100u);</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="comment">// Loop over all surfaces in the detector</span></div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> sf_desc_t &amp;sf_desc : detector.<a class="code hl_function" href="classdetray_1_1detail_1_1detector.html#ae6d567d44fc50ed138cdf3c9cb603980">surfaces</a>()) {</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> sf_desc_t &amp;sf_desc : detector.surfaces()) {</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>      <span class="comment">// Retrieve candidate(s) from the surface</span></div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>      <span class="keyword">const</span> <span class="keyword">auto</span> sf = <a class="code hl_class" href="classdetray_1_1geometry_1_1surface.html">geometry::surface</a>{detector, sf_desc};</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>      DETRAY_DEBUG_HOST(<span class="stringliteral">&quot;Intersecting sf: &quot;</span> &lt;&lt; sf.identifier());</div>
@@ -427,8 +427,6 @@ $(function(){initNavTree('detector__scanner_8hpp_source.html','',''); });
 <div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>}  <span class="comment">// namespace detector_scanner</span></div>
 <div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span> </div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>}  <span class="comment">// namespace detray</span></div>
-<div class="ttc" id="aclassdetray_1_1detail_1_1detector_html_a8765615170495426919c333d8f2406c8"><div class="ttname"><a href="classdetray_1_1detail_1_1detector.html#a8765615170495426919c333d8f2406c8">detray::detail::detector::transform_store</a></div><div class="ttdeci">auto transform_store(const geometry_context &amp;={}) const -&gt; const transform_container &amp;</div><div class="ttdef"><b>Definition</b> detector.hpp:301</div></div>
-<div class="ttc" id="aclassdetray_1_1detail_1_1detector_html_ae6d567d44fc50ed138cdf3c9cb603980"><div class="ttname"><a href="classdetray_1_1detail_1_1detector.html#ae6d567d44fc50ed138cdf3c9cb603980">detray::detail::detector::surfaces</a></div><div class="ttdeci">auto surfaces() const -&gt; const surface_lookup_container &amp;</div><div class="ttdef"><b>Definition</b> detector.hpp:286</div></div>
 <div class="ttc" id="aclassdetray_1_1geometry_1_1surface_html"><div class="ttname"><a href="classdetray_1_1geometry_1_1surface.html">detray::geometry::surface</a></div><div class="ttdoc">Facade for a detray detector surface.</div><div class="ttdef"><b>Definition</b> surface.hpp:36</div></div>
 <div class="ttc" id="aconceptdetray_1_1concepts_1_1detector_html"><div class="ttname"><a href="conceptdetray_1_1concepts_1_1detector.html">detray::concepts::detector</a></div><div class="ttdoc">Check if a type can be used as a detector.</div><div class="ttdef"><b>Definition</b> concepts.hpp:47</div></div>
 <div class="ttc" id="anamespacedetray_1_1detector__scanner_html"><div class="ttname"><a href="namespacedetray_1_1detector__scanner.html">detray::detector_scanner</a></div><div class="ttdoc">Run a scan on detector object by shooting test particles through it.</div><div class="ttdef"><b>Definition</b> detector_scan_utils.hpp:39</div></div>

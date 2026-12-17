@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['name_5fmap_0',['name_map',['../classdetray_1_1detail_1_1detector.html#ad1f2fb1ec94cd52ffbb140ae3bde949b',1,'detray::detail::detector::name_map'],['../classdetray_1_1tracking__volume.html#a9ccc6b3ee7bc1c51c2da9e1966f55bf8',1,'detray::tracking_volume::name_map']]],
+  ['name_5fmap_0',['name_map',['../classdetray_1_1tracking__volume.html#a9ccc6b3ee7bc1c51c2da9e1966f55bf8',1,'detray::tracking_volume']]],
   ['nav_5flink_1',['nav_link',['../structdetray_1_1telescope__metadata.html#a4de3d893e0f2ecee07801b39c9ef512c',1,'detray::telescope_metadata']]],
   ['nav_5flink_5ft_2',['nav_link_t',['../classdetray_1_1navigation_1_1base__state.html#a23d76745e01d24e088eb985bed86b1c5',1,'detray::navigation::base_state']]],
   ['nav_5flink_5ftype_3',['nav_link_type',['../classdetray_1_1intersection2_d.html#a95a5e021d49306b8e9318b34da94ad19',1,'detray::intersection2D']]],

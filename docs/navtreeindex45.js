@@ -1,17 +1,5 @@
 var NAVTREEINDEX45 =
 {
-"class_acts_plugins_1_1_d_d4hep_field_adapter.html#ac2c767633bbcae343a1d639d5358008c":[5,10,2,3,3],
-"class_acts_plugins_1_1_d_d4hep_field_adapter.html#ac2c767633bbcae343a1d639d5358008c":[5,11,0,8,3],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html":[5,10,2,4],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a32455d875cd1930ccbdfbcfc17594a4b":[5,10,2,4,8],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a66939736abb772ae6b039dd3549913f8":[5,10,2,4,4],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a868244aba7e710c625b9ed534eed886e":[5,10,2,4,5],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#a960e74484a7c8e1aa618c2be44c823fe":[5,10,2,4,9],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#aaa79c778fa5d76b5e8be7e173320f814":[5,10,2,4,1],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#ab6031d9a43ed527297d22388a8bc053d":[5,10,2,4,2],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#ac9fcda713a45d1b39b2c94d79bda2c5f":[5,10,2,4,10],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#adedbfee57bb63a68a93b8212227db7d7":[5,10,2,4,11],
-"class_acts_plugins_1_1_d_d4hep_layer_builder.html#af004e789f805ec7f9afeeec2332bd013":[5,10,2,4,3],
 "class_acts_plugins_1_1_d_d4hep_volume_builder.html":[5,10,2,5],
 "class_acts_plugins_1_1_d_d4hep_volume_builder.html#a4acffcda47ac49f5358f21b08f939a94":[5,10,2,5,6],
 "class_acts_plugins_1_1_d_d4hep_volume_builder.html#a73454b236da81055c5c90175356792f0":[5,10,2,5,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX45 =
 "class_acts_plugins_1_1_mutable_podio_track_state_container.html#af998e8ab6f8010ccef9f3e59c947be64":[5,10,4,8,6],
 "class_acts_plugins_1_1_mutable_podio_track_state_container.html#afc6376d482352aa519fbe5b2fec6bf73":[5,10,4,8,21],
 "class_acts_plugins_1_1_onnx_edge_classifier.html":[5,10,6,15],
-"class_acts_plugins_1_1_onnx_edge_classifier.html#a03b3811b0c327c9bab8ecb8085a5e653":[5,10,6,15,3]
+"class_acts_plugins_1_1_onnx_edge_classifier.html#a03b3811b0c327c9bab8ecb8085a5e653":[5,10,6,15,3],
+"class_acts_plugins_1_1_onnx_edge_classifier.html#a9297adad1e539bbb67b3b86c548ed9bf":[5,10,6,15,1],
+"class_acts_plugins_1_1_onnx_edge_classifier.html#aab4f56a9746b62d90861d98bd445490e":[5,10,6,15,2],
+"class_acts_plugins_1_1_onnx_runtime_base.html":[5,10,11,2],
+"class_acts_plugins_1_1_onnx_runtime_base.html#a29a5856f28dd5e5b448521a4b0857c07":[5,10,11,2,5],
+"class_acts_plugins_1_1_onnx_runtime_base.html#a318877c0fd206407b63ea7175361cf1f":[5,10,11,2,1],
+"class_acts_plugins_1_1_onnx_runtime_base.html#a46ed85cc2ec7aa8c6c3cef78d345c732":[5,10,11,2,4],
+"class_acts_plugins_1_1_onnx_runtime_base.html#a5d9c02a70ad0284ca45e9ff2971d6be0":[5,10,11,2,2],
+"class_acts_plugins_1_1_onnx_runtime_base.html#a9fdfd19a1c399dfa20b1e513e2303333":[5,10,11,2,3],
+"class_acts_plugins_1_1_onnx_runtime_base.html#affb0ccea4df739bc87fd0d0ff4537ac6":[5,10,11,2,0],
+"class_acts_plugins_1_1_podio_track_container_base.html":[5,10,4,9],
+"class_acts_plugins_1_1_podio_track_container_base.html#a069ba696b6b92fbc75bf5c85f278bb9c":[5,10,4,9,10],
+"class_acts_plugins_1_1_podio_track_container_base.html#a49b2eb7091a05b1d154d5e9ba0bbeb58":[5,10,4,9,5]
 };
